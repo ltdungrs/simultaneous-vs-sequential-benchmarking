@@ -27,6 +27,7 @@ Everything is under `research_projects/h02n1_paired_benchmarking_laptops/`, the 
 |---|---|
 | `02_experiments/protocol_lock.md` | The protocol, fixed before the first counted session (in Vietnamese) |
 | `02_experiments/protocol_addendum_replication.md` | Dated addendum for the replication (in Vietnamese) |
+| `02_experiments/decision_rules_english.md` | English translation of the decision rules in the two files above; the Vietnamese files are the authority |
 | `02_experiments/scripts/`, `replication/` | Measurement programs and their tests |
 | `02_experiments/raw/`, `raw_rep/` | Raw timings, schedules and session ledgers, each folder with SHA-256 checksums |
 | `03_derived/` | Analysis programs, result files, tables and figures |
