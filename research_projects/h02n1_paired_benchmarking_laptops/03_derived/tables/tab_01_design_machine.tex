@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Design and machine, both series. One Apple M3 Pro Mac; five workloads, three layouts (SEQ, RMIT, DUET), A/A and injected-5\% comparisons. Facts are read from the raw state folder and the locked constants.}\label{tab:design}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.3cm}>{\raggedright\arraybackslash}p{7.5cm}@{}}
+\toprule
+\textbf{Item} & \textbf{Value}\\
+\midrule
+\multicolumn{2}{@{}p{12.4cm}@{}}{\textit{Machine\textsuperscript{a}}}\\
+Processor & Apple M3 Pro\\
+Logical CPUs & 11 (5 performance, 6 efficiency)\\
+Memory & 18 GiB\\
+Operating system & macOS 15.7.7 (build 24G720)\\
+Python & 3.15.3\\
+Power at the state check & AC; low-power mode 0\\
+Sessions in the default machine state & 6 of 6 (main series); 18 of 18 (replication)\\
+Sessions whose state changed & 0 (main series); 0 (replication)\\
+\midrule
+\multicolumn{2}{@{}p{12.4cm}@{}}{\textit{Design constants (from the locked scripts)}}\\
+Workloads & \texttt{sqlite\_\allowbreak agg}, \texttt{json\_\allowbreak roundtrip}, \texttt{zlib\_\allowbreak roundtrip}, \texttt{sha256\_\allowbreak chain}, \texttt{py\_\allowbreak nbody}\\
+Layouts & SEQ: ten runs of one side, then ten of the other, the side that runs first chosen at random; RMIT: randomised interleaving; DUET: both sides at once\\
+Runs per side in one comparison & 10\\
+Comparisons per session & 15 (5 workloads $\times$ (2 A/A + 1 injected))\\
+Injected slowdown of side B & 5\%\\
+DUET start skew limit & 40 ms; at most 3 extra pairs\\
+Main series stop rule & 6 complete sessions\\
+Bootstrap & B = 10000. Intervals within one series, main or replication: seed 20261224. Comparisons of the two series ($D$, $D$ by medians, MAE ratios replication / main): seed 20261224 for the main series, 20261226 for the replication, replicate $i$ paired with $i$\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,Machine rows are the text of the commands recorded before the first session.}
+\end{table*}

@@ -1,0 +1,36 @@
+old version: commit 415bda10d; new version: working tree
+1. metrics.json                 sha256 e61526f81b7ba431  equals the locked hash: True; equals the old commit: True
+1. metrics_replication.json     sha256 3541193e202f4842  equals the locked hash: True; equals the old commit: True
+2. ids read by the old tables: 839; by the new tables: 839 (of which new: 0); not read any more: 0
+2b. figures: ids read old 149, new 149, identical sets: True; raw folders and their manifests identical: True
+3. distinct numbers printed in the old tables: 475; in the new tables and appendix: 475; old numbers no longer printed: 0
+4. locked output tab_01_design_machine.tex    present
+4. locked output tab_02_sessions_triples.tex  present
+4. locked output tab_03_results.tex           present
+4. locked output fig_01_errors_by_layout_state.png present
+4. locked output fig_01_errors_by_layout_state.pdf present
+4. locked output fig_02_rho_intervals.png     present
+4. locked output fig_02_rho_intervals.pdf     present
+4. locked output fig_03_duet_pair_relation.png present
+4. locked output fig_03_duet_pair_relation.pdf present
+5. metrics_posthoc.json: old entries 412, new entries 412; the old entries are the first 412 new ones, unchanged: True
+6. tab_01_design_machine.tex    byte-identical to the old one
+6. tab_02_sessions_triples.tex  CHANGED (allowed on the command line)
+6. tab_03_results.tex           byte-identical to the old one
+6. tab_04_replication.tex       byte-identical to the old one
+6. tab_05_per_workload.tex      byte-identical to the old one
+6. appendix table 1 of the old file: byte-identical to the old one
+6. appendix table 2 of the old file: byte-identical to the old one
+6. appendix table 3 of the old file: byte-identical to the old one
+6. appendix table 4 of the old file: byte-identical to the old one
+6. appendix table 5 of the old file: byte-identical to the old one
+6. appendix table 6 of the old file: byte-identical to the old one
+6. appendix table 7 of the old file: byte-identical to the old one
+6. appendix tables now: 7 (old: 7)
+6. fig_01_errors_by_layout_state.pdf  byte-identical to the old one
+6. fig_01_errors_by_layout_state.png  byte-identical to the old one
+6. fig_02_rho_intervals.pdf           byte-identical to the old one
+6. fig_02_rho_intervals.png           byte-identical to the old one
+6. fig_03_duet_pair_relation.pdf      byte-identical to the old one
+6. fig_03_duet_pair_relation.png      byte-identical to the old one
+COMPARE OK: nothing is lost without an explanation

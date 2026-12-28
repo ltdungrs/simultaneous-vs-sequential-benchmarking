@@ -1,0 +1,2 @@
+RAW OK ic_mac_20261224T115612Z: 4 manifest files hash-matched, 0 CR bytes, PASS
+RAW OK state_mac_20261224T115603Z: 3 manifest files hash-matched, 0 CR bytes, DEFAULT

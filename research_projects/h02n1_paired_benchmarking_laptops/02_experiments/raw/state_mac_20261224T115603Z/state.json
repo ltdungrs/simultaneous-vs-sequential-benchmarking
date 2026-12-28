@@ -1,0 +1,118 @@
+{
+ "machine": "mac",
+ "hostname_sha256": "c78e904782e0b635a7dbeffc2533e748647209d9bb06819570f45185a8350731",
+ "utc": "2026-12-24T11:56:03Z",
+ "class": "DEFAULT",
+ "fields": {
+  "python_version": "3.15.3",
+  "os_version": "15.7.7",
+  "lowpowermode": "0",
+  "powermode": "ABSENT",
+  "power_source": "AC"
+ },
+ "fingerprint": {
+  "lowpowermode": "0",
+  "os_version": "15.7.7",
+  "python_version": "3.15.3",
+  "scripts_sha256": "e9fa39b51c6f47bd9c1c64ff64797093440fbead330491999ea2e7d714beb8c1"
+ },
+ "commands": [
+  {
+   "argv": [
+    "sw_vers"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 66,
+   "sha256_of_exact_bytes": "1367cb95da30c8b7c0038bee2b2c889d8aa3131a053ae52e1e5f9c8adcf82b50"
+  },
+  {
+   "argv": [
+    "sysctl",
+    "-n",
+    "machdep.cpu.brand_string"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 13,
+   "sha256_of_exact_bytes": "fbad599b7d522951e3c83b238a4c5034a5d189a205e12bc02867fdd3fcea1313"
+  },
+  {
+   "argv": [
+    "sysctl",
+    "-n",
+    "hw.ncpu"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 3,
+   "sha256_of_exact_bytes": "25d4f2a86deb5e2574bb3210b67bb24fcc4afb19f93a7b65a057daa874a9d18e"
+  },
+  {
+   "argv": [
+    "sysctl",
+    "-n",
+    "hw.perflevel0.physicalcpu"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 2,
+   "sha256_of_exact_bytes": "f0b5c2c2211c8d67ed15e75e656c7862d086e9245420892a7de62cd9ec582a06"
+  },
+  {
+   "argv": [
+    "sysctl",
+    "-n",
+    "hw.perflevel1.physicalcpu"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 2,
+   "sha256_of_exact_bytes": "06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7"
+  },
+  {
+   "argv": [
+    "sysctl",
+    "-n",
+    "hw.memsize"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 12,
+   "sha256_of_exact_bytes": "bc8e5e8f6d4cc4b2f76d301db0b0ec3604427849c2329134fa56a750c28aaf5f"
+  },
+  {
+   "argv": [
+    "pmset",
+    "-g",
+    "batt"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 106,
+   "sha256_of_exact_bytes": "2371e6a80942f312f1749099e81221981adabb25683d777717361a978f088c70"
+  },
+  {
+   "argv": [
+    "pmset",
+    "-g",
+    "therm"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 146,
+   "sha256_of_exact_bytes": "96de6076213225f787270bff80efd2011e0ad142953c37697dc547f77d302892"
+  },
+  {
+   "argv": [
+    "pmset",
+    "-g"
+   ],
+   "rc": 0,
+   "error": null,
+   "bytes": 409,
+   "sha256_of_exact_bytes": "94f3ce2780966eee6f188862df377ff7d8a382c84be9e16f24fac89e87b9f80d"
+  }
+ ],
+ "note": "cmd_outputs.txt holds the output text with CRLF turned into LF; the SHA-256 above is of the exact bytes."
+}

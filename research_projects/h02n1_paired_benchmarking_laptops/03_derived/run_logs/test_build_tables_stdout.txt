@@ -1,0 +1,6 @@
+baseline build: 837 distinct ids read
+A (removed id is named): 0 of 837 failed; B (null value is handled): 0 failures; 5 s
+C ok: an unknown label code stops the build
+D ok: a missing bound is announced in the note of table S6
+E ok: a missing median is announced in the note of table S7
+TEST OK

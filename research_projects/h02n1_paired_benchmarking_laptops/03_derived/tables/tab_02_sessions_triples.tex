@@ -1,0 +1,41 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Sessions, comparisons and machine-state labels, per series. A triple is one comparison made by all three layouts; none was dropped.}\label{tab:sessions}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{6.3cm}rr@{}}
+\toprule
+\textbf{Item} & \textbf{Main series} & \textbf{Replication}\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Sessions}}\\
+Planned & 6 complete & 18\\
+Started & 6 & 18\\
+Complete & 6 & 18\\
+Partial; integrity-void; refused on a method rule; truncated log lines & 0 in each & 0 in each\\
+Start refused before measuring\textsuperscript{a} & 0 & 6\\
+Machine hours of the sessions & 3.33 & 10.02\\
+Calendar span, first start to last end (h)\textsuperscript{b} & 30.9 & 13.0\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Comparisons (triples)}}\\
+Run & 90 & 270\\
+Valid & 90 & 270\\
+Valid A/A & 60 & 180\\
+Valid injected-5\% & 30 & 90\\
+Voided by a validity rule (each of six rules) & 0 in each & 0 in each\\
+DUET pairs started late (skewed) & 0 & 0\\
+DUET pairs replaced & 0 & 0\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Machine state during the comparison\textsuperscript{c} (cells: triples; valid A/A; DUET pairs replaced)}}\\
+quiet & 4; 2; 0 & 1; 1; 0\\
+user present & 29; 19; 0 & 0; 0; 0\\
+background busy & 57; 39; 0 & 269; 179; 0\\
+unclear & 0; 0; 0 & 0; 0; 0\\
+User-present A/A by session\textsuperscript{b} & 0, 0, 9, 10, 0, 0 & 0 in each of 18\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Sensitivity coverage}}\\
+S2: A/A triples (first 10 DUET pairs, any skew) & 60 & 180\\
+S2: A/A triples that the rule on late DUET starts (sides more than 40 ms apart) would void & 0 & 0\\
+S3: A/A triples (sessions without a state change) & 60 & 180\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,All of the 6 refused starts of the replication have the same reason: fewer than 60 minutes since the last main session ended (ledger copy of the replication series). \quad \textsuperscript{b}\,Calendar span and the user-present counts per session are a data description computed after the results were seen (online appendix, Table S4). \quad \textsuperscript{c}\,User present: the shortest time since the last keyboard or pointer input over four readings is under 120 s. Background busy: otherwise, if the median CPU use of all other processes is at least 100\% of one core. Quiet: otherwise. Unclear: a reading is missing and could change the label. Work done by software agents is not seen by the first label, only in the total load.}
+\end{table*}

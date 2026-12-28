@@ -1,0 +1,55 @@
+{
+ "_note": "Text files in which a login name or home path was replaced by <user> or <HOME>, files from which a private chat message was removed, and checksum lists updated for them. Raw data folders are copied byte for byte.",
+ "files_redacted": [
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/session_run_logs/analysis_20261226/2_compute_metrics_stdout.txt",
+   "home_path": 1,
+   "login": 0,
+   "sha256_before": "b46189e91a8db9667f1f9a2318ba0808e56ca0e7c045f20dee7d18a69768e912",
+   "sha256_after": "6e02ee8569b473eabdd08d11d2b6d9e2e3576cf9da79af9df69af3807b640719"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/session_run_logs/analysis_20261226/3_compute_replication_stdout.txt",
+   "home_path": 1,
+   "login": 0,
+   "sha256_before": "c62978e7ee82d71f71a51432699a2894e95759f3729af5ebca33ab03a1224246",
+   "sha256_after": "a5f7f8f8c83937d7d7c09b22c94cc0f5b019f1ab8a7464ae55a120ffe8ce97fe"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_lock.md",
+   "private_message_removed": true,
+   "sha256_before": "049cf337f6106cc211580a641cf9e4b5cec3683caaaccb6934181f345c5bda7b",
+   "sha256_after": "6f53c465ff3a7cfa1778586d67744b2fa24f9451cb57a559744deb57f04e3c63"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_addendum_replication.md",
+   "private_message_removed": true,
+   "sha256_before": "6a615fe6d0f65e3b1588041ad57ef15f62f744c389a6f76361412711899a0f1f",
+   "sha256_after": "6883b790788afc79a63885f0e6645aaaaaabd9ce3bb32948aeb46ed4352e38a0"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_evidence/pl_refcheck.py",
+   "private_message_removed": true,
+   "sha256_before": "348a583210ffa8856619db851797068a3d405d38b055452a3be09ca88782ef29",
+   "sha256_after": "948183be3c889a5295d312723dea53689d5e9fbf90c78f4a123856f1fc6361b1"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_evidence/pl_refcheck_stdout.txt",
+   "private_message_removed": true,
+   "sha256_before": "d05417979ad63773b9dac4e8daf7294bdd5699e8e0fbb1ac6e36f79ffa58a6a5",
+   "sha256_after": "a71a7a400f1f77614016e01a2eba27a6ebdc6723091abdfddcdc9cf6bfd57695"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/replication/REP_SHA256.txt",
+   "checksum_updated_for": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_addendum_replication.md"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_evidence/SHA256SUMS.txt",
+   "checksum_updated_for": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_evidence/pl_refcheck.py"
+  },
+  {
+   "file": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_evidence/SHA256SUMS.txt",
+   "checksum_updated_for": "research_projects/h02n1_paired_benchmarking_laptops/02_experiments/protocol_evidence/pl_refcheck_stdout.txt"
+  }
+ ]
+}

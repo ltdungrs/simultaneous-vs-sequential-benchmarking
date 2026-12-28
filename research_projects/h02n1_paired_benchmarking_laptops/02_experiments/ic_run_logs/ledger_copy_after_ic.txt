@@ -1,0 +1,2 @@
+{"seq":1,"utc":"2026-12-24T11:56:12Z","machine":"mac","event":"IC","phase":"START","counted":true,"dir":"ic_mac_20261224T115612Z","scripts_combined":"e9fa39b51c6f47bd9c1c64ff64797093440fbead330491999ea2e7d714beb8c1"}
+{"seq":2,"utc":"2026-12-24T12:03:49Z","machine":"mac","event":"IC","phase":"RESULT","counted":true,"dir":"ic_mac_20261224T115612Z","passed":true,"n_passed":14,"failed":[],"scripts_combined":"e9fa39b51c6f47bd9c1c64ff64797093440fbead330491999ea2e7d714beb8c1","end_epoch_ns":1798113829424948000}

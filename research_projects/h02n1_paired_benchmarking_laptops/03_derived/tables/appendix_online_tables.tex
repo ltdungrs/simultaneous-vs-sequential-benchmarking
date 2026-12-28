@@ -1,0 +1,212 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Online appendix S1. Exploratory: false alarms on A/A comparisons (RMIT and DUET; SEQ is in the results table), coverage of the true value and detection of the injected 5\% slowdown, per layout (Wilson 95\% intervals).}\label{tab:s1}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{4.6cm}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Main series} & \textbf{Replication}\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{False-alarm rate}}\\
+RMIT & 0.033 [0.009, 0.114] (2/60) & 0.050 [0.027, 0.092] (9/180)\\
+DUET & 0.017 [0.003, 0.089] (1/60) & 0.044 [0.023, 0.085] (8/180)\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Coverage of the true value\textsuperscript{a}}}\\
+SEQ & 0.844 [0.756, 0.905] (76/90) & 0.937 [0.901, 0.960] (253/270)\\
+RMIT & 0.967 [0.907, 0.989] (87/90) & 0.963 [0.933, 0.980] (260/270)\\
+DUET & 0.944 [0.876, 0.976] (85/90) & 0.915 [0.875, 0.943] (247/270)\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Detection of the 5\% slowdown}}\\
+SEQ & 0.900 [0.744, 0.965] (27/30) & 0.978 [0.923, 0.994] (88/90)\\
+RMIT & 0.833 [0.664, 0.927] (25/30) & 1.000 [0.959, 1.000] (90/90)\\
+DUET & 1.000 [0.886, 1.000] (30/30) & 1.000 [0.959, 1.000] (90/90)\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,Coverage counts A/A and injected comparisons together; detection counts injected comparisons whose 95\% $t$ interval lies above 0.}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Online appendix S2. Exploratory: bias on the injected comparisons, smallest detectable slowdown, time per comparison and rank correlation.}\label{tab:s2}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.5cm}>{\raggedright\arraybackslash}p{4.05cm}>{\raggedright\arraybackslash}p{4.05cm}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Main series} & \textbf{Replication}\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Bias\textsuperscript{a}}}\\
+SEQ & 0.0042 [$-$0.0031, 0.0114] & $-$0.0019 [$-$0.0033, $-$0.0006]\\
+RMIT & 0.0007 [$-$0.0023, 0.0037] & $-$0.0003 [$-$0.0013, 0.0007]\\
+DUET & $-$0.0008 [$-$0.0019, 0.0003] & $-$0.0009 [$-$0.0017, $-$0.0001]\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Smallest detectable slowdown\textsuperscript{b}}}\\
+SEQ & 1.35\% [0.51, 2.77] & 0.56\% [0.42, 1.30]\\
+RMIT & 1.46\% [0.65, 2.75] & 0.57\% [0.44, 1.30]\\
+DUET & 0.44\% [0.27, 0.72] & 0.46\% [0.29, 0.80]\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Wall time of one comparison\textsuperscript{c}}}\\
+SEQ & 52.4 [51.6, 53.1] s & 52.9 [51.9, 53.4] s\\
+RMIT & 52.5 [51.7, 53.2] s & 52.9 [51.8, 53.4] s\\
+DUET & 27.1 [26.4, 27.7] s & 27.2 [26.7, 28.0] s\\
+\midrule
+\multicolumn{3}{@{}p{12.4cm}@{}}{\textit{Spearman rank correlation\textsuperscript{d}}}\\
+SEQ & 0.63 ($n = 60$) & 0.02 ($n = 180$)\\
+RMIT & 0.22 ($n = 60$) & 0.11 ($n = 180$)\\
+DUET & $-$0.09 ($n = 60$) & 0.04 ($n = 180$)\\
+DUET, side started first & $-$0.11 ($n = 60$) & 0.03 ($n = 180$)\\
+DUET, side started second & $-$0.08 ($n = 60$) & 0.03 ($n = 180$)\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,Mean error of the injected comparisons in ln units, true value ln 1.05; 95\% $t$ interval. \quad \textsuperscript{b}\,Median and quartiles of exp($t$ SE) $-$ 1 over the valid comparisons. \quad \textsuperscript{c}\,Median and quartiles of the seconds from the first launch to the last result of the comparison. \quad \textsuperscript{d}\,Spearman rank correlation of $|e|$ with 1 $-$ (CPU time / wall time) of the comparison; $n$ is the number of A/A comparisons; the last two rows use the CPU share of the side that started first or second.}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Online appendix S3. Exploratory: bias of SEQ and RMIT on the injected comparisons, per workload (mean error in ln units, 95\% $t$ interval). DUET is in the per-workload table of the paper.}\label{tab:s3}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm}r>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+\textbf{Workload} & \textbf{$n_{\mathrm{inj}}$} & \textbf{SEQ bias} & \textbf{RMIT bias}\\
+\midrule
+\multicolumn{4}{@{}p{12.4cm}@{}}{\textit{Main series}}\\
+\texttt{sqlite\_\allowbreak agg} & 6 & 0.0078 [$-$0.0050, 0.0205] & $-$0.0034 [$-$0.0084, 0.0016]\\
+\texttt{json\_\allowbreak roundtrip} & 6 & $-$0.0011 [$-$0.0099, 0.0078] & 0.0016 [$-$0.0042, 0.0074]\\
+\texttt{zlib\_\allowbreak roundtrip} & 6 & 0.0015 [$-$0.0210, 0.0241] & 0.0009 [$-$0.0050, 0.0068]\\
+\texttt{sha256\_\allowbreak chain} & 6 & 0.0114 [$-$0.0251, 0.0478] & 0.0025 [$-$0.0134, 0.0185]\\
+\texttt{py\_\allowbreak nbody} & 6 & 0.0012 [$-$0.0117, 0.0142] & 0.0018 [$-$0.0040, 0.0076]\\
+\midrule
+\multicolumn{4}{@{}p{12.4cm}@{}}{\textit{Replication}}\\
+\texttt{sqlite\_\allowbreak agg} & 18 & $-$0.0024 [$-$0.0061, 0.0012] & 0.0006 [$-$0.0011, 0.0023]\\
+\texttt{json\_\allowbreak roundtrip} & 18 & $-$0.0009 [$-$0.0021, 0.0002] & 0.0001 [$-$0.0013, 0.0015]\\
+\texttt{zlib\_\allowbreak roundtrip} & 18 & 0.0003 [$-$0.0010, 0.0015] & $-$0.0012 [$-$0.0023, $-$0.0001]\\
+\texttt{sha256\_\allowbreak chain} & 18 & $-$0.0029 [$-$0.0076, 0.0018] & $-$0.0007 [$-$0.0041, 0.0027]\\
+\texttt{py\_\allowbreak nbody} & 18 & $-$0.0035 [$-$0.0072, 0.0001] & $-$0.0003 [$-$0.0037, 0.0031]\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Online appendix S4. Data description, computed after the results were seen: local start and end of every session, valid A/A comparisons and those labelled user present, calendar span.}\label{tab:s4}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.2cm}rr@{}}
+\toprule
+\textbf{Session} & \textbf{Start (local)\textsuperscript{a}} & \textbf{End (local)} & \textbf{Valid A/A} & \textbf{User present}\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Main series}}\\
+1 & 2026-12-24 19:31 & 2026-12-24 20:04 & 10 & 0\\
+2 & 2026-12-24 21:07 & 2026-12-24 21:39 & 10 & 0\\
+3 & 2026-12-25 09:03 & 2026-12-25 09:36 & 10 & 9\\
+4 & 2026-12-25 10:48 & 2026-12-25 11:23 & 10 & 10\\
+5 & 2026-12-26 00:06 & 2026-12-26 00:39 & 10 & 0\\
+6 & 2026-12-26 01:52 & 2026-12-26 02:25 & 10 & 0\\
+\multicolumn{5}{@{}p{12.4cm}@{}}{Calendar span of the main series, first start to last end: 30.9 h}\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Replication}}\\
+101 & 2026-12-26 03:28 & 2026-12-26 04:00 & 10 & 0\\
+102 & 2026-12-26 04:11 & 2026-12-26 04:44 & 10 & 0\\
+103 & 2026-12-26 04:54 & 2026-12-26 05:27 & 10 & 0\\
+104 & 2026-12-26 05:37 & 2026-12-26 06:10 & 10 & 0\\
+105 & 2026-12-26 06:20 & 2026-12-26 06:53 & 10 & 0\\
+106 & 2026-12-26 07:04 & 2026-12-26 07:36 & 10 & 0\\
+107 & 2026-12-26 07:47 & 2026-12-26 08:20 & 10 & 0\\
+108 & 2026-12-26 08:30 & 2026-12-26 09:04 & 10 & 0\\
+109 & 2026-12-26 09:14 & 2026-12-26 09:48 & 10 & 0\\
+110 & 2026-12-26 09:59 & 2026-12-26 10:33 & 10 & 0\\
+111 & 2026-12-26 10:43 & 2026-12-26 11:17 & 10 & 0\\
+112 & 2026-12-26 11:27 & 2026-12-26 12:01 & 10 & 0\\
+113 & 2026-12-26 12:12 & 2026-12-26 12:45 & 10 & 0\\
+114 & 2026-12-26 12:55 & 2026-12-26 13:29 & 10 & 0\\
+115 & 2026-12-26 13:40 & 2026-12-26 14:14 & 10 & 0\\
+116 & 2026-12-26 14:24 & 2026-12-26 14:58 & 10 & 0\\
+117 & 2026-12-26 15:08 & 2026-12-26 15:42 & 10 & 0\\
+118 & 2026-12-26 15:53 & 2026-12-26 16:27 & 10 & 0\\
+\multicolumn{5}{@{}p{12.4cm}@{}}{Calendar span of the replication, first start to last end: 13.0 h}\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,Local time of the measuring Mac, UTC+7. The end is the last checkpoint written by the session.}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Online appendix S5. Exploratory, computed after the results were seen: diagnostics of the DUET layout, every value, both series (main, replication).}\label{tab:s5}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}rrrrrr@{}}
+\toprule
+\textbf{Workload}\textsuperscript{a} & \multicolumn{2}{c}{\textbf{X3 (\%)}\textsuperscript{b}} & \multicolumn{2}{c}{\textbf{X4a (ln)}\textsuperscript{c}} & \multicolumn{2}{c}{\textbf{X4b (\%)}\textsuperscript{d}}\\
+& \textbf{main} & \textbf{repl.} & \textbf{main} & \textbf{repl.} & \textbf{main} & \textbf{repl.}\\
+\midrule
+All workloads & 2.18 & 2.34 & 0.00027 & 0.00002 & 2.23 & 2.01\\
+\texttt{sqlite\_\allowbreak agg} & 2.16 & 1.95 & $-$0.00084 & 0.00034 & 2.00 & 1.88\\
+\texttt{json\_\allowbreak roundtrip} & 2.07 & 1.95 & 0.00109 & 0.00001 & 2.08 & 1.71\\
+\texttt{zlib\_\allowbreak roundtrip} & 0.62 & 1.74 & 0.00014 & $-$0.00038 & 1.67 & 1.62\\
+\texttt{sha256\_\allowbreak chain} & 4.64 & 3.34 & 0.00009 & 0.00017 & 4.03 & 2.80\\
+\texttt{py\_\allowbreak nbody} & 1.44 & 2.73 & 0.00084 & $-$0.00002 & 1.37 & 2.02\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,Comparisons behind the cells (main series, replication): X3 60 and 180 all workloads, 12 and 36 per workload; X4 30 and 90 all workloads, 6 and 18 per workload. \quad \textsuperscript{b}\,X3: percent by which a run takes longer inside a DUET pair than when it runs alone (valid A/A comparisons; both sides; the ten used pairs against the twenty solo runs of SEQ and RMIT). \quad \textsuperscript{c}\,X4a: bias of DUET in ln units when only the first 20 sub-blocks of both sides are used (valid injected comparisons; the true value is 0 because the work is equal). \quad \textsuperscript{d}\,X4b: percent by which the 21st sub-block of side B runs faster than its first 20 sub-blocks inside a DUET pair (valid injected comparisons).}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Online appendix S6. Exploratory, chosen and computed after the results were seen (2026-12-26): ratios of two medians of $|e|$ of the valid A/A comparisons (analysis S6 also uses the injected ones), with the ratio of means $\rho$ below each for comparison.}\label{tab:s6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}p{2.9cm}r>{\raggedright\arraybackslash}p{2.9cm}r@{}}
+\toprule
+\textbf{Quantity} & \textbf{Main series} & \textbf{$n$} & \textbf{Replication} & \textbf{$n$}\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Ratio of two medians (first row of each pair) and the ratio of means $\rho$ (second row)\textsuperscript{a}\textsuperscript{b}\textsuperscript{c}}}\\
+SEQ/DUET, all A/A comparisons & 3.57 [1.70, 8.57] & 60 & 1.54 [1.05, 2.23] & 180\\
+\quad $\rho$, ratio of means & 4.69 [3.04, 7.28] &  & 1.99 [1.54, 2.53] & \\
+RMIT/DUET, all A/A comparisons & 3.35 [1.84, 7.97] & 60 & 1.43 [1.00, 2.03] & 180\\
+\quad $\rho$, ratio of means & 2.93 [2.05, 4.30] &  & 1.59 [1.24, 2.02] & \\
+SEQ/RMIT, all A/A comparisons & 1.06 [0.66, 1.46] & 60 & 1.08 [0.80, 1.46] & 180\\
+\quad $\rho$, ratio of means & 1.60 [1.18, 2.15] &  & 1.25 [1.01, 1.55] & \\
+SEQ/DUET, user present & 23.93 [5.81, 56.24] & 19 & not computed & 0\\
+\quad $\rho$, ratio of means & 15.18 [7.38, 35.19] &  & n = 0 & \\
+SEQ/DUET, background busy & 1.51 [0.90, 5.04] & 39 & 1.54 [1.04, 2.22] & 179\\
+\quad $\rho$, ratio of means & 1.86 [1.08, 3.27] &  & 1.99 [1.54, 2.53] & \\
+SEQ/DUET and $\rho$, quiet & not computed & 2 & not computed & 1\\
+SEQ/DUET, block 1 (101--106) & not applicable &  & 2.08 [1.09, 3.32] & 60\\
+\quad $\rho$ (97.5\% interval) & not applicable &  & 2.48 [1.41, 4.27] & \\
+SEQ/DUET, block 2 (107--112) & not applicable &  & 1.62 [0.95, 2.54] & 60\\
+\quad $\rho$ (97.5\% interval) & not applicable &  & 1.76 [1.16, 2.80] & \\
+SEQ/DUET, block 3 (113--118) & not applicable &  & 0.87 [0.64, 1.86] & 60\\
+\quad $\rho$ (97.5\% interval) & not applicable &  & 1.75 [1.11, 2.69] & \\
+SEQ/DUET, analysis S6 & 3.16 [1.75, 5.93] & 90 & 1.24 [0.94, 1.70] & 270\\
+\quad $\rho$, ratio of means & 4.88 [3.49, 6.83] &  & 1.76 [1.44, 2.15] & \\
+S4, smallest ratio of medians & 2.10 [1.19, 6.29] (session 4) &  & 1.34 [0.94, 2.09] (session 103) & \\
+S4, smallest lower bound & 1.19 (session 4) &  & 0.94 (session 103) & \\
+S4, runs whose interval contains 1 & 0 of 6 &  & 5 of 18 & \\
+\quad $\rho$, smallest & 2.64 (session 4) &  & 1.88 (session 113) & \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{flushleft}\footnotesize \textsuperscript{a}\,A ratio of two medians, not a median of ratios; 95\% nominal interval: per session $n_h-1$ comparisons drawn with replacement (the same for all layouts), 10000 times, seed 20261224, as for $\rho$. Control: for all A/A comparisons, blocks, analysis S6 and the omit-one runs (S4, the omitted session in brackets) the same draws give the locked interval of $\rho$ for the ratio of the sums (the script requires it); for the machine states the bounds are stored, not compared. A machine state with fewer than 12 comparisons is not estimated. The $\rho$ intervals under the blocks are the locked 97.5\% ones, all others 95\%. The two series are compared by medians in Table~\ref{tab:s7} (D, exploratory); that comparison does not decide whether the series differ, and the outcome fixed in advance, computed on $\rho$, is untouched. \quad \textsuperscript{b}\,Intervals of a ratio of medians that contain 1: main series: SEQ/RMIT, all A/A comparisons; SEQ/DUET, background busy. Replication: RMIT/DUET, all A/A comparisons; SEQ/RMIT, all A/A comparisons; SEQ/DUET, block 2; SEQ/DUET, block 3; SEQ/DUET, analysis S6; SEQ/DUET, analysis S4 omitting sessions 101, 103, 104, 109, 112. Two of these lie close to the edge and depend on the bootstrap seed, so no conclusion should rest on them: the omit-one runs of the replication whose interval contains 1 (5 of 18) and the replication's RMIT/DUET interval (lower bound 0.9993). \quad \textsuperscript{c}\,Ratios of medians below 1: replication: SEQ/DUET, block 3 (0.87). Table~\ref{tab:s7}, note a, lists the scopes where the median of DUET is not below that of SEQ, including workloads, which have no row here: Repl. block 3 (replication); zlib\_roundtrip (replication); py\_nbody (main series).\end{flushleft}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Online appendix S7. Exploratory, chosen and computed after the results were seen (2026-12-26): medians of the absolute error $|e|$ (ln units), SEQ / RMIT / DUET, with the number $n$ of comparisons, and the comparison of the two series by medians.}\label{tab:s7}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.25cm}>{\raggedright\arraybackslash}p{3.9cm}r>{\raggedright\arraybackslash}p{3.9cm}r@{}}
+\toprule
+\textbf{Scope} & \textbf{Main series} & \textbf{$n$} & \textbf{Replication} & \textbf{$n$}\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Median of $|e|$ for SEQ / RMIT / DUET\textsuperscript{a}\textsuperscript{b}}}\\
+All valid A/A~comparisons & 0.00528 / 0.00496 / 0.00148 & 60 & 0.00208 / 0.00193 / 0.00136 & 180\\
+User present & 0.01871 / 0.00902 / 0.00078 & 19 & not computed & 0\\
+Background busy & 0.00346 / 0.00326 / 0.00230 & 39 & 0.00212 / 0.00195 / 0.00137 & 179\\
+Repl. block 1 & not applicable &  & 0.00242 / 0.00231 / 0.00117 & 60\\
+Repl. block 2 & not applicable &  & 0.00175 / 0.00190 / 0.00108 & 60\\
+Repl. block 3 & not applicable &  & 0.00178 / 0.00160 / 0.00204 & 60\\
+Analysis S6 (A/A and injected~together) & 0.00468 / 0.00461 / 0.00148 & 90 & 0.00193 / 0.00206 / 0.00155 & 270\\
+\texttt{sqlite\_\allowbreak agg} & 0.00365 / 0.00317 / 0.00241 & 12 & 0.00152 / 0.00152 / 0.00121 & 36\\
+\texttt{json\_\allowbreak roundtrip} & 0.00180 / 0.00310 / 0.00122 & 12 & 0.00178 / 0.00161 / 0.00124 & 36\\
+\texttt{zlib\_\allowbreak roundtrip} & 0.00526 / 0.00443 / 0.00081 & 12 & 0.00171 / 0.00184 / 0.00248 & 36\\
+\texttt{sha256\_\allowbreak chain} & 0.01150 / 0.01438 / 0.00030 & 12 & 0.00127 / 0.00161 / 0.00041 & 36\\
+\texttt{py\_\allowbreak nbody} & 0.00567 / 0.00903 / 0.00608 & 12 & 0.00683 / 0.00474 / 0.00367 & 36\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Comparison of the two series by medians: $D = \ln R_{\mathrm{rep}} - \ln R_{\mathrm{main}}$, $R$ the ratio of the two medians SEQ/DUET of all A/A comparisons of a series\textsuperscript{c}}}\\
+$D$ by medians & \multicolumn{4}{@{}>{\raggedright\arraybackslash}p{9.5cm}@{}}{$-$0.84; 97.5\% interval [$-$1.92, 0.10]; 95\% interval [$-$1.81, 0.01]; 94\% interval [$-$1.78, $-$0.02]}\\
+$D$ by $\rho$ (locked) & \multicolumn{4}{@{}>{\raggedright\arraybackslash}p{9.5cm}@{}}{$-$0.858; 97.5\%~interval~[$-$1.430,~$-$0.294]; 94\%~interval~[$-$1.334,~$-$0.385]}\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{flushleft}\footnotesize \textsuperscript{a}\,Scopes where the median of DUET is not below the median of SEQ: Repl. block 3 (replication); zlib\_roundtrip (replication); py\_nbody (main series). \quad \textsuperscript{b}\,No interval is given per workload, in either series (the definition of this analysis). In the main series a workload has 2 A/A comparisons in each session, so every bootstrap replicate keeps 6 of them ($n_h-1$ per session), too few for a median. In the replication a replicate keeps 18, about as many as the 17 kept for the user-present group of the main series, which does have an interval: there the omission follows the definition, not a count. \quad \textsuperscript{c}\,Exploratory, chosen and computed after the results were seen; intervals from the same draws as the locked $D$ (10000 replicates per series, seeds 20261224 and 20261226, replicate $i$ with replicate $i$). Intervals that contain 0: 97.5\%, 95\%; that do not: 94\%. This comparison does not decide whether the two series differ; the outcome fixed in advance, computed on $\rho$, is unchanged.\end{flushleft}
+\end{table*}

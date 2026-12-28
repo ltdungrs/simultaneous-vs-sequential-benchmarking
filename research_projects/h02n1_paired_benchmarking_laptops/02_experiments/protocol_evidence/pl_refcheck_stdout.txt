@@ -1,0 +1,256 @@
+== 1. every #ID cited in protocol_lock.md exists as [ID] in pl_calc_stdout.txt or pl_size_summary_stdout.txt ==
+PASS | #B-COUNT
+PASS | #BIAS-30
+PASS | #CAL-CAP
+PASS | #CLASS
+PASS | #CONV
+PASS | #CV-DUET-k1.00
+PASS | #CV-SEQ
+PASS | #DAYS
+PASS | #DISK
+PASS | #H-CAP-1
+PASS | #H-CAP-2
+PASS | #H-PLAN-1
+PASS | #H-PLAN-2
+PASS | #IC-CAL
+PASS | #IC-CTL-BUG
+PASS | #IC-CTL-WINDOW
+PASS | #IC-CTL-cv0.010
+PASS | #IC-CTL-cv0.234
+PASS | #IC-DUR
+PASS | #IC-MEM
+PASS | #IC-RES
+PASS | #IC-SKEW
+PASS | #IC-SKEWCTL
+PASS | #IC-SYNC-p0.80
+PASS | #IC-SYNC-p0.99
+PASS | #IC-TMIN
+PASS | #IC-WARM-0.20
+PASS | #LEVELS
+PASS | #LIT-RATIO
+PASS | #MAE-MDE-n60
+PASS | #N-FLOOR
+PASS | #N-PLAN
+PASS | #OLD-PLAN
+PASS | #POWER-READS
+PASS | #RESCALE
+PASS | #RUNS-1
+PASS | #S-BOOT-SD
+PASS | #S-CHOICE
+PASS | #S-EQ-NULL-60
+PASS | #S-FD
+PASS | #S-FD-60
+PASS | #S-FD-TWO
+PASS | #S-FE
+PASS | #S-PWR15-ALL
+PASS | #S-PWR20-48
+PASS | #S-PWR20-60
+PASS | #S-WORST-FD
+PASS | #S-WORST-FE
+PASS | #SESOI
+PASS | #T-HARD
+PASS | #T-IC
+PASS | #T-NOWATCH
+PASS | #T-SESS
+PASS | #T-WATCH
+PASS | #TECH-STOP
+PASS | #TQ
+PASS | #V-TIMEOUT
+PASS | #V4-THR
+PASS | #W-15-30
+PASS | #W-27-30
+PASS | #W-3-60
+cited ids: 61 | ids defined in the two stdout files: 83
+== 2. table of P1: the four probabilities of every row equal the phase B line of pl_size_sim_stdout.txt ==
+PASS | B-00 | protocol n=60 machines=20000 ['0,0156', '0,6903', '0,0152', '0,2789'] | stdout ('60', '20000', ['0,0156', '0,6903', '0,0152', '0,2789'])
+PASS | B-01 | protocol n=60 machines=20000 ['0,0155', '0,6190', '0,0167', '0,3488'] | stdout ('60', '20000', ['0,0155', '0,6190', '0,0167', '0,3488'])
+PASS | B-02 | protocol n=60 machines=20000 ['0,7486', '0,0330', '0,0000', '0,2185'] | stdout ('60', '20000', ['0,7486', '0,0330', '0,0000', '0,2185'])
+PASS | B-03 | protocol n=60 machines=20000 ['0,7035', '0,0325', '0,0000', '0,2640'] | stdout ('60', '20000', ['0,7035', '0,0325', '0,0000', '0,2640'])
+PASS | B-04 | protocol n=60 machines=20000 ['0,0162', '0,3367', '0,0162', '0,6310'] | stdout ('60', '20000', ['0,0162', '0,3367', '0,0162', '0,6310'])
+PASS | B-05 | protocol n=60 machines=20000 ['0,0165', '0,2775', '0,0160', '0,6900'] | stdout ('60', '20000', ['0,0165', '0,2775', '0,0160', '0,6900'])
+PASS | B-06 | protocol n=60 machines=20000 ['0,5423', '0,0300', '0,0000', '0,4277'] | stdout ('60', '20000', ['0,5423', '0,0300', '0,0000', '0,4277'])
+PASS | B-07 | protocol n=60 machines=20000 ['0,5093', '0,0317', '0,0000', '0,4590'] | stdout ('60', '20000', ['0,5093', '0,0317', '0,0000', '0,4590'])
+PASS | B-08 | protocol n=48 machines=20000 ['0,0154', '0,5267', '0,0163', '0,4416'] | stdout ('48', '20000', ['0,0154', '0,5267', '0,0163', '0,4416'])
+PASS | B-09 | protocol n=48 machines=20000 ['0,0169', '0,4459', '0,0155', '0,5217'] | stdout ('48', '20000', ['0,0169', '0,4459', '0,0155', '0,5217'])
+PASS | B-10 | protocol n=48 machines=20000 ['0,6431', '0,0303', '0,0000', '0,3265'] | stdout ('48', '20000', ['0,6431', '0,0303', '0,0000', '0,3265'])
+PASS | B-11 | protocol n=48 machines=20000 ['0,5954', '0,0324', '0,0000', '0,3722'] | stdout ('48', '20000', ['0,5954', '0,0324', '0,0000', '0,3722'])
+PASS | B-12 | protocol n=48 machines=20000 ['0,0164', '0,1936', '0,0165', '0,7734'] | stdout ('48', '20000', ['0,0164', '0,1936', '0,0165', '0,7734'])
+PASS | B-13 | protocol n=48 machines=20000 ['0,0191', '0,1523', '0,0197', '0,8090'] | stdout ('48', '20000', ['0,0191', '0,1523', '0,0197', '0,8090'])
+PASS | B-14 | protocol n=48 machines=20000 ['0,4493', '0,0247', '0,0000', '0,5260'] | stdout ('48', '20000', ['0,4493', '0,0247', '0,0000', '0,5260'])
+PASS | B-15 | protocol n=48 machines=20000 ['0,4234', '0,0222', '0,0001', '0,5544'] | stdout ('48', '20000', ['0,4234', '0,0222', '0,0001', '0,5544'])
+PASS | B-16 | protocol n=60 machines=5000 ['0,9968', '0,0002', '0,0000', '0,0030'] | stdout ('60', '5000', ['0,9968', '0,0002', '0,0000', '0,0030'])
+PASS | B-17 | protocol n=60 machines=5000 ['0,9446', '0,0002', '0,0000', '0,0552'] | stdout ('60', '5000', ['0,9446', '0,0002', '0,0000', '0,0552'])
+PASS | B-18 | protocol n=48 machines=5000 ['0,9840', '0,0002', '0,0000', '0,0158'] | stdout ('48', '5000', ['0,9840', '0,0002', '0,0000', '0,0158'])
+PASS | B-19 | protocol n=48 machines=5000 ['0,8948', '0,0004', '0,0000', '0,1048'] | stdout ('48', '5000', ['0,8948', '0,0004', '0,0000', '0,1048'])
+PASS | B-20 | protocol n=60 machines=5000 ['0,2726', '0,2850', '0,0002', '0,4422'] | stdout ('60', '5000', ['0,2726', '0,2850', '0,0002', '0,4422'])
+PASS | B-21 | protocol n=60 machines=5000 ['1,0000', '0,0000', '0,0000', '0,0000'] | stdout ('60', '5000', ['1,0000', '0,0000', '0,0000', '0,0000'])
+PASS | B-22 | protocol n=60 machines=5000 ['0,7146', '0,0328', '0,0000', '0,2526'] | stdout ('60', '5000', ['0,7146', '0,0328', '0,0000', '0,2526'])
+PASS | B-23 | protocol n=60 machines=5000 ['0,0000', '0,0000', '0,9942', '0,0058'] | stdout ('60', '5000', ['0,0000', '0,0000', '0,9942', '0,0058'])
+PASS | B-24 | protocol n=60 machines=5000 ['0,1836', '0,1700', '0,0008', '0,6456'] | stdout ('60', '5000', ['0,1836', '0,1700', '0,0008', '0,6456'])
+PASS | B-25 | protocol n=60 machines=5000 ['0,9992', '0,0000', '0,0000', '0,0008'] | stdout ('60', '5000', ['0,9992', '0,0000', '0,0000', '0,0008'])
+PASS | B-26 | protocol n=60 machines=5000 ['0,5156', '0,0296', '0,0000', '0,4548'] | stdout ('60', '5000', ['0,5156', '0,0296', '0,0000', '0,4548'])
+PASS | B-27 | protocol n=60 machines=5000 ['0,0000', '0,0000', '0,9428', '0,0572'] | stdout ('60', '5000', ['0,0000', '0,0000', '0,9428', '0,0572'])
+PASS | rows in protocol 28, phase B rows in stdout 28
+== 3. ranges quoted in the text equal the lines of pl_size_summary_stdout.txt ==
+PASS | [S-FD] [('0.0308', '0.0387')] quoted in the protocol with decimal commas
+PASS | [S-FD-60] [('0.0308', '0.0325')] quoted in the protocol with decimal commas
+PASS | [S-FD-TWO] [('0.0607', '0.0759')] quoted in the protocol with decimal commas
+PASS | [S-FE] [('0.0222', '0.0330')] quoted in the protocol with decimal commas
+PASS | [S-EQ-NULL-60] [('0.6190', '0.6903'), ('0.2775', '0.3367')] quoted in the protocol with decimal commas
+PASS | [S-PWR15-ALL] [('0.5093', '0.7486')] quoted in the protocol with decimal commas
+PASS | [S-PWR20-60] [('0.9446', '0.9968')] quoted in the protocol with decimal commas
+PASS | [S-PWR20-48] [('0.8948', '0.9840')] quoted in the protocol with decimal commas
+PASS | [S-MCSE] [('0.0012', '0.0014')] quoted in the protocol with decimal commas
+PASS | [S-WORST-FD] 0.0414 HELD
+PASS | [S-WORST-FE] 0.0355 HELD
+PASS | [S-ROUND] 0.031 to 0.039 in the plain-language summary
+PASS | [S-ROUND] 0.94 to 1.00 in the plain-language summary
+PASS | [S-ROUND] 0.51 to 0.75 in the plain-language summary
+PASS | pl_calc.py constants equal the simulation's choice a_nom=0.025, a_eq=0.03
+PASS | interval levels 97.5% / 94% and their percentiles stated in the protocol
+== 4. headline numbers of the summary, P3, P4 and P6 appear on the cited pl_calc line ==
+PASS | [T-SESS] has '40.4 min' and the protocol has '40,4'
+PASS | [T-IC] has '8.0 min; watchdog 19 min, occupies at most 20 min' and the protocol has '8,0'
+PASS | [T-WATCH] has 'after 68 min' and the protocol has '68 phút'
+PASS | [T-WATCH] has 'at most 70 min' and the protocol has '70 phút'
+PASS | [T-NOWATCH] has '5.0 h per session' and the protocol has '5 giờ'
+PASS | [H-PLAN-1] has '= 4.17 h' and the protocol has '4,17'
+PASS | [H-CAP-1] has '= 10.33 h' and the protocol has '10,33'
+PASS | [H-PLAN-2] has '8.34 h' and the protocol has '8,34'
+PASS | [H-CAP-2] has '20.67 h' and the protocol has '20,67'
+PASS | [N-PLAN] has 'A/A triples 60, injected triples 30' and the protocol has '60 bộ ba A/A'
+PASS | [N-FLOOR] has '= 48 valid A/A triples' and the protocol has '48'
+PASS | [N-FLOOR] has '= 12 valid triples of which at least 80% of 10 = 8 are A/A' and the protocol has 'ít nhất 12 hợp lệ trong đó ít nhất 8 là A/A'
+PASS | [IC-SKEW] has '40 ms' and the protocol has '40 ms'
+PASS | [V-TIMEOUT] has '20 s' and the protocol has '20 giây'
+PASS | [SESOI] has '2.25 times' and the protocol has '2,25'
+PASS | [CV-SEQ] has '3.68%' and the protocol has '3,7%'
+PASS | [DAYS] has '>= 3 days' and the protocol has 'ít nhất 3 ngày'
+PASS | [CAL-CAP] has '21 days' and the protocol has '21 ngày'
+PASS | [T-AA] has '148.5 s' and the protocol has '2,5 phút'
+PASS | [IC-DUR] has '0.99 s to 1.25 s' and the protocol has '[0,99 ; 1,25]'
+PASS | [IC-SKEWCTL] has '0.18 s to 0.40 s' and the protocol has '[0,18 ; 0,40]'
+PASS | [IC-TMIN] has '30 s' and the protocol has '30 giây'
+PASS | [V4-THR] has 'Limit 0.1 s' and the protocol has '0,1 giây'
+PASS | [POWER-READS] has 'about 58 s' and the protocol has '58 giây'
+PASS | [IC-MEM] has '256 MiB' and the protocol has '256 MiB'
+PASS | [LEVELS] has 'percentiles 1.25 and 98.75' and the protocol has '1,25 và 98,75'
+PASS | [B-COUNT] has 'B = 10000' and the protocol has '10 000'
+PASS | [CLASS] has 'at least 12 valid A/A triples' and the protocol has 'dưới 12 bộ ba A/A'
+PASS | [IC-CTL-BUG] has 'cannot expose: a unit error common to both sides' and the protocol has 'không lộ được lỗi đơn vị chung'
+PASS | [DISK] has '1 GB' and the protocol has '1 GB'
+== 5. sentences quoted from sources are present, character for character, in the cited files ==
+PASS | N1_revised_log.txt :: We did not examine the synchronized interference of benchmarks in dept
+PASS | N1_revised_log.txt :: More measurements could also examine the required number of runs to ac
+PASS | N1_revised_log.txt :: the results were similar in the cloud and bare-metal environments
+PASS | NEEDS_USER.md :: [message removed]
+PASS | NEEDS_USER.md :: [message removed]
+PASS | NEEDS_USER.md :: [message removed]
+PASS | NEEDS_USER.md :: the instrument check and the sessions that an agent can start on this 
+PASS | tosem_3838807_access_stdout.txt :: a personal laptop
+PASS | tosem_3838807_access_stdout.txt :: hardware optimizations, system settings, and runtime options
+PASS | mac_round2_docs_stdout.txt :: will continue to increment while the system is asleep
+PASS | mac_round2_docs_stdout.txt :: in the same manner as CLOCK_MONOTONIC_RAW, but that does not increment
+PASS | win_clock_docs_log.txt :: The unbiased interrupt-time count does not include time the system spe
+PASS | devices.json :: PRIMARY and only required measurement machine
+PASS | devices.json :: OPTIONAL EXTENSION ONLY
+== 6. repo paths named in protocol_lock.md exist ==
+PASS | 00_meta/devices.json
+PASS | 00_meta/venue_lock.json
+PASS | 00_meta/word_budget.json
+PASS | 06_reviews/checks/protocol_round1/revp1_clock_docs_stdout.txt
+PASS | 06_reviews/checks/protocol_round1/revp1_size_sim_stdout.txt
+PASS | 06_reviews/review_protocol_round1.md
+PASS | 06_reviews/review_protocol_round2.md
+PASS | 06_reviews/review_protocol_round3.md
+PASS | h02_cross_hardware_latency/HANDOVER_H02_2026-12-10.md
+PASS | h02_cross_hardware_latency/HOST_ACTIONS_LOG.md
+PASS | h02_cross_hardware_latency/harness/
+PASS | h02_cross_hardware_latency/pivot_2026-12-23/evidence/N1_revised_log.txt
+PASS | h02_cross_hardware_latency/pivot_2026-12-23/investor_H02_N1_round1.md
+PASS | h02_cross_hardware_latency/pivot_2026-12-23/investor_evidence_N1/investor_producer_quotes_check_stdout.txt
+PASS | h02_cross_hardware_latency/pivot_2026-12-23/producer_H02_N1_revised_2026-12-23.md
+PASS | protocol_evidence/mac_readonly_commands_stdout.txt
+PASS | protocol_evidence/mac_round2_docs_stdout.txt
+PASS | protocol_evidence/pl_calc_stdout.txt
+PASS | protocol_evidence/pl_n1_ignore_demo_stdout.txt
+PASS | protocol_evidence/pl_n4_preflight_verbatim_stdout.txt
+PASS | protocol_evidence/pl_power_sim_stdout.txt
+PASS | protocol_evidence/pl_refcheck.py
+PASS | protocol_evidence/pl_size_summary_stdout.txt
+PASS | protocol_evidence/tosem_3838807_access_stdout.txt
+PASS | protocol_evidence/win_clock_docs_log.txt
+PASS | research_pipeline/NEEDS_USER.md
+== 7. structure and wording rules ==
+PASS | heading P1
+PASS | heading P2
+PASS | heading P3
+PASS | heading P4
+PASS | heading P5
+PASS | heading P6
+PASS | heading P7
+PASS | old harness named only once, in the forbidden column
+PASS | no command uses the shorthand T/ (code F5)
+PASS | no probability-of-success scoring by the producer (NO-QUESTIONS-1)
+PASS | no unfilled placeholder
+PASS | 14 instrument-check items, stated consistently
+PASS | no two-test family left in the decision rule
+PASS | no step waits for a user answer
+== 8. every changed block of protocol_lock.md is a row of Appendix F (27e9ec20a to aabaeaba1) or Appendix G (aabaeaba1 to this file) ==
+PASS | Appendix F is byte-identical to the one of aabaeaba1
+PASS | git diff against 27e9ec20a ran and found 16 changed blocks
+PASS | Appendix F present
+PASS | changed block old 1 -> new 1 has the row '| 1 | 1 |'
+PASS | changed block old — -> new 7 has the row '| — | 7 |'
+PASS | changed block old 400 -> new 401 has the row '| 400 | 401 |'
+PASS | changed block old 409-410 -> new 410-414 has the row '| 409-410 | 410-414 |'
+PASS | changed block old 516 -> new 520-521 has the row '| 516 | 520-521 |'
+PASS | changed block old 561-562 -> new 566-574 has the row '| 561-562 | 566-574 |'
+PASS | changed block old 582 -> new 594 has the row '| 582 | 594 |'
+PASS | changed block old 584 -> new 596-598 has the row '| 584 | 596-598 |'
+PASS | changed block old 616-618 -> new 630-632 has the row '| 616-618 | 630-632 |'
+PASS | changed block old 651 -> new 665 has the row '| 651 | 665 |'
+PASS | changed block old — -> new 667 has the row '| — | 667 |'
+PASS | changed block old — -> new 671-679 has the row '| — | 671-679 |'
+PASS | changed block old 669 -> new 693-694 has the row '| 669 | 693-694 |'
+PASS | changed block old — -> new 727-731 has the row '| — | 727-731 |'
+PASS | changed block old — -> new 788 has the row '| — | 788 |'
+PASS | the block of new lines 822-850 is Appendix F itself (heading on line 823), a pure addition
+PASS | rows in Appendix F 15 = changed blocks outside the appendix 15
+PASS | git diff against aabaeaba1 ran and found 7 changed blocks
+PASS | Appendix G present
+PASS | changed block old 1 -> new 1 has the row '| 1 | 1 |'
+PASS | changed block old 7 -> new 7 has the row '| 7 | 7 |'
+PASS | changed block old 520 -> new 520 has the row '| 520 | 520 |'
+PASS | changed block old 731 -> new 731 has the row '| 731 | 731 |'
+PASS | changed block old — -> new 778-780 has the row '| — | 778-780 |'
+PASS | changed block old — -> new 792 has the row '| — | 792 |'
+PASS | the block of new lines 855-883 is Appendix G itself (heading on line 856), a pure addition
+PASS | rows in Appendix G 6 = changed blocks outside the appendix 6
+== 9. round 3: points N1, N2 and the unchanged simulation ==
+PASS | pl_n1_ignore_demo_stdout.txt ends with RESULT: ALL PASS
+PASS | demo stdout has: COMMIT INCOMPLETE sess_mac_03_20270103T000000Z: 3/7 manifest files in HEAD
+PASS | demo stdout has: COMMITTED sess_mac_01_20270101T000000Z: 7/7 manifest files in HEAD, 7/7 blob has
+PASS | demo stdout has: COMMITTED ic_mac_20270101T000000Z: 4/4 manifest files in HEAD, 4/4 blob hashes m
+PASS | demo stdout has: COMMITTED state_mac_20270101T000000Z: 3/3 manifest files in HEAD, 3/3 blob hashe
+PASS | demo stdout has: names tested: 22; ignored: 5; every ignored name ends in .jsonl: True
+PASS | demo stdout has: names still ignored after the topic-level file exists: 0
+PASS | the protocol quotes the demo's counts 3/7, 7/7, 4/4, 3/3 and 5
+PASS | the printed commit command is `git add -f -- <folder>`; no plain `git add <folder>` line is left
+PASS | the --committed check and the line it must print are stated
+PASS | topic-level .gitignore rule and its pre-flight row are stated
+PASS | GO for sessions names the required verdict, who writes GO.json and what --go checks
+PASS | pre-flight row classified as a counted refusal: cây git ở phần script không sạch
+PASS | pre-flight row classified as a counted refusal: `grep` thấy đường dẫn của cách đo cũ
+PASS | pre-flight row classified as a counted refusal: thuộc tính xuống dòng của `raw/` chưa đặt
+PASS | pl_size_sim.py unchanged since 27e9ec20a (SHA-256 6a20f5b2fd035579...) and the hash is quoted in Appendix F
+PASS | pl_size_sim_stdout.txt unchanged since 27e9ec20a (SHA-256 b2f5337cdcd6a543...) and the hash is quoted in Appendix F
+== 10. series s2: point N4, the ignore row of P5 ==
+PASS | one ignore row in P5, printed without -v
+PASS | the command and the expected cell of that row are, character for character, the ones pl_n4_preflight_verbatim.py ran in the two states
+PASS | pl_n4_preflight_verbatim_stdout.txt ends with RESULT: ALL PASS
+PASS | verbatim run has: L520, set-up in place: expected result met (must be: met)
+PASS | verbatim run has: L520, topic-level .gitignore missing: expected result NOT met (must be: NOT met)
+PASS | verbatim run has: L520, text of aabaeaba1, set-up in place: expected result NOT met (must be: NOT met)
+PASS | Appendix G names exactly the 11 rows that could not be run: 517, 521, 522, 523, 524, 527, 528, 529, 530, 531, 532
+RESULT: ALL PASS

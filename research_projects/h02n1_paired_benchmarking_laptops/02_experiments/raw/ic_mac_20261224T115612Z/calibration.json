@@ -1,0 +1,98 @@
+{
+ "machine": "mac",
+ "python_version": "3.15.3",
+ "os_version": "15.7.7",
+ "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+ "logical_cpus": 11,
+ "pin_cpus": null,
+ "created_utc": "2026-12-24T11:56:12Z",
+ "t0_s": 2.0,
+ "scripts_sha256": {
+  "h02n1_lib.py": "1377c57060faf3608a027a2b3c1a7aa1033898d019af759447cc30b9b148f323",
+  "h02n1_child.py": "45a1b9bfadc676bcd32afe429caab26a74bacd21b457bbd509d76eba85f162b2",
+  "00_selftest.py": "b0381f56bbca5686a6a3a0c3426157c18b17c8835366b6cfa0ec27b51cba657d",
+  "01_state_check.py": "ec99c3620bbf832fa73243e271f5ed73df7476c671db5641329e75b64ac2b821",
+  "02_instrument_check.py": "635d3b2b84a278c514b0e044567950e9222b0def54882a9a1161a2701657ae75",
+  "03_session.py": "b779b08cac9ced760c5a4bd331d95e8e56bfad8c6d355a2645f79267540f559e",
+  "04_verify_raw.py": "1e9db858b221e0ba7e4ec6a7f472b39daadcfd0e920af3e9eca2ed0776d37ae5"
+ },
+ "fingerprint": {
+  "lowpowermode": "0",
+  "os_version": "15.7.7",
+  "python_version": "3.15.3",
+  "scripts_sha256": "e9fa39b51c6f47bd9c1c64ff64797093440fbead330491999ea2e7d714beb8c1"
+ },
+ "shared_clock": "perf_counter_ns",
+ "workloads": {
+  "sqlite_agg": {
+   "n_a": 1380,
+   "sub": 69,
+   "warmup": 345,
+   "n_inj": 1449,
+   "code_n_a": "bf368d478a9414d5d0da99b6df5fe6f91cec609b372791f596c1f59c52c3b912",
+   "code_n_inj": "7682b7f19dc14b2fb3af75a5094910916dff327f88061c1e1bdf6f7cfde62f31",
+   "cal_wall_ns": [
+    2137232959,
+    2044059541,
+    2021177500
+   ]
+  },
+  "json_roundtrip": {
+   "n_a": 5120,
+   "sub": 256,
+   "warmup": 1280,
+   "n_inj": 5376,
+   "code_n_a": "f6e4e2aa8b0813d8ee3c7bcb2b063190c9f944e1bbceb8cb561fd451512967bf",
+   "code_n_inj": "32e35e12c044b569588e691b83de54b59a0155d418be575aaaf6ff777abe3c76",
+   "cal_wall_ns": [
+    2014824875,
+    2006297708,
+    2022261416
+   ]
+  },
+  "zlib_roundtrip": {
+   "n_a": 300,
+   "sub": 15,
+   "warmup": 75,
+   "n_inj": 315,
+   "code_n_a": "3698d88c496795245c424ccecd3b6bfbf1669a8953a06f0f65b1fc1ae1dc416a",
+   "code_n_inj": "cb0bb987ba70f1d46bd6d02bf13e2c1493748af87cb1fa2e2c8e32ddebb6136c",
+   "cal_wall_ns": [
+    2021165292,
+    2013272084,
+    2013681375
+   ]
+  },
+  "sha256_chain": {
+   "n_a": 5720,
+   "sub": 286,
+   "warmup": 1430,
+   "n_inj": 6006,
+   "code_n_a": "b4ea2f43a8e27e1e4278ee1ecbc9afa6f7720632694892006264f629635da478",
+   "code_n_inj": "312ad8e18b2695ddc3a68d354e0bd42981cb0b07d1d221cf36c38b7869f66a8a",
+   "cal_wall_ns": [
+    2092647333,
+    2052869458,
+    2054809708
+   ]
+  },
+  "py_nbody": {
+   "n_a": 4160,
+   "sub": 208,
+   "warmup": 1040,
+   "n_inj": 4368,
+   "code_n_a": "c342b6867ba4996bcd5d1288d620f12198840ba6fd7bde37519e53d0341eed40",
+   "code_n_inj": "564fedfc20e13085fb89bfe6375276993ed054174151f8b6f180202433a77ca2",
+   "cal_wall_ns": [
+    1989423375,
+    1994829542,
+    1964894625
+   ]
+  }
+ },
+ "ic10": {
+  "workload": "sha256_chain",
+  "n_ctl": 8580,
+  "code_n_ctl": "c58548dab676e8aa152d38094e74971cdb192606a17baeab9fa56ef17b3df778"
+ }
+}

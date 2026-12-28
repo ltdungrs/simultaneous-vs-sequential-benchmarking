@@ -1,0 +1,12 @@
+TYPED LOG of one tool result (not produced by a script): WebFetch, 2026-12-24, one request, answered.
+URL: https://learn.microsoft.com/en-us/windows/win32/api/realtimeapiset/nf-realtimeapiset-queryunbiasedinterrupttime
+Page title: QueryUnbiasedInterruptTime function (realtimeapiset.h) - Win32 apps | Microsoft Learn ; page field updated_at: 2025-07-01T18:41:00.0000000Z
+Sentences copied from the returned page text:
+Q1 | "Gets the current unbiased interrupt-time count, in units of 100 nanoseconds. The unbiased interrupt-time count does not include time the system spends in sleep or hibernation."
+Q2 | "The interrupt-time count begins at zero when the system starts and is incremented at each clock interrupt by the length of a clock tick. The exact length of a clock tick depends on underlying hardware and can vary between systems."
+Q3 | "The interrupt-time count retrieved by the QueryUnbiasedInterruptTime function reflects only the time that the system is in the working state."
+Q4 | "Unlike system time, the interrupt-time count is not subject to adjustments by users or the Windows time service."
+Q5 | Requirements table: "Minimum supported client | Windows 7, Windows 8 [desktop apps | UWP apps]" ; "DLL | Kernel32.dll"
+The companion fact (QueryPerformanceCounter keeps counting through sleep) was fetched and quoted by the reviewer, not by me:
+research_projects/h02n1_paired_benchmarking_laptops/06_reviews/review_protocol_round1.md, section 4, F2 (b), and 06_reviews/checks/protocol_round1/revp1_clock_docs_stdout.txt.
+Not verified: that the call works from a standard account on the Lenovo Legion Y545 (nobody has run anything on that machine); the length of its clock tick.

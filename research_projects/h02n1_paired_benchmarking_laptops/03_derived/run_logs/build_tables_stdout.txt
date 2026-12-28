@@ -1,0 +1,2 @@
+metrics_posthoc.json: 314 of 412 entries enter a table (248 printed as such, 66 read only to print a smallest value or a count over the omit-one runs of analysis S4); the 98 others are control bounds (equal to the locked intervals by construction), numbers of comparisons of the omit-one runs and empty groups
+TABLES OK: 5 body tables and 7 appendix tables, 1283 reads of 839 distinct ids, none missing

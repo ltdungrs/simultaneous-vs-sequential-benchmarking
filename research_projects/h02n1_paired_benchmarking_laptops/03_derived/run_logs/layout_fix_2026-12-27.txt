@@ -1,0 +1,104 @@
+Layout fix of 2026-12-27 (tables and figure 2). Host: Windows 11, Python 3.11.9, matplotlib 3.10.8, MiKTeX pdflatex.
+
+=== python 03_derived/tables/build_tables.py
+metrics_posthoc.json: 314 of 412 entries enter a table (248 printed as such, 66 read only to print a smallest value or a count over the omit-one runs of analysis S4); the 98 others are control bounds (equal to the locked intervals by construction), numbers of comparisons of the omit-one runs and empty groups
+TABLES OK: 5 body tables and 7 appendix tables, 1283 reads of 839 distinct ids, none missing
+
+=== python 03_derived/tables/test_build_tables.py
+baseline build: 837 distinct ids read
+A (removed id is named): 0 of 837 failed; B (null value is handled): 0 failures; 18 s
+C ok: an unknown label code stops the build
+D ok: a missing bound is announced in the note of table S6
+E ok: a missing median is announced in the note of table S7
+TEST OK
+
+=== python 03_derived/figures/generate_figures.py --only fig_02
+FIGURES OK: 2 files; points read: main 60, replication 180 A/A comparisons; 139 id reads (only fig_02 redrawn; the manifest holds 151 reads)
+
+=== python 03_derived/compare_layout_cells.py
+== tab:design         rows old 16 new 16 | caption identical: True | footnotes identical: True
+== tab:sessions       rows old 22 new 22 | caption identical: True | footnotes identical: True
+== tab:results        rows old 21 new 21 | caption identical: True | footnotes identical: True
+   label: 'S5: $\\rho$ with RMSE in place of MAE' [section 'Exploratory: sensitivity, analyses fixed in a'] -> 'S5: $\\rho$ with RMSE in place of~MAE' [section 'Exploratory: sensitivity, analyses fixed in a']
+== tab:replication    rows old 11 new 11 | caption identical: True | footnotes identical: True
+   VALUES DIFFER in row 'Outcome of the comparison\\textsuperscript{d}'
+      old ['differs', 'same label: yes']
+      new ['differs; same label in both series: yes']
+== tab:workload       rows old 10 new 10 | caption identical: True | footnotes identical: True
+== tab:s1             rows old 8 new 8 | caption identical: True | footnotes identical: True
+   label: 'False-alarm rate, RMIT' [section ''] -> 'RMIT' [section 'False-alarm rate']
+   label: 'False-alarm rate, DUET' [section ''] -> 'DUET' [section 'False-alarm rate']
+   label: 'Coverage of the true value, SEQ\\textsuperscript{a}' [section ''] -> 'SEQ' [section 'Coverage of the true value\\textsuperscript{a}']
+   label: 'Coverage of the true value, RMIT' [section ''] -> 'RMIT' [section 'Coverage of the true value\\textsuperscript{a}']
+   label: 'Coverage of the true value, DUET' [section ''] -> 'DUET' [section 'Coverage of the true value\\textsuperscript{a}']
+   label: 'Detection of the 5\\% slowdown, SEQ' [section ''] -> 'SEQ' [section 'Detection of the 5\\% slowdown']
+   label: 'Detection of the 5\\% slowdown, RMIT' [section ''] -> 'RMIT' [section 'Detection of the 5\\% slowdown']
+   label: 'Detection of the 5\\% slowdown, DUET' [section ''] -> 'DUET' [section 'Detection of the 5\\% slowdown']
+== tab:s2             rows old 14 new 14 | caption identical: True | footnotes identical: True
+   label: 'Bias, SEQ' [section 'Bias\\textsuperscript{a}'] -> 'SEQ' [section 'Bias\\textsuperscript{a}']
+   label: 'Bias, RMIT' [section 'Bias\\textsuperscript{a}'] -> 'RMIT' [section 'Bias\\textsuperscript{a}']
+   label: 'Bias, DUET' [section 'Bias\\textsuperscript{a}'] -> 'DUET' [section 'Bias\\textsuperscript{a}']
+   label: 'Smallest detectable slowdown, SEQ' [section 'Smallest detectable slowdown\\textsuperscript{'] -> 'SEQ' [section 'Smallest detectable slowdown\\textsuperscript{']
+   label: 'Smallest detectable slowdown, RMIT' [section 'Smallest detectable slowdown\\textsuperscript{'] -> 'RMIT' [section 'Smallest detectable slowdown\\textsuperscript{']
+   label: 'Smallest detectable slowdown, DUET' [section 'Smallest detectable slowdown\\textsuperscript{'] -> 'DUET' [section 'Smallest detectable slowdown\\textsuperscript{']
+   label: 'Wall time of one comparison, SEQ' [section 'Smallest detectable slowdown\\textsuperscript{'] -> 'SEQ' [section 'Wall time of one comparison\\textsuperscript{c']
+   label: 'Wall time of one comparison, RMIT' [section 'Smallest detectable slowdown\\textsuperscript{'] -> 'RMIT' [section 'Wall time of one comparison\\textsuperscript{c']
+   label: 'Wall time of one comparison, DUET' [section 'Smallest detectable slowdown\\textsuperscript{'] -> 'DUET' [section 'Wall time of one comparison\\textsuperscript{c']
+   label: 'Spearman, SEQ' [section 'Rank correlation\\textsuperscript{d}'] -> 'SEQ' [section 'Spearman rank correlation\\textsuperscript{d}']
+   label: 'Spearman, RMIT' [section 'Rank correlation\\textsuperscript{d}'] -> 'RMIT' [section 'Spearman rank correlation\\textsuperscript{d}']
+   label: 'Spearman, DUET' [section 'Rank correlation\\textsuperscript{d}'] -> 'DUET' [section 'Spearman rank correlation\\textsuperscript{d}']
+   label: 'Spearman, DUET, side that started first' [section 'Rank correlation\\textsuperscript{d}'] -> 'DUET, side started first' [section 'Spearman rank correlation\\textsuperscript{d}']
+   label: 'Spearman, DUET, side that started second' [section 'Rank correlation\\textsuperscript{d}'] -> 'DUET, side started second' [section 'Spearman rank correlation\\textsuperscript{d}']
+== tab:s3             rows old 10 new 10 | caption identical: True | footnotes identical: True
+== tab:s4             rows old 26 new 26 | caption identical: True | footnotes identical: True
+== tab:s5             rows old 6 new 6 | caption identical: True | footnotes identical: True
+== tab:s6             rows old 23 new 23 | caption identical: True | footnotes identical: True
+== tab:s7             rows old 14 new 14 | caption identical: True | footnotes identical: True
+   label: 'All valid A/A comparisons' [section 'Median of $|e|$ for SEQ / RMIT / DUET\\textsup'] -> 'All valid A/A~comparisons' [section 'Median of $|e|$ for SEQ / RMIT / DUET\\textsup']
+   label: 'Analysis S6 (A/A and injected together)' [section 'Median of $|e|$ for SEQ / RMIT / DUET\\textsup'] -> 'Analysis S6 (A/A and injected~together)' [section 'Median of $|e|$ for SEQ / RMIT / DUET\\textsup']
+   VALUES DIFFER in row '$D$ by $\\rho$ (locked)'
+      old ['$-$0.86; 97.5\\% interval [$-$1.43, $-$0.29]; 94\\% interval [$-$1.33, $-$0.38]']
+      new ['$-$0.858; 97.5\\%~interval~[$-$1.430,~$-$0.294]; 94\\%~interval~[$-$1.334,~$-$0.385]']
+value cells compared: 492; rows that differ: 2
+tables_sources.json: reads old 1283 new 1283; (table, id, file) sequence identical: True
+
+=== python 03_derived/compare_before_after.py --old 7df74514e --allow-changed ... (LF checkout; exit 3: the three numbers listed are the row of table S7 now printed with 3 decimals)
+old version: commit 7df74514e; new version: working tree
+1. metrics.json                 sha256 e61526f81b7ba431  equals the locked hash: True; equals the old commit: True
+1. metrics_replication.json     sha256 3541193e202f4842  equals the locked hash: True; equals the old commit: True
+2. ids read by the old tables: 839; by the new tables: 839 (of which new: 0); not read any more: 0
+2b. figures: ids read old 149, new 149, identical sets: True; raw folders and their manifests identical: True
+3. distinct numbers printed in the old tables: 475; in the new tables and appendix: 472; old numbers no longer printed: 3
+   no longer printed: 0.38
+   no longer printed: 0.86
+   no longer printed: 1.33
+4. locked output tab_01_design_machine.tex    present
+4. locked output tab_02_sessions_triples.tex  present
+4. locked output tab_03_results.tex           present
+4. locked output fig_01_errors_by_layout_state.png present
+4. locked output fig_01_errors_by_layout_state.pdf present
+4. locked output fig_02_rho_intervals.png     present
+4. locked output fig_02_rho_intervals.pdf     present
+4. locked output fig_03_duet_pair_relation.png present
+4. locked output fig_03_duet_pair_relation.pdf present
+5. metrics_posthoc.json: old entries 412, new entries 412; the old entries are the first 412 new ones, unchanged: True
+6. tab_01_design_machine.tex    CHANGED (allowed on the command line)
+6. tab_02_sessions_triples.tex  byte-identical to the old one
+6. tab_03_results.tex           CHANGED (allowed on the command line)
+6. tab_04_replication.tex       CHANGED (allowed on the command line)
+6. tab_05_per_workload.tex      byte-identical to the old one
+6. appendix table 1 of the old file: CHANGED (allowed on the command line)
+6. appendix table 2 of the old file: CHANGED (allowed on the command line)
+6. appendix table 3 of the old file: byte-identical to the old one
+6. appendix table 4 of the old file: byte-identical to the old one
+6. appendix table 5 of the old file: byte-identical to the old one
+6. appendix table 6 of the old file: CHANGED (allowed on the command line)
+6. appendix table 7 of the old file: CHANGED (allowed on the command line)
+6. appendix tables now: 7 (old: 7)
+6. fig_01_errors_by_layout_state.pdf  byte-identical to the old one
+6. fig_01_errors_by_layout_state.png  byte-identical to the old one
+6. fig_02_rho_intervals.pdf           CHANGED (allowed on the command line)
+6. fig_02_rho_intervals.png           CHANGED (allowed on the command line)
+6. fig_03_duet_pair_relation.pdf      byte-identical to the old one
+6. fig_03_duet_pair_relation.png      byte-identical to the old one
+COMPARE FAILED: 3 problem(s)

@@ -1,0 +1,69 @@
+== 1. Time arithmetic (ASSUMED inputs: launch 0.30 s, warm-up 0.25 x T0, handshake 0.05 s, T0 2.0 s, R 10) ==
+[T-AA]   A/A triple: SEQ 57.0 s + RMIT 57.0 s + DUET 28.5 s + overhead 6.0 s = 148.5 s
+[T-INJ]  +5% triple: SEQ 58.0 s + RMIT 58.0 s + DUET 29.5 s + overhead = 151.5 s
+[T-CTL]  +50% control triple (instrument check only): 178.5 s
+[T-SESS] one session = 10 A/A + 5 injected triples + 180 s overhead = 2422.5 s = 40.4 min
+[T-HARD] instrument-check limit for one A/A triple: 240 s (item IC11) = 1.62 times the expected 148.5 s
+[T-WATCH] session watchdog: no trial is launched after 68 min (= 15 x 240 s + 480 s = 4080 s; 1.68 times the expected session); with 120 s for the trial in flight, packaging and hashes a session occupies at most 70 min
+[T-NOWATCH] without the watchdog the trial timeout alone would allow 60 trials x 20 s = 20 min per triple and 5.0 h per session
+[T-IC]   instrument check = calibration 47.8 s + 20 sync pair-trials 57.0 s + A/A control 148.5 s + +50% control 178.5 s + known-duration control 4.1 s + known-skew control 15.3 s + 30 s = 481.1 s = 8.0 min; watchdog 19 min, occupies at most 20 min
+[H-PLAN-1] planned machine-hours, one machine (the Mac): 6 sessions x 40.4 min + 1 instrument check x 8.0 min = 4.17 h
+[H-CAP-1]  hard cap, one machine: 8 sessions x 70 min + 3 instrument checks x 20 min = 620 min = 10.33 h
+[H-PLAN-2] if the optional second machine also runs: planned 8.34 h in all
+[H-CAP-2]  if the optional second machine also runs: hard cap 20.67 h in all, 16 sessions, 6 counted instrument checks (the figures recorded in research_pipeline/NEEDS_USER.md, H02N1-PROTOCOL-1: 16 sessions, 6 instrument checks, 20.67 machine-hours)
+[RUNS-1]  runs started on the Mac by the worker agent: planned 1 self-test + 1 state check + 1 instrument check + 6 sessions = 9; cap 8 sessions + 3 counted instrument checks = 11 measuring runs
+[N-PLAN] per machine: A/A triples 60, injected triples 30, all triples 90; per workload: A/A 12, injected 6
+[N-FLOOR] floor for a machine's primary analysis: 80% of 60 = 48 valid A/A triples; a session is COMPLETE with at least 80% of 15 = 12 valid triples of which at least 80% of 10 = 8 are A/A; 6 COMPLETE sessions therefore give at least 48 valid A/A triples
+[OLD-PLAN] earlier plans: pivot_2026-12-23/evidence/out_N1rev_calc_stdout.txt section 4 had 41.7 h + 5.0 h = 46.7 h on two machines; round 1 of this protocol had 8.33 h on two machines; this round plans 4.17 h on one machine = 8.9% of 46.7 h
+== 2. Primary contrast (ratio of mean absolute errors): interval levels and a normal approximation ==
+[LEVELS] from pl_size_sim_stdout.txt#A-CHOICE: a_nom = 0.025 -> two-sided 97.5% interval, percentiles 1.25 and 98.75 of the bootstrap values; a_eq = 0.03 -> two-sided 94% interval, percentiles 3 and 97
+[B-COUNT] with B = 10000 bootstrap values, 125 lie below the lower ADV/REV percentile and 300 below the lower equivalence percentile
+[MAE-MDE-n48] normal approximation only (the simulation is the evidence): n=48, SE(ln rho) ~ sqrt(2 (pi/2 - 1) / n) = 0.1542, critical z = 2.241, ratio detectable with 80% power ~ 1.609
+[MAE-MDE-n60] normal approximation only (the simulation is the evidence): n=60, SE(ln rho) ~ sqrt(2 (pi/2 - 1) / n) = 0.1379, critical z = 2.241, ratio detectable with 80% power ~ 1.530
+[RESCALE] drawing n_h values with replacement from n_h understates a variance by the factor (n_h - 1)/n_h: for n_h = 10 the standard deviation is 0.949 of the true one, for n_h = 8 it is 0.935; drawing n_h - 1 removes that factor
+[LIT-RATIO] Drozdik 2023, conclusion (quoted in pivot_2026-12-23/investor_H02_N1_round1.md, B5): sequential 'had issues detecting even 10%', duet detected '3 - 5%' in the shared VM -> ratio of detectable slowdowns at least 2.0 (10/5) and up to 3.33 (10/3)
+[SESOI]  an error-scale ratio of 1.5 means 2.25 times as many trials for the same precision (ratio squared)
+== 3. Secondary proportions: 95% Wilson intervals ==
+[W-3-60] false-alarm rate, 3 of 60 A/A (5%): 0.017 to 0.137 (width 0.120)
+[W-15-30] detection rate, 15 of 30 injected (50%): 0.332 to 0.668 (width 0.337)
+[W-27-30] detection rate, 27 of 30 injected (90%): 0.744 to 0.965 (width 0.222)
+[W-86-90] interval coverage, 86 of 90 (95.6%): 0.891 to 0.983 (width 0.091)
+[BIAS-30] smallest mean error on 30 injected triples detectable at alpha 0.05, power 0.80, in units of the SD of the error: 0.511
+== 4. Can one comparison see +5%? (95% interval excludes 0 with probability 0.80) ==
+[THETA]  true log ratio of the injected pair = ln(1.05) = 0.04879; control ln(1.50) = 0.40547
+[TQ]     t quantiles by numerical integration: t(0.975,18)=2.1009 t(0.80,18)=0.8620 t(0.975,9)=2.2622 t(0.80,9)=0.8834
+[CV-SEQ] unpaired layouts (Welch, R=10 per side): per-trial CV must be <= 0.0368 (3.68%)
+[CV-DUET-k1.00] paired layout, cancellation factor kappa=1.00: per-trial CV must be <= 0.0347 (3.47%)
+[CV-DUET-k0.50] paired layout, cancellation factor kappa=0.50: per-trial CV must be <= 0.0490 (4.90%)
+[CV-DUET-k0.25] paired layout, cancellation factor kappa=0.25: per-trial CV must be <= 0.0694 (6.94%)
+== 5. Instrument-check thresholds ==
+[IC-RES]  timer resolution limit 1e-6 s against the shortest accepted trial 0.8 x T0 = 1.6 s: relative quantisation <= 6.25e-07
+[IC-CAL]  calibration window: 1.60 s to 2.50 s (0.8 x T0 to 1.25 x T0); N_A a multiple of 20 so that 1.05 x N_A and 1.5 x N_A are whole numbers; N_A >= 100 so that one iteration is <= 1.0% of a trial
+[IC-SKEW] start-skew limit = 2% of T0 = 40 ms; A/A overlap then >= 98%; a drift of 1% per second shifts one pair by at most 0.040%
+[IC-SYNC-p0.99] if a pair-trial meets the skew limit with probability 0.99, P(at least 19 of 20) = 0.983
+[IC-SYNC-p0.97] if a pair-trial meets the skew limit with probability 0.97, P(at least 19 of 20) = 0.880
+[IC-SYNC-p0.90] if a pair-trial meets the skew limit with probability 0.90, P(at least 19 of 20) = 0.392
+[IC-SYNC-p0.80] if a pair-trial meets the skew limit with probability 0.80, P(at least 19 of 20) = 0.069
+[IC-CTL-cv0.010] per-trial CV 1.0% (independent sides): SE=0.0045; P(+50% estimate in [1.25, 1.80]) = 1.0000; P(A/A estimate in [0.80, 1.25]) = 1.0000; P(all 6 control estimates pass) = 1.0000
+[IC-CTL-cv0.050] per-trial CV 5.0% (independent sides): SE=0.0224; P(+50% estimate in [1.25, 1.80]) = 1.0000; P(A/A estimate in [0.80, 1.25]) = 1.0000; P(all 6 control estimates pass) = 1.0000
+[IC-CTL-cv0.100] per-trial CV 10.0% (independent sides): SE=0.0447; P(+50% estimate in [1.25, 1.80]) = 1.0000; P(A/A estimate in [0.80, 1.25]) = 1.0000; P(all 6 control estimates pass) = 0.9999
+[IC-CTL-cv0.234] per-trial CV 23.4% (independent sides): SE=0.1046; P(+50% estimate in [1.25, 1.80]) = 0.9185; P(A/A estimate in [0.80, 1.25]) = 0.9670; P(all 6 control estimates pass) = 0.7008
+[IC-CTL-WINDOW] on the log scale the +50% window accepts 55.0% to 145.0% of the true effect: IC10 shows the sign and the gross size, not accuracy at the 5% level
+[IC-CTL-BUG] what IC10 can expose: sides swapped -> estimate 0.667; injected work lost -> 1.000; one side only misread by 1000 -> 1500 or 0.0015; all outside [1.25, 1.80]. What IC10 cannot expose: a unit error common to both sides (the ratio is unchanged: 1.500 stays 1.500)
+[IC-DUR]  known-duration control (IC13): a timed region that sleeps 1.000 s must be reported as 0.99 s to 1.25 s; a reading 1000 times too small (0.001 s) or too large (1000 s) misses the window by a factor of at least 800; the window allows 25% over-sleep
+[IC-SKEWCTL] known-skew control (IC14): the second GO is delayed by 0.200 s; the measured start skew must be 0.18 s to 0.40 s and every such pair must be rejected by the 40 ms rule (the lower end of the window is 4.5 times the rule); a reading 1000 times too small would be 0.0002 s and would pass the rule unnoticed without this control
+[IC-TMIN] lower limit for the A/A control triple in IC11: 30 s. The timed work alone is at least (20 + 20 + 10) x 0.8 x T0 = 80 s when calibration holds, so a correct run cannot fall below the limit; a session clock reading 1000 times too small would show 0.15 s for the expected 148.5 s and fail
+[IC-WARM-0.05] if the first of 20 sub-blocks is 5% slower than the rest, the injected time ratio is 1.04988 instead of 1.05: 0.243% of the injected effect
+[IC-WARM-0.20] if the first of 20 sub-blocks is 20% slower than the rest, the injected time ratio is 1.04950 instead of 1.05: 0.967% of the injected effect
+[IC-MEM]  memory limit per trial process (IC7): 256 MiB = 1.39% of the Mac's 19327352832 bytes; two processes at once 2.78%; on the optional 32 GB machine 0.78% and 1.56%. The largest buffer a workload builds is 1 MiB (sha256_chain), so the limit is 256 times that buffer
+== 6. Session-level numbers ==
+[V4-THR]  sleep rule: the two counters compared are driven by the same time base and differ only by the time the machine slept; without sleep their difference over a triple is the read gap. Limit 0.1 s = 0.067% of an expected triple (148.5 s); on the Mac it is 2.4e+06 times the reported clock resolution (4.2e-08 s, protocol_evidence/mac_round2_docs_stdout.txt); on Windows it is 6.4 clock ticks if the tick is 1/64 s (tick length UNVERIFIED on the Y545)
+[V-TIMEOUT] trial hard timeout = 10 x T0 = 20 s; DUET re-tries per comparison: at most 3 extra pair-trials
+[POWER-READS] mains power is read 4 times per triple (start, after each of the first two layouts, end); the longest stretch between two reads is one layout, about 58 s; an unplug-and-replug shorter than that between two reads is not seen
+[DAYS]     at most 2 sessions per machine per calendar day -> 6 planned sessions need >= 3 days; cap 8 sessions need >= 4 days
+[TECH-STOP] technical stop counts a session as bad when fewer than 8 of 15 triples are valid: 7/15 = 46.7%, 8/15 = 53.3%
+[CAL-CAP]  calendar cap per machine: 21 days from its first counted session = 7.0 times the minimum of 3 days
+[TRIALS]   trial processes per triple: SEQ 20 + RMIT 20 + DUET 20 = 60; per session 900
+[DISK]     raw data per session: 900 trial lines x 700 bytes (ASSUMED line size) = 0.63 MB; the 1 GB free-disk limit is 1587 times that
+[CLASS]    usage classes (descriptive only): 'other-process CPU >= 100%' is one core = 9.1% of the Mac's 11 cores; a class is summarised by a ratio only with at least 12 valid A/A triples = 20% of the planned 60
+[CONV]     conventions, not derived from a calculation: 60 minutes between sessions (1.49 times the expected session), 3 consecutive counted refusals, 2 sessions per day, 120 s of no keyboard or pointer input for 'no person at the machine'

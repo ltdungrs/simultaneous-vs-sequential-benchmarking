@@ -1,0 +1,54 @@
+# Recomputes every result file and table from the committed raw data. Nothing is measured here.
+name: reproduce
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  recompute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      T: research_projects/h02n1_paired_benchmarking_laptops
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - name: Checksums of the raw data
+        run: |
+          for folder in "$T"/02_experiments/raw/*/ "$T"/02_experiments/raw_rep/*/; do
+            (cd "$folder" && sha256sum --quiet -c SHA256SUMS.txt)
+          done
+          echo "raw data: checksums match"
+      - name: Main series
+        run: |
+          mkdir -p "$RUNNER_TEMP/ref" "$RUNNER_TEMP/home_a"
+          cp "$T"/03_derived/metrics*.json "$RUNNER_TEMP/ref/"
+          rm "$T/03_derived/metrics.json"
+          HOME="$RUNNER_TEMP/home_a" python -B "$T/03_derived/compute_metrics.py" | tail -3
+          python compare_metrics.py "$RUNNER_TEMP/ref/metrics.json" "$T/03_derived/metrics.json"
+          cp "$RUNNER_TEMP/ref/metrics.json" "$T/03_derived/metrics.json"
+      - name: Replication series
+        run: |
+          mkdir -p "$RUNNER_TEMP/home_b/.h02n1_rep_staging"
+          cp "$T/02_experiments/replication/run_logs/ledger_final.jsonl" "$RUNNER_TEMP/home_b/.h02n1_rep_staging/ledger.jsonl"
+          rm "$T/03_derived/metrics_replication.json"
+          HOME="$RUNNER_TEMP/home_b" python -B "$T/02_experiments/replication/compute_replication.py" | tail -3
+          python compare_metrics.py "$RUNNER_TEMP/ref/metrics_replication.json" "$T/03_derived/metrics_replication.json"
+          cp "$RUNNER_TEMP/ref/metrics_replication.json" "$T/03_derived/"
+      - name: Post hoc numbers
+        run: |
+          HOME="$RUNNER_TEMP/home_a" python -B "$T/03_derived/compute_posthoc.py" --out "$RUNNER_TEMP/metrics_posthoc.json" | tail -1
+          python compare_metrics.py "$RUNNER_TEMP/ref/metrics_posthoc.json" "$RUNNER_TEMP/metrics_posthoc.json"
+      - name: Tables
+        run: |
+          python -B "$T/03_derived/tables/build_tables.py" --out "$RUNNER_TEMP/tables" | tail -1
+          for f in "$RUNNER_TEMP"/tables/*.tex; do cmp "$f" "$T/03_derived/tables/$(basename "$f")"; done
+          echo "tables: identical"

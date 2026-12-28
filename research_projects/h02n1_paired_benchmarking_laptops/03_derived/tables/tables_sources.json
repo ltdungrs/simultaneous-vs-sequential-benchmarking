@@ -1,0 +1,7709 @@
+{
+ "_note": "every table cell that came from a result file: the table, the cell group, the id and the file",
+ "sources": [
+  {
+   "table": "tab_01",
+   "cell": "state_class",
+   "id": "state_class_DEFAULT_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "state_class",
+   "id": "n_sessions_started_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "state_class",
+   "id": "state_n_changed_sessions_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "state_class",
+   "id": "state_class_DEFAULT_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "state_class",
+   "id": "n_sessions_started_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "state_class",
+   "id": "state_n_changed_sessions_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "bootstrap",
+   "id": "bootstrap.B/seed",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "bootstrap",
+   "id": "bootstrap.seed_main",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_01",
+   "cell": "bootstrap",
+   "id": "bootstrap.seed_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Started",
+   "id": "n_sessions_started_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Started",
+   "id": "n_sessions_started_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Complete",
+   "id": "n_sessions_complete_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Complete",
+   "id": "n_sessions_complete_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_sessions_partial_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_sessions_integrity_void_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_refused_method_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_truncated_lines_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_sessions_partial_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_sessions_integrity_void_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_refused_method_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Partial; integrity-void; refused on a method rule; truncated log lines",
+   "id": "n_truncated_lines_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "refused",
+   "id": "n_refused_precondition_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "refused",
+   "id": "n_refused_precondition_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Machine hours of the sessions",
+   "id": "hours_sessions_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Machine hours of the sessions",
+   "id": "hours_sessions_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "span",
+   "id": "x2_calendar_span_hours_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "span",
+   "id": "x2_calendar_span_hours_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Run",
+   "id": "n_triples_run_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Run",
+   "id": "n_triples_run_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Valid",
+   "id": "n_triples_valid_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Valid",
+   "id": "n_triples_valid_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Valid A/A",
+   "id": "n_aa_valid_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Valid A/A",
+   "id": "n_aa_valid_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Valid injected-5\\%",
+   "id": "n_inj_valid_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Valid injected-5\\%",
+   "id": "n_inj_valid_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v1_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v2_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v3_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v4_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v5_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v7_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v1_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v2_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v3_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v4_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v5_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "Voided by a validity rule (each of six rules)",
+   "id": "n_void_v7_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "DUET pairs started late (skewed)",
+   "id": "n_duet_skewed_pairs_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "DUET pairs started late (skewed)",
+   "id": "n_duet_skewed_pairs_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "DUET pairs replaced",
+   "id": "n_duet_replaced_pairs_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "DUET pairs replaced",
+   "id": "n_duet_replaced_pairs_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "YÊN",
+   "id": "n_triples_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "YÊN",
+   "id": "n_aa_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "YÊN",
+   "id": "n_duet_replaced_pairs_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "YÊN",
+   "id": "n_triples_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "YÊN",
+   "id": "n_aa_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "YÊN",
+   "id": "n_duet_replaced_pairs_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "CÓ NGƯỜI",
+   "id": "n_triples_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "CÓ NGƯỜI",
+   "id": "n_aa_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "CÓ NGƯỜI",
+   "id": "n_duet_replaced_pairs_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "CÓ NGƯỜI",
+   "id": "n_triples_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "CÓ NGƯỜI",
+   "id": "n_aa_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "CÓ NGƯỜI",
+   "id": "n_duet_replaced_pairs_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "NỀN BẬN",
+   "id": "n_triples_usage_NỀN_BẬN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "NỀN BẬN",
+   "id": "n_aa_usage_NỀN_BẬN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "NỀN BẬN",
+   "id": "n_duet_replaced_pairs_usage_NỀN_BẬN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "NỀN BẬN",
+   "id": "n_triples_usage_NỀN_BẬN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "NỀN BẬN",
+   "id": "n_aa_usage_NỀN_BẬN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "NỀN BẬN",
+   "id": "n_duet_replaced_pairs_usage_NỀN_BẬN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "KHÔNG RÕ",
+   "id": "n_triples_usage_KHÔNG_RÕ_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "KHÔNG RÕ",
+   "id": "n_aa_usage_KHÔNG_RÕ_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "KHÔNG RÕ",
+   "id": "n_duet_replaced_pairs_usage_KHÔNG_RÕ_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "KHÔNG RÕ",
+   "id": "n_triples_usage_KHÔNG_RÕ_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "KHÔNG RÕ",
+   "id": "n_aa_usage_KHÔNG_RÕ_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "KHÔNG RÕ",
+   "id": "n_duet_replaced_pairs_usage_KHÔNG_RÕ_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_01_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_02_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_03_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_04_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_05_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_06_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_101_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_102_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_103_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_104_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_105_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_106_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_107_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_108_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_109_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_110_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_111_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_112_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_113_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_114_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_115_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_116_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_117_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "x1",
+   "id": "x1_aa_user_present_session_118_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "S2: A/A triples (first 10 DUET pairs, any skew)",
+   "id": "s2_n_aa_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "S2: A/A triples (first 10 DUET pairs, any skew)",
+   "id": "s2_n_aa_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "S2: A/A triples that the rule on late DUET starts (sides more than 40 ms apart) would void",
+   "id": "s2_n_v3_voided_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "S2: A/A triples that the rule on late DUET starts (sides more than 40 ms apart) would void",
+   "id": "s2_n_v3_voided_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "S3: A/A triples (sessions without a state change)",
+   "id": "s3_n_aa_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_02",
+   "cell": "S3: A/A triples (sessions without a state change)",
+   "id": "s3_n_aa_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "Valid A/A comparisons",
+   "id": "n_aa_valid_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "Valid A/A comparisons",
+   "id": "n_aa_valid_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "Valid A/A comparisons",
+   "id": "n_aa_valid_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "Valid A/A comparisons",
+   "id": "n_aa_valid_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "MAE, SEQ (ln units)",
+   "id": "mae_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "MAE, SEQ (ln units)",
+   "id": "mae_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "MAE, RMIT (ln units)",
+   "id": "mae_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "MAE, RMIT (ln units)",
+   "id": "mae_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "MAE, DUET (ln units)",
+   "id": "mae_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "MAE, DUET (ln units)",
+   "id": "mae_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/DUET (label)",
+   "id": "rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/DUET (label)",
+   "id": "label_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/DUET (label)",
+   "id": "rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/DUET (label)",
+   "id": "label_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 97.5\\% interval (ADV test)",
+   "id": "rho_seq_duet_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 97.5\\% interval (ADV test)",
+   "id": "rho_seq_duet_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 97.5\\% interval (ADV test)",
+   "id": "rho_seq_duet_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 97.5\\% interval (ADV test)",
+   "id": "rho_seq_duet_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "rho_seq_duet_eq_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "rho_seq_duet_eq_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "rho_seq_duet_eq_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "rho_seq_duet_eq_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_01_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_02_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_03_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_04_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_05_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_06_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "n_aa_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_101_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_102_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_103_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_104_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_105_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_106_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_107_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_108_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_109_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_110_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_111_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_112_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_113_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_114_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_115_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_116_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_117_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "\\quad 94\\% interval (EQ test)",
+   "id": "x1_aa_user_present_session_118_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "user present",
+   "id": "n_aa_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "user present",
+   "id": "rho_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "user present",
+   "id": "rho_usage_CÓ_NGƯỜI_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "user present",
+   "id": "rho_usage_CÓ_NGƯỜI_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "user present",
+   "id": "n_aa_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "user present",
+   "id": "rho_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "n_aa_usage_NỀN_BẬN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "rho_usage_NỀN_BẬN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "rho_usage_NỀN_BẬN_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "rho_usage_NỀN_BẬN_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "n_aa_usage_NỀN_BẬN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "rho_usage_NỀN_BẬN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "rho_usage_NỀN_BẬN_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "background busy",
+   "id": "rho_usage_NỀN_BẬN_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "n_aa_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "n_aa_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_rmitpaired_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_rmit_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_rmitpaired_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_rmit_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_rmitpaired_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_rmit_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_rmitpaired_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_rmit_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_rmitpaired_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_rmit_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_rmitpaired_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_rmit_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_seq_rmitpaired_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_seq_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_seq_rmitpaired_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_seq_rmit_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_seq_rmitpaired_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_seq_rmit_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_seq_rmitpaired_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_seq_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_seq_rmitpaired_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_seq_rmit_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "s1_rho_seq_rmitpaired_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "quiet",
+   "id": "rho_seq_rmit_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ RMIT/DUET\\textsuperscript{b}",
+   "id": "rho_rmit_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ RMIT/DUET\\textsuperscript{b}",
+   "id": "rho_rmit_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ RMIT/DUET\\textsuperscript{b}",
+   "id": "rho_rmit_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ RMIT/DUET\\textsuperscript{b}",
+   "id": "rho_rmit_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ RMIT/DUET\\textsuperscript{b}",
+   "id": "rho_rmit_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ RMIT/DUET\\textsuperscript{b}",
+   "id": "rho_rmit_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "rho_seq_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "rho_seq_rmit_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "rho_seq_rmit_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "rho_seq_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "rho_seq_rmit_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "rho_seq_rmit_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "kappa_duet_label_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "kappa_duet_label_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "kappa_rmit_label_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\rho$ SEQ/RMIT\\textsuperscript{b}",
+   "id": "kappa_rmit_label_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, DUET\\textsuperscript{c}",
+   "id": "kappa_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, DUET\\textsuperscript{c}",
+   "id": "kappa_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, DUET\\textsuperscript{c}",
+   "id": "kappa_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, DUET\\textsuperscript{c}",
+   "id": "kappa_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, DUET\\textsuperscript{c}",
+   "id": "kappa_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, DUET\\textsuperscript{c}",
+   "id": "kappa_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "kappa_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "kappa_rmit_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "kappa_rmit_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "kappa_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "kappa_rmit_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "kappa_rmit_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s2_rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s2_rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s2_rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s2_rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s2_rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s2_rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_label_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "label_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "s3_label_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "$\\kappa$, RMIT\\textsuperscript{c}",
+   "id": "label_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S2, S3: $\\rho$ SEQ/DUET\\textsuperscript{d}",
+   "id": "s2_rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S2, S3: $\\rho$ SEQ/DUET\\textsuperscript{d}",
+   "id": "s2_rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S2, S3: $\\rho$ SEQ/DUET\\textsuperscript{d}",
+   "id": "s2_rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S2, S3: $\\rho$ SEQ/DUET\\textsuperscript{d}",
+   "id": "s2_rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S2, S3: $\\rho$ SEQ/DUET\\textsuperscript{d}",
+   "id": "s2_rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S2, S3: $\\rho$ SEQ/DUET\\textsuperscript{d}",
+   "id": "s2_rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_01_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_02_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_03_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_04_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_05_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_06_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_101_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_102_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_103_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_104_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_105_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_106_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_107_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_108_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_109_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_110_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_111_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_112_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_113_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_114_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_115_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_116_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_117_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_rho_without_session_118_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest $\\rho$ when one session is omitted\\textsuperscript{e}",
+   "id": "s4_label_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_01_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_02_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_03_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_04_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_05_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_06_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_101_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_102_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_103_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_104_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_105_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_106_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_107_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_108_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_109_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_110_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_111_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_112_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_113_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_114_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_115_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_116_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_117_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_rho_without_session_118_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: smallest 97.5\\% lower bound (session omitted)",
+   "id": "s4_label_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_01_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_02_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_03_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_04_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_05_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_06_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_101_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_102_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_103_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_104_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_105_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_106_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_107_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_108_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_109_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_110_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_111_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_112_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_113_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_114_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_115_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_116_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_117_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_rho_without_session_118_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S4: runs labelled ADV; runs with lower bound below 1.5",
+   "id": "s4_label_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S5: $\\rho$ with RMSE in place of~MAE",
+   "id": "s5_rho_rmse_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S5: $\\rho$ with RMSE in place of~MAE",
+   "id": "s5_rho_rmse_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S5: $\\rho$ with RMSE in place of~MAE",
+   "id": "s5_rho_rmse_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S5: $\\rho$ with RMSE in place of~MAE",
+   "id": "s5_rho_rmse_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S5: $\\rho$ with RMSE in place of~MAE",
+   "id": "s5_rho_rmse_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S5: $\\rho$ with RMSE in place of~MAE",
+   "id": "s5_rho_rmse_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S6: $\\rho$ with A/A and injected errors together",
+   "id": "s6_rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S6: $\\rho$ with A/A and injected errors together",
+   "id": "s6_rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S6: $\\rho$ with A/A and injected errors together",
+   "id": "s6_rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S6: $\\rho$ with A/A and injected errors together",
+   "id": "s6_rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S6: $\\rho$ with A/A and injected errors together",
+   "id": "s6_rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "S6: $\\rho$ with A/A and injected errors together",
+   "id": "s6_rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "fpr_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "fpr_seq_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "fpr_seq_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "fpr_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "fpr_seq_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "fpr_seq_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "rep_n_sessions_rep_started",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "n_sessions_complete_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "n_sessions_partial_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_03",
+   "cell": "False-alarm rate, SEQ\\textsuperscript{f}",
+   "id": "n_sessions_integrity_void_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "n_aa_valid_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "label_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_eq_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_eq_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "n_aa_valid_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "label_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_eq_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "series",
+   "id": "rho_seq_duet_eq_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_1_n_aa",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_1_label",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_1_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_1_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_1_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_1_rho_eq_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_1_rho_eq_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_2_n_aa",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_2_label",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_2_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_2_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_2_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_2_rho_eq_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_2_rho_eq_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_3_n_aa",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_3_label",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_3_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_3_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_3_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_3_rho_eq_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "blocks",
+   "id": "rep_block_3_rho_eq_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "yen",
+   "id": "n_aa_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "yen",
+   "id": "n_aa_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "yen",
+   "id": "rep_D_yen",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "D",
+   "id": "rep_D",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "D",
+   "id": "rep_D_d975_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "D",
+   "id": "rep_D_d975_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "D",
+   "id": "rep_D_d94_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "D",
+   "id": "rep_D_d94_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "D",
+   "id": "rep_outcome",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "D",
+   "id": "rep_same_label",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_seq",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_seq_d95_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_seq_d95_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_rmit",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_rmit_d95_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_rmit_d95_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_duet",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_duet_d95_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_04",
+   "cell": "mae_ratio",
+   "id": "rep_mae_ratio_duet_d95_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "rho_workload_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_duet_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_duet_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_t95_lo_duet_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_t95_hi_duet_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "rho_workload_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "rho_workload_sqlite_agg_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sqlite_agg",
+   "id": "rho_workload_sqlite_agg_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "rho_workload_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_duet_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_duet_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_t95_lo_duet_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_t95_hi_duet_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "rho_workload_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "rho_workload_json_roundtrip_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series json_roundtrip",
+   "id": "rho_workload_json_roundtrip_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_duet_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_duet_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_t95_lo_duet_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_t95_hi_duet_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "rho_workload_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_duet_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_duet_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_t95_lo_duet_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_t95_hi_duet_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "rho_workload_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "rho_workload_sha256_chain_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series sha256_chain",
+   "id": "rho_workload_sha256_chain_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "rho_workload_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_duet_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_duet_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_t95_lo_duet_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_t95_hi_duet_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "rho_workload_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "rho_workload_py_nbody_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Main series py_nbody",
+   "id": "rho_workload_py_nbody_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "rho_workload_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_duet_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_duet_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_t95_lo_duet_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_t95_hi_duet_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "rho_workload_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "rho_workload_sqlite_agg_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sqlite_agg",
+   "id": "rho_workload_sqlite_agg_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "rho_workload_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_duet_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_duet_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_t95_lo_duet_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_t95_hi_duet_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "rho_workload_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "rho_workload_json_roundtrip_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication json_roundtrip",
+   "id": "rho_workload_json_roundtrip_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_duet_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_duet_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_t95_lo_duet_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_t95_hi_duet_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication zlib_roundtrip",
+   "id": "rho_workload_zlib_roundtrip_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "rho_workload_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_duet_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_duet_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_t95_lo_duet_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_t95_hi_duet_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "rho_workload_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "rho_workload_sha256_chain_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication sha256_chain",
+   "id": "rho_workload_sha256_chain_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "rho_workload_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_duet_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_duet_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_t95_lo_duet_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_t95_hi_duet_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "rho_workload_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "rho_workload_py_nbody_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_05",
+   "cell": "Replication py_nbody",
+   "id": "rho_workload_py_nbody_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "fpr_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "fpr_rmit_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "fpr_rmit_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "fpr_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "fpr_rmit_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "fpr_rmit_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "fpr_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "fpr_duet_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "fpr_duet_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "fpr_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "fpr_duet_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "fpr_duet_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "coverage_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "coverage_seq_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "coverage_seq_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "coverage_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "coverage_seq_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "coverage_seq_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "coverage_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "coverage_rmit_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "coverage_rmit_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "coverage_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "coverage_rmit_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "coverage_rmit_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "coverage_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "coverage_duet_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "coverage_duet_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "coverage_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "coverage_duet_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "coverage_duet_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "detect_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "detect_seq_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "detect_seq_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "detect_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "detect_seq_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "SEQ",
+   "id": "detect_seq_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "detect_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "detect_rmit_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "detect_rmit_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "detect_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "detect_rmit_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "RMIT",
+   "id": "detect_rmit_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "detect_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "detect_duet_mac_wilson_lo",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "detect_duet_mac_wilson_hi",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "detect_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "detect_duet_rep_wilson_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s1",
+   "cell": "DUET",
+   "id": "detect_duet_rep_wilson_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "bias_inj_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "bias_inj_t95_lo_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "bias_inj_t95_hi_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "bias_inj_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "bias_inj_t95_lo_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "bias_inj_t95_hi_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "bias_inj_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "bias_inj_t95_lo_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "bias_inj_t95_hi_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "bias_inj_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "bias_inj_t95_lo_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "bias_inj_t95_hi_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "bias_inj_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "bias_inj_t95_lo_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "bias_inj_t95_hi_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "bias_inj_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "bias_inj_t95_lo_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "bias_inj_t95_hi_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "mds_seq_mac_median",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "mds_seq_mac_q1",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "mds_seq_mac_q3",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "mds_seq_rep_median",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "mds_seq_rep_q1",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "mds_seq_rep_q3",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "mds_rmit_mac_median",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "mds_rmit_mac_q1",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "mds_rmit_mac_q3",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "mds_rmit_rep_median",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "mds_rmit_rep_q1",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "mds_rmit_rep_q3",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "mds_duet_mac_median",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "mds_duet_mac_q1",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "mds_duet_mac_q3",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "mds_duet_rep_median",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "mds_duet_rep_q1",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "mds_duet_rep_q3",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "walltime_seq_mac_median",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "walltime_seq_mac_q1",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "walltime_seq_mac_q3",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "walltime_seq_rep_median",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "walltime_seq_rep_q1",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "walltime_seq_rep_q3",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "walltime_rmit_mac_median",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "walltime_rmit_mac_q1",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "walltime_rmit_mac_q3",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "walltime_rmit_rep_median",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "walltime_rmit_rep_q1",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "walltime_rmit_rep_q3",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "walltime_duet_mac_median",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "walltime_duet_mac_q1",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "walltime_duet_mac_q3",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "walltime_duet_rep_median",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "walltime_duet_rep_q1",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "walltime_duet_rep_q3",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "spearman_abs_e_idle_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "SEQ",
+   "id": "spearman_abs_e_idle_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "spearman_abs_e_idle_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "RMIT",
+   "id": "spearman_abs_e_idle_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "spearman_abs_e_idle_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "DUET",
+   "id": "spearman_abs_e_idle_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "first",
+   "id": "spearman_abs_e_idle_duet_pos_first_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "first",
+   "id": "spearman_abs_e_idle_duet_pos_first_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "second",
+   "id": "spearman_abs_e_idle_duet_pos_second_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s2",
+   "cell": "second",
+   "id": "spearman_abs_e_idle_duet_pos_second_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_seq_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_seq_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_t95_lo_seq_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_t95_hi_seq_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_rmit_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_t95_lo_rmit_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sqlite_agg",
+   "id": "bias_inj_t95_hi_rmit_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_seq_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_seq_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_t95_lo_seq_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_t95_hi_seq_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_rmit_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_t95_lo_rmit_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series json_roundtrip",
+   "id": "bias_inj_t95_hi_rmit_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_seq_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_seq_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_t95_lo_seq_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_t95_hi_seq_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_rmit_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_t95_lo_rmit_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series zlib_roundtrip",
+   "id": "bias_inj_t95_hi_rmit_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_seq_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_seq_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_t95_lo_seq_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_t95_hi_seq_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_rmit_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_t95_lo_rmit_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series sha256_chain",
+   "id": "bias_inj_t95_hi_rmit_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_seq_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_seq_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_t95_lo_seq_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_t95_hi_seq_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_rmit_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_t95_lo_rmit_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Main series py_nbody",
+   "id": "bias_inj_t95_hi_rmit_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_seq_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_seq_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_t95_lo_seq_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_t95_hi_seq_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_rmit_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_t95_lo_rmit_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sqlite_agg",
+   "id": "bias_inj_t95_hi_rmit_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_seq_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_seq_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_t95_lo_seq_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_t95_hi_seq_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_rmit_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_t95_lo_rmit_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication json_roundtrip",
+   "id": "bias_inj_t95_hi_rmit_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_seq_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_seq_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_t95_lo_seq_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_t95_hi_seq_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_rmit_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_t95_lo_rmit_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication zlib_roundtrip",
+   "id": "bias_inj_t95_hi_rmit_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_seq_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_seq_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_t95_lo_seq_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_t95_hi_seq_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_rmit_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_t95_lo_rmit_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication sha256_chain",
+   "id": "bias_inj_t95_hi_rmit_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_seq_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_seq_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_t95_lo_seq_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_t95_hi_seq_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_rmit_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_t95_lo_rmit_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s3",
+   "cell": "Replication py_nbody",
+   "id": "bias_inj_t95_hi_rmit_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 1",
+   "id": "x1_start_local_session_01_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 1",
+   "id": "x1_end_local_session_01_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 1",
+   "id": "x1_aa_user_present_session_01_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 2",
+   "id": "x1_start_local_session_02_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 2",
+   "id": "x1_end_local_session_02_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 2",
+   "id": "x1_aa_user_present_session_02_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 3",
+   "id": "x1_start_local_session_03_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 3",
+   "id": "x1_end_local_session_03_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 3",
+   "id": "x1_aa_user_present_session_03_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 4",
+   "id": "x1_start_local_session_04_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 4",
+   "id": "x1_end_local_session_04_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 4",
+   "id": "x1_aa_user_present_session_04_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 5",
+   "id": "x1_start_local_session_05_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 5",
+   "id": "x1_end_local_session_05_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 5",
+   "id": "x1_aa_user_present_session_05_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 6",
+   "id": "x1_start_local_session_06_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 6",
+   "id": "x1_end_local_session_06_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series 6",
+   "id": "x1_aa_user_present_session_06_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Main series span",
+   "id": "x2_calendar_span_hours_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 101",
+   "id": "x1_start_local_session_101_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 101",
+   "id": "x1_end_local_session_101_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 101",
+   "id": "x1_aa_user_present_session_101_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 102",
+   "id": "x1_start_local_session_102_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 102",
+   "id": "x1_end_local_session_102_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 102",
+   "id": "x1_aa_user_present_session_102_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 103",
+   "id": "x1_start_local_session_103_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 103",
+   "id": "x1_end_local_session_103_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 103",
+   "id": "x1_aa_user_present_session_103_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 104",
+   "id": "x1_start_local_session_104_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 104",
+   "id": "x1_end_local_session_104_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 104",
+   "id": "x1_aa_user_present_session_104_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 105",
+   "id": "x1_start_local_session_105_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 105",
+   "id": "x1_end_local_session_105_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 105",
+   "id": "x1_aa_user_present_session_105_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 106",
+   "id": "x1_start_local_session_106_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 106",
+   "id": "x1_end_local_session_106_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 106",
+   "id": "x1_aa_user_present_session_106_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 107",
+   "id": "x1_start_local_session_107_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 107",
+   "id": "x1_end_local_session_107_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 107",
+   "id": "x1_aa_user_present_session_107_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 108",
+   "id": "x1_start_local_session_108_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 108",
+   "id": "x1_end_local_session_108_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 108",
+   "id": "x1_aa_user_present_session_108_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 109",
+   "id": "x1_start_local_session_109_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 109",
+   "id": "x1_end_local_session_109_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 109",
+   "id": "x1_aa_user_present_session_109_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 110",
+   "id": "x1_start_local_session_110_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 110",
+   "id": "x1_end_local_session_110_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 110",
+   "id": "x1_aa_user_present_session_110_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 111",
+   "id": "x1_start_local_session_111_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 111",
+   "id": "x1_end_local_session_111_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 111",
+   "id": "x1_aa_user_present_session_111_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 112",
+   "id": "x1_start_local_session_112_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 112",
+   "id": "x1_end_local_session_112_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 112",
+   "id": "x1_aa_user_present_session_112_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 113",
+   "id": "x1_start_local_session_113_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 113",
+   "id": "x1_end_local_session_113_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 113",
+   "id": "x1_aa_user_present_session_113_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 114",
+   "id": "x1_start_local_session_114_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 114",
+   "id": "x1_end_local_session_114_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 114",
+   "id": "x1_aa_user_present_session_114_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 115",
+   "id": "x1_start_local_session_115_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 115",
+   "id": "x1_end_local_session_115_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 115",
+   "id": "x1_aa_user_present_session_115_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 116",
+   "id": "x1_start_local_session_116_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 116",
+   "id": "x1_end_local_session_116_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 116",
+   "id": "x1_aa_user_present_session_116_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 117",
+   "id": "x1_start_local_session_117_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 117",
+   "id": "x1_end_local_session_117_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 117",
+   "id": "x1_aa_user_present_session_117_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 118",
+   "id": "x1_start_local_session_118_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 118",
+   "id": "x1_end_local_session_118_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication 118",
+   "id": "x1_aa_user_present_session_118_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s4",
+   "cell": "Replication span",
+   "id": "x2_calendar_span_hours_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 all",
+   "id": "x3_duet_run_slower_than_solo_pct_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 all",
+   "id": "x3_duet_run_slower_than_solo_pct_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 all",
+   "id": "x4a_duet_bias_first20_blocks_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 all",
+   "id": "x4a_duet_bias_first20_blocks_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 all",
+   "id": "x4b_block21_faster_pct_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 all",
+   "id": "x4b_block21_faster_pct_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sqlite_agg",
+   "id": "x3_duet_run_slower_than_solo_pct_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sqlite_agg",
+   "id": "x3_duet_run_slower_than_solo_pct_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sqlite_agg",
+   "id": "x4a_duet_bias_first20_blocks_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sqlite_agg",
+   "id": "x4a_duet_bias_first20_blocks_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sqlite_agg",
+   "id": "x4b_block21_faster_pct_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sqlite_agg",
+   "id": "x4b_block21_faster_pct_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 json_roundtrip",
+   "id": "x3_duet_run_slower_than_solo_pct_json_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 json_roundtrip",
+   "id": "x3_duet_run_slower_than_solo_pct_json_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 json_roundtrip",
+   "id": "x4a_duet_bias_first20_blocks_json_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 json_roundtrip",
+   "id": "x4a_duet_bias_first20_blocks_json_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 json_roundtrip",
+   "id": "x4b_block21_faster_pct_json_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 json_roundtrip",
+   "id": "x4b_block21_faster_pct_json_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 zlib_roundtrip",
+   "id": "x3_duet_run_slower_than_solo_pct_zlib_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 zlib_roundtrip",
+   "id": "x3_duet_run_slower_than_solo_pct_zlib_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 zlib_roundtrip",
+   "id": "x4a_duet_bias_first20_blocks_zlib_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 zlib_roundtrip",
+   "id": "x4a_duet_bias_first20_blocks_zlib_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 zlib_roundtrip",
+   "id": "x4b_block21_faster_pct_zlib_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 zlib_roundtrip",
+   "id": "x4b_block21_faster_pct_zlib_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sha256_chain",
+   "id": "x3_duet_run_slower_than_solo_pct_sha256_chain_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sha256_chain",
+   "id": "x3_duet_run_slower_than_solo_pct_sha256_chain_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sha256_chain",
+   "id": "x4a_duet_bias_first20_blocks_sha256_chain_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sha256_chain",
+   "id": "x4a_duet_bias_first20_blocks_sha256_chain_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sha256_chain",
+   "id": "x4b_block21_faster_pct_sha256_chain_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 sha256_chain",
+   "id": "x4b_block21_faster_pct_sha256_chain_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 py_nbody",
+   "id": "x3_duet_run_slower_than_solo_pct_py_nbody_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 py_nbody",
+   "id": "x3_duet_run_slower_than_solo_pct_py_nbody_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 py_nbody",
+   "id": "x4a_duet_bias_first20_blocks_py_nbody_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 py_nbody",
+   "id": "x4a_duet_bias_first20_blocks_py_nbody_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 py_nbody",
+   "id": "x4b_block21_faster_pct_py_nbody_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s5",
+   "cell": "x3x4 py_nbody",
+   "id": "x4b_block21_faster_pct_py_nbody_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "label",
+   "id": "x5_n_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "label",
+   "id": "rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "label",
+   "id": "rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "label",
+   "id": "rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "label",
+   "id": "rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "label",
+   "id": "rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "label",
+   "id": "rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_n_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_ratio_seq_duet_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_ratio_seq_duet_all_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_ratio_seq_duet_all_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_n_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_ratio_seq_duet_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_ratio_seq_duet_all_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "x5_ratio_seq_duet_all_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "rho_rmit_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "rho_rmit_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "rho_rmit_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "rho_rmit_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "rho_rmit_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, all A/A comparisons",
+   "id": "rho_rmit_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_n_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_ratio_rmit_duet_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_ratio_rmit_duet_all_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_ratio_rmit_duet_all_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_n_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_ratio_rmit_duet_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_ratio_rmit_duet_all_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "x5_ratio_rmit_duet_all_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "rho_seq_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "rho_seq_rmit_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "rho_seq_rmit_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "rho_seq_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "rho_seq_rmit_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "RMIT/DUET, all A/A comparisons",
+   "id": "rho_seq_rmit_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_n_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_ratio_seq_rmit_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_ratio_seq_rmit_all_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_ratio_seq_rmit_all_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_n_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_ratio_seq_rmit_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_ratio_seq_rmit_all_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_ratio_seq_rmit_all_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "n_aa_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "rho_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "rho_usage_CÓ_NGƯỜI_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "rho_usage_CÓ_NGƯỜI_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "n_aa_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "rho_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_n_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/RMIT, all A/A comparisons",
+   "id": "x5_n_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "x5_n_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "x5_ratio_seq_duet_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "x5_ratio_seq_duet_usage_CÓ_NGƯỜI_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "x5_ratio_seq_duet_usage_CÓ_NGƯỜI_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "x5_n_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "n_aa_usage_NỀN_BẬN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "rho_usage_NỀN_BẬN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "rho_usage_NỀN_BẬN_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "rho_usage_NỀN_BẬN_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "n_aa_usage_NỀN_BẬN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "rho_usage_NỀN_BẬN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "rho_usage_NỀN_BẬN_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "rho_usage_NỀN_BẬN_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "x5_n_usage_NỀN_BẬN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, user present",
+   "id": "x5_n_usage_NỀN_BẬN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_n_usage_NỀN_BẬN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_ratio_seq_duet_usage_NỀN_BẬN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_ratio_seq_duet_usage_NỀN_BẬN_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_ratio_seq_duet_usage_NỀN_BẬN_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_n_usage_NỀN_BẬN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_ratio_seq_duet_usage_NỀN_BẬN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_ratio_seq_duet_usage_NỀN_BẬN_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_ratio_seq_duet_usage_NỀN_BẬN_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "n_aa_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "rho_usage_YÊN_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "n_aa_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "rho_usage_YÊN_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_n_usage_YÊN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, background busy",
+   "id": "x5_n_usage_YÊN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block1",
+   "id": "rep_block_1_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block1",
+   "id": "rep_block_1_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block1",
+   "id": "rep_block_1_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block1",
+   "id": "x5_n_block1_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block1",
+   "id": "x5_ratio_seq_duet_block1_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block1",
+   "id": "x5_ratio_seq_duet_block1_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block1",
+   "id": "x5_ratio_seq_duet_block1_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block2",
+   "id": "rep_block_2_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block2",
+   "id": "rep_block_2_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block2",
+   "id": "rep_block_2_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block2",
+   "id": "x5_n_block2_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block2",
+   "id": "x5_ratio_seq_duet_block2_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block2",
+   "id": "x5_ratio_seq_duet_block2_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block2",
+   "id": "x5_ratio_seq_duet_block2_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "rep_block_3_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "rep_block_3_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "rep_block_3_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "x5_n_block3_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "x5_ratio_seq_duet_block3_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "x5_ratio_seq_duet_block3_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "x5_ratio_seq_duet_block3_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "s6_rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "s6_rho_seq_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "s6_rho_seq_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "s6_rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "s6_rho_seq_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "block3",
+   "id": "s6_rho_seq_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_n_s6_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s6_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s6_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s6_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_n_s6_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s6_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s6_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s6_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_01_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_01_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_01_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_02_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_02_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_02_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_03_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_03_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_03_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_04_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_04_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_04_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_05_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_05_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_05_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_06_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_06_mac_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_06_mac_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_101_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_101_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_101_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_102_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_102_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_102_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_103_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_103_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_103_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_104_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_104_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_104_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_105_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_105_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_105_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_106_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_106_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_106_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_107_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_107_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_107_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_108_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_108_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_108_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_109_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_109_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_109_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_110_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_110_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_110_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_111_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_111_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_111_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_112_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_112_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_112_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_113_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_113_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_113_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_114_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_114_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_114_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_115_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_115_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_115_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_116_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_116_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_116_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_117_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_117_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_117_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_118_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_118_rep_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "SEQ/DUET, analysis S6",
+   "id": "x5_ratio_seq_duet_s4_omit_118_rep_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_01_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_02_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_03_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_04_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_05_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_06_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_101_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_102_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_103_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_104_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_105_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_106_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_107_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_108_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_109_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_110_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_111_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_112_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_113_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_114_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_115_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_116_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_117_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_rho_without_session_118_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s6",
+   "cell": "S4",
+   "id": "s4_label_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_n_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_median_abs_e_seq_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_median_abs_e_rmit_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_median_abs_e_duet_all_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_n_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_median_abs_e_seq_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_median_abs_e_rmit_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "all",
+   "id": "x5_median_abs_e_duet_all_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_CÓ_NGƯỜI",
+   "id": "x5_n_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_CÓ_NGƯỜI",
+   "id": "x5_median_abs_e_seq_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_CÓ_NGƯỜI",
+   "id": "x5_median_abs_e_rmit_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_CÓ_NGƯỜI",
+   "id": "x5_median_abs_e_duet_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_CÓ_NGƯỜI",
+   "id": "x5_n_usage_CÓ_NGƯỜI_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_n_usage_NỀN_BẬN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_median_abs_e_seq_usage_NỀN_BẬN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_median_abs_e_rmit_usage_NỀN_BẬN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_median_abs_e_duet_usage_NỀN_BẬN_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_n_usage_NỀN_BẬN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_median_abs_e_seq_usage_NỀN_BẬN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_median_abs_e_rmit_usage_NỀN_BẬN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "usage_NỀN_BẬN",
+   "id": "x5_median_abs_e_duet_usage_NỀN_BẬN_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block1",
+   "id": "x5_n_block1_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block1",
+   "id": "x5_median_abs_e_seq_block1_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block1",
+   "id": "x5_median_abs_e_rmit_block1_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block1",
+   "id": "x5_median_abs_e_duet_block1_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block2",
+   "id": "x5_n_block2_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block2",
+   "id": "x5_median_abs_e_seq_block2_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block2",
+   "id": "x5_median_abs_e_rmit_block2_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block2",
+   "id": "x5_median_abs_e_duet_block2_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block3",
+   "id": "x5_n_block3_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block3",
+   "id": "x5_median_abs_e_seq_block3_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block3",
+   "id": "x5_median_abs_e_rmit_block3_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "block3",
+   "id": "x5_median_abs_e_duet_block3_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_n_s6_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_median_abs_e_seq_s6_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_median_abs_e_rmit_s6_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_median_abs_e_duet_s6_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_n_s6_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_median_abs_e_seq_s6_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_median_abs_e_rmit_s6_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "s6",
+   "id": "x5_median_abs_e_duet_s6_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_n_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_median_abs_e_seq_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_median_abs_e_rmit_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_median_abs_e_duet_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_n_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_median_abs_e_seq_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_median_abs_e_rmit_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sqlite_agg",
+   "id": "x5_median_abs_e_duet_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_n_json_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_median_abs_e_seq_json_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_median_abs_e_rmit_json_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_median_abs_e_duet_json_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_n_json_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_median_abs_e_seq_json_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_median_abs_e_rmit_json_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "json_roundtrip",
+   "id": "x5_median_abs_e_duet_json_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_n_zlib_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_median_abs_e_seq_zlib_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_median_abs_e_rmit_zlib_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_median_abs_e_duet_zlib_roundtrip_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_n_zlib_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_median_abs_e_seq_zlib_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_median_abs_e_rmit_zlib_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "zlib_roundtrip",
+   "id": "x5_median_abs_e_duet_zlib_roundtrip_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_n_sha256_chain_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_median_abs_e_seq_sha256_chain_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_median_abs_e_rmit_sha256_chain_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_median_abs_e_duet_sha256_chain_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_n_sha256_chain_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_median_abs_e_seq_sha256_chain_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_median_abs_e_rmit_sha256_chain_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "sha256_chain",
+   "id": "x5_median_abs_e_duet_sha256_chain_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_n_py_nbody_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_median_abs_e_seq_py_nbody_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_median_abs_e_rmit_py_nbody_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_median_abs_e_duet_py_nbody_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_n_py_nbody_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_median_abs_e_seq_py_nbody_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_median_abs_e_rmit_py_nbody_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_median_abs_e_duet_py_nbody_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_n_sqlite_agg_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_n_sqlite_agg_rep",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "n_sessions_started_mac",
+   "file": "metrics.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "n_sessions_started_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x5_n_usage_CÓ_NGƯỜI_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x1_aa_user_present_session_01_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x1_aa_user_present_session_02_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x1_aa_user_present_session_03_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x1_aa_user_present_session_04_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x1_aa_user_present_session_05_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "py_nbody",
+   "id": "x1_aa_user_present_session_06_mac",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_D_median_seq_duet",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_D_median_seq_duet_d975_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_D_median_seq_duet_d975_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_D_median_seq_duet_d95_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_D_median_seq_duet_d95_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_D_median_seq_duet_d94_lo",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_D_median_seq_duet_d94_hi",
+   "file": "metrics_posthoc.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "rep_D",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "rep_D_d975_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "rep_D_d975_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "rep_D_d94_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "rep_D_d94_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "table": "tab_s7",
+   "cell": "D by medians",
+   "id": "x5_ratio_rmit_duet_all_rep_lo",
+   "file": "metrics_posthoc.json"
+  }
+ ]
+}

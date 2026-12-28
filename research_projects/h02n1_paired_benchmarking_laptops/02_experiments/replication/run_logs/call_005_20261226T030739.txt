@@ -1,0 +1,10 @@
+recover: nothing pending
+R1: ok
+R4: ok
+R5: ok
+R6: ok
+R7: ok
+R8: ok
+R9: ok
+R10: ok
+REFUSED (precondition): R12: only 42 minutes since the last main session ended (need 60)

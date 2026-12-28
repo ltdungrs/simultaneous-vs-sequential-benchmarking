@@ -1,0 +1,55 @@
+$ sw_vers
+[exit 0]
+ProductName:		macOS
+ProductVersion:		15.7.7
+BuildVersion:		24G720
+
+$ sysctl -n machdep.cpu.brand_string
+[exit 0]
+Apple M3 Pro
+
+$ sysctl -n hw.ncpu
+[exit 0]
+11
+
+$ sysctl -n hw.perflevel0.physicalcpu
+[exit 0]
+5
+
+$ sysctl -n hw.perflevel1.physicalcpu
+[exit 0]
+6
+
+$ sysctl -n hw.memsize
+[exit 0]
+19327352832
+
+$ pmset -g batt
+[exit 0]
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=21037155)	100%; charged; 0:00 remaining present: true
+
+$ pmset -g therm
+[exit 0]
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+
+$ pmset -g
+[exit 0]
+System-wide power settings:
+Currently in use:
+ standby              1
+ Sleep On Power Button 1
+ hibernatefile        /var/vm/sleepimage
+ powernap             1
+ networkoversleep     0
+ disksleep            10
+ sleep                0 (sleep prevented by caffeinate)
+ hibernatemode        3
+ ttyskeepawake        1
+ displaysleep         0
+ tcpkeepalive         1
+ lowpowermode         0
+ womp                 1
+

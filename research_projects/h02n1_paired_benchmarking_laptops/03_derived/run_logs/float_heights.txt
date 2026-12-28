@@ -1,0 +1,18 @@
+template class sn-jnl.cls sha256 36d0c3273a59d48dc6a9c7b080dfa1ec50dc10229d8751568d1f2e490ffa5ecc (copied from submitted/feature_041_sqlancer/05_build/sn_template/)
+text block 372.0pt x 552.69478pt (TeX points)
+table  tab_01_design_machine        height   334.0 pt  limit 540  OK
+table  tab_02_sessions_triples      height   480.9 pt  limit 540  OK
+table  tab_03_results               height   530.7 pt  limit 540  OK
+table  tab_04_replication           height   371.3 pt  limit 540  OK
+table  tab_05_per_workload          height   215.9 pt  limit 540  OK
+table  appendix_S1                  height   230.9 pt  limit 540  OK
+table  appendix_S2                  height   409.6 pt  limit 540  OK
+table  appendix_S3                  height   183.4 pt  limit 540  OK
+table  appendix_S4                  height   370.1 pt  limit 540  OK
+table  appendix_S5                  height   201.4 pt  limit 540  OK
+table  appendix_S6                  height   520.2 pt  limit 540  OK
+table  appendix_S7                  height   388.6 pt  limit 540  OK
+figure fig_01_errors_by_layout_state height   238.5 pt = 3.30 in  limit 5.6 in  OK
+figure fig_02_rho_intervals         height   383.1 pt = 5.30 in  limit 5.6 in  OK
+figure fig_03_duet_pair_relation    height   184.3 pt = 2.55 in  limit 5.6 in  OK
+placement test: exit 0; Overfull \vbox 0; lost or too-large floats 0; Overfull \hbox 0 ()

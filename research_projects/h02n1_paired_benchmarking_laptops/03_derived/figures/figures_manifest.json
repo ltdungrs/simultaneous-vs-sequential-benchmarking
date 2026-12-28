@@ -1,0 +1,892 @@
+{
+ "_note": "ids read from the result files for each figure, the raw folders read through compute_metrics.py, and the plotting library",
+ "graphics_program": "matplotlib 3.11.2 for fig_01, fig_03; matplotlib 3.10.8 for fig_02 (Agg backend), fonts embedded as TrueType (pdf.fonttype 42)",
+ "graphics_program_by_figure": {
+  "fig_01": "matplotlib 3.11.2",
+  "fig_02": "matplotlib 3.10.8",
+  "fig_03": "matplotlib 3.11.2"
+ },
+ "raw_folders_main": [
+  {
+   "folder": "sess_mac_01_20261224T123148Z",
+   "sha256sums_sha256": "23557fe4fbfd45ee20c224a907f5f87924f663f5570ceb0f5800dcea5ec2ae2c"
+  },
+  {
+   "folder": "sess_mac_02_20261224T140701Z",
+   "sha256sums_sha256": "2e6e1426702c3830a1e7619105ded5b122cc071268a689a77a55c39bea5aa8cf"
+  },
+  {
+   "folder": "sess_mac_03_20261225T020301Z",
+   "sha256sums_sha256": "88759aa281e29363cbf9a96fb8430ba0471c220bf677b524866637a20d7b1417"
+  },
+  {
+   "folder": "sess_mac_04_20261225T034811Z",
+   "sha256sums_sha256": "83deb8f81fe12033720700d69a4dc3ee6115170faed9d4f21c0ec6181faa411b"
+  },
+  {
+   "folder": "sess_mac_05_20261225T170632Z",
+   "sha256sums_sha256": "d4455b34d871cec058d6e97572e81b467a6ff234b9e10c65358f902ea25f861e"
+  },
+  {
+   "folder": "sess_mac_06_20261225T185245Z",
+   "sha256sums_sha256": "f7897b3a04fccd1d24d0267759103ebcef1d77fec81d3d2ed68a74de37bae0a8"
+  }
+ ],
+ "raw_folders_replication": [
+  {
+   "folder": "sess_mac_101_20261225T202806Z",
+   "sha256sums_sha256": "6b4682b2d26fe7821433a26a943570c030d8767355f3ae1a8d2c39e4a597ce6a"
+  },
+  {
+   "folder": "sess_mac_102_20261225T211116Z",
+   "sha256sums_sha256": "1efebf96d2c21f9c5fb4b7717e681ef4599463b7146bca05cf3d8c9adb006fdd"
+  },
+  {
+   "folder": "sess_mac_103_20261225T215427Z",
+   "sha256sums_sha256": "c5792972b55004c63d87f43750ad5e9813acc06d5ce585121cd647a064aeb534"
+  },
+  {
+   "folder": "sess_mac_104_20261225T223740Z",
+   "sha256sums_sha256": "2f8815d7115eb47082318b8877d968d555c0d33639dfa6c7677fd112c8ed2b2b"
+  },
+  {
+   "folder": "sess_mac_105_20261225T232051Z",
+   "sha256sums_sha256": "65751c837e8a523a29ed699b24d884d7acadb04f7d3be2e0f436d9b8f1cf2d48"
+  },
+  {
+   "folder": "sess_mac_106_20261226T000404Z",
+   "sha256sums_sha256": "c8e47b87007d9ddeb882edc79c7713994541ab6d695c921a694841a75f9a2f64"
+  },
+  {
+   "folder": "sess_mac_107_20261226T004717Z",
+   "sha256sums_sha256": "6359e3c3a90a7c7a88bb9047d9167ae60efb6755bb8d35a69457bc67329586f5"
+  },
+  {
+   "folder": "sess_mac_108_20261226T013029Z",
+   "sha256sums_sha256": "af2a07c5924f17f04f104d85694842343bbdbb3ab7eb700956db8ac9ecb68376"
+  },
+  {
+   "folder": "sess_mac_109_20261226T021450Z",
+   "sha256sums_sha256": "bf48d63e6a7602dd257f94cb3e3b395a99dd57fc93cfd7c2aa9f7a1620b1967f"
+  },
+  {
+   "folder": "sess_mac_110_20261226T025909Z",
+   "sha256sums_sha256": "68a3cd0ecf14d3efc804e6e5979f5e0b0f47ffcd092a077138ee6b07cfee051b"
+  },
+  {
+   "folder": "sess_mac_111_20261226T034328Z",
+   "sha256sums_sha256": "91dfcfeec06c3e7fe1a270fd7b715f99a08de12e1ece5db8e28be365a8c62952"
+  },
+  {
+   "folder": "sess_mac_112_20261226T042748Z",
+   "sha256sums_sha256": "a52fab5a43a7c3c53d6c86743ff028061f94f92a6de27924c3da082fa34c4bc3"
+  },
+  {
+   "folder": "sess_mac_113_20261226T051207Z",
+   "sha256sums_sha256": "1515f7130d46dcd8f8d17d2dc93cc1143782408414e3f5e16f07284cc68a1fb4"
+  },
+  {
+   "folder": "sess_mac_114_20261226T055556Z",
+   "sha256sums_sha256": "0c20349db6dba84c9974d45b1f7904475f328d175dead74a7f3cd50ba34bf326"
+  },
+  {
+   "folder": "sess_mac_115_20261226T064014Z",
+   "sha256sums_sha256": "49c16dec4b076e3b4e48c1f22c5010a20686ff9a9af932dc6d67bf25ad5d9ab7"
+  },
+  {
+   "folder": "sess_mac_116_20261226T072433Z",
+   "sha256sums_sha256": "4ae310684cf1e89ec773490351143a76a91c9a7b22ba5f186645e20326c49a78"
+  },
+  {
+   "folder": "sess_mac_117_20261226T080853Z",
+   "sha256sums_sha256": "cb070640b8656cb0aaf0c5b9c9a8f231cb018dc68188593e447ff85bd9fe56f4"
+  },
+  {
+   "folder": "sess_mac_118_20261226T085313Z",
+   "sha256sums_sha256": "182b3a94298f09409ab510f014751d8e6f9150cc38cccbf9e07cb31bfad6080b"
+  }
+ ],
+ "ids_read": [
+  {
+   "figure": "checks",
+   "id": "n_aa_valid_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "checks",
+   "id": "mae_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "checks",
+   "id": "mae_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "checks",
+   "id": "mae_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "checks",
+   "id": "kappa_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "checks",
+   "id": "n_aa_valid_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "checks",
+   "id": "mae_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "checks",
+   "id": "mae_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "checks",
+   "id": "mae_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "checks",
+   "id": "kappa_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_01",
+   "id": "mae_seq_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_01",
+   "id": "mae_rmit_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_01",
+   "id": "mae_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_01",
+   "id": "mae_seq_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_01",
+   "id": "mae_rmit_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_01",
+   "id": "mae_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_eq_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_eq_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_eq_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_eq_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_1_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_1_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_1_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_1_rho_eq_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_1_rho_eq_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_2_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_2_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_2_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_2_rho_eq_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_2_rho_eq_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_3_rho",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_3_rho_adv_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_3_rho_adv_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_3_rho_eq_lo",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rep_block_3_rho_eq_hi",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sqlite_agg_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sqlite_agg_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sqlite_agg_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sqlite_agg_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sqlite_agg_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sqlite_agg_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_json_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_json_roundtrip_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_json_roundtrip_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_json_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_json_roundtrip_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_json_roundtrip_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_zlib_roundtrip_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_zlib_roundtrip_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_zlib_roundtrip_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_zlib_roundtrip_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_zlib_roundtrip_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_zlib_roundtrip_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sha256_chain_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sha256_chain_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sha256_chain_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sha256_chain_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sha256_chain_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_sha256_chain_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_py_nbody_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_py_nbody_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_py_nbody_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_py_nbody_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_py_nbody_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_workload_py_nbody_d95_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_01_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_01_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_01_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_02_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_02_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_02_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_03_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_03_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_03_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_04_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_04_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_04_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_05_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_05_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_05_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_06_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_06_adv_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_06_adv_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_101_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_101_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_101_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_102_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_102_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_102_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_103_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_103_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_103_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_104_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_104_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_104_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_105_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_105_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_105_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_106_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_106_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_106_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_107_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_107_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_107_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_108_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_108_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_108_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_109_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_109_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_109_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_110_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_110_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_110_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_111_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_111_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_111_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_112_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_112_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_112_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_113_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_113_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_113_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_114_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_114_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_114_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_115_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_115_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_115_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_116_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_116_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_116_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_117_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_117_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_117_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_118_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_118_adv_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "s4_rho_without_session_118_adv_hi_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_02",
+   "id": "rho_seq_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_03",
+   "id": "kappa_duet_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_03",
+   "id": "kappa_duet_d95_lo_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_03",
+   "id": "kappa_duet_d95_hi_mac",
+   "file": "metrics.json"
+  },
+  {
+   "figure": "fig_03",
+   "id": "kappa_duet_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_03",
+   "id": "kappa_duet_d95_lo_rep",
+   "file": "metrics_replication.json"
+  },
+  {
+   "figure": "fig_03",
+   "id": "kappa_duet_d95_hi_rep",
+   "file": "metrics_replication.json"
+  }
+ ],
+ "outputs": [
+  {
+   "file": "fig_01_errors_by_layout_state.pdf",
+   "sha256": "7c33d4c59bcde9d409eb02ec9d4f0bf1aea14d6bb833f6e419a11d136ebaa395"
+  },
+  {
+   "file": "fig_01_errors_by_layout_state.png",
+   "sha256": "c7a651b182594380a616214daabfaf11840b5e0ab6973b4dcb8cc2e5a5393113"
+  },
+  {
+   "file": "fig_02_rho_intervals.pdf",
+   "sha256": "1c88f52fcd8136a521b3d8dde81ab0cf972001e90f7604b3ea3e9cd49ca63dfc"
+  },
+  {
+   "file": "fig_02_rho_intervals.png",
+   "sha256": "51ba5220656046faf206da2b100ad1f00785e7be714cca1a066e9c28523069f0"
+  },
+  {
+   "file": "fig_03_duet_pair_relation.pdf",
+   "sha256": "1c213c07c4ed982f312b4de1263a8b98ef25391b23e9b07b6d927f1e48d97703"
+  },
+  {
+   "file": "fig_03_duet_pair_relation.png",
+   "sha256": "9b17389229a5583e38a98e7eadc7df9e92063136214e3d97c351ae8b53583975"
+  }
+ ]
+}

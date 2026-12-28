@@ -1,0 +1,8 @@
+H02N1 raw folder sess_mac_103_20261225T215427Z
+Packed 2026-12-25T22:27:13Z by the H02N1 measurement scripts. UTF-8, LF, no BOM. SHA-256 of every file (full 64 hex):
+b7862b59911c50d9057c82c7e8bdc99ebbbc11037b2ad06e2c8588d9723e71c3  diag.jsonl
+fdcbc4d77b43222e9d84493a14de8170c66951fe452f1062592fed2c45babc6c  ledger.jsonl
+0171bad73f4e65591c570926c81534e59de5d9d64971328312b45b0b31c26de5  schedule.json
+eb6e6e47a95d8faca0e0720b8d08bf31086aa878bc059fec59bc1833caed9ea2  session.json
+d794bb3aa669bc3d846e56eda30c0f6de7ea0ed14e3aee5ce57f70df20450c11  trials.jsonl
+bbce6160c7de6cdf2aaf0045732bbb22284ea7eb81433dcfc88517a260dc12b7  triples.jsonl

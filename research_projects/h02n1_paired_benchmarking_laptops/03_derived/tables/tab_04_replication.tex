@@ -1,0 +1,34 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Replication series against the main series, same machine. D = ln $\rho_{\mathrm{rep}}$ $-$ ln $\rho_{\mathrm{main}}$; the series are compared, not pooled.}\label{tab:replication}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.34cm}r>{\raggedright\arraybackslash}p{1.46cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{3.25cm}@{}}
+\toprule
+\textbf{Series or block} & \textbf{A/A} & \textbf{$\rho$} & \textbf{97.5\% interval} & \textbf{94\% interval (label)}\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Series}}\\
+Main series, sessions 1--6 & 60 & 4.69 & [2.86, 7.74] & [3.11, 7.12] (ADV)\\
+Replication, sessions 101--118\textsuperscript{a} & 180 & 1.99 & [1.50, 2.62] & [1.56, 2.51] (ADV)\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Exploratory: replication blocks (six sessions each; the label rule applied to a block)}}\\
+Block 1, sessions 101--106 & 60 & 2.48 & [1.41, 4.27] & [1.53, 3.93] (ADV)\\
+Block 2, sessions 107--112 & 60 & 1.76 & [1.16, 2.80] & [1.23, 2.59] (ADV)\\
+Block 3, sessions 113--118 & 60 & 1.75 & [1.11, 2.69] & [1.19, 2.52] (ADV)\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Difference D between the series\textsuperscript{b}}}\\
+\textbf{Quantity} &  & \textbf{Estimate} & \textbf{97.5\% interval} & \textbf{94\% interval}\\
+\midrule
+D (ln units) &  & $-$0.858 & [$-$1.430, $-$0.294] & [$-$1.334, $-$0.385]\\
+$\rho_{\mathrm{rep}} / \rho_{\mathrm{main}}$ = exp(D)\textsuperscript{c} &  & 0.42 & [0.24, 0.74] & [0.26, 0.68]\\
+Outcome of the comparison\textsuperscript{d} & \multicolumn{4}{@{}>{\raggedright\arraybackslash}p{8.4cm}@{}}{differs; same label in both series: yes}\\
+\midrule
+\multicolumn{5}{@{}p{12.4cm}@{}}{\textit{Exploratory: error of the replication relative to the main series}}\\
+\textbf{Quantity} &  & \textbf{Estimate} & \multicolumn{2}{l@{}}{\textbf{95\% nominal interval}}\\
+\midrule
+MAE ratio rep / main, SEQ &  & 0.36 & [0.25, 0.51] & \\
+MAE ratio rep / main, RMIT &  & 0.46 & [0.34, 0.62] & \\
+MAE ratio rep / main, DUET &  & 0.84 & [0.61, 1.20] & \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,Sessions of the replication: 18 planned, 18 started, 18 complete, 0 partial, 0 integrity-void. \quad \textsuperscript{b}\,The comparison rule was fixed in the dated addendum, before any estimate was computed. Outcomes: differs (the 97.5\% interval of D excludes 0, or one series is ADV and the other REV); agrees within a factor of 2 (not differs, and the 94\% interval of D lies inside $\pm\ln 2$); unclear; too few data. \quad \textsuperscript{c}\,exp of the stored D and of its bounds. \quad \textsuperscript{d}\,D on quiet comparisons was not computed: there are 2 and 1 valid quiet A/A comparisons (main series, replication), fewer than 12.}
+\end{table*}

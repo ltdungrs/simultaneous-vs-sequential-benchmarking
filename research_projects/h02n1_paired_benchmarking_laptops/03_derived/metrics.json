@@ -1,0 +1,2497 @@
+{
+ "script": "03_derived/compute_metrics.py",
+ "bootstrap": {
+  "B": 10000,
+  "seed": 20261224,
+  "rule": "n_h - 1 draws with replacement per session"
+ },
+ "stop": {
+  "mac": "6 COMPLETE sessions"
+ },
+ "raw_folders": [
+  {
+   "name": "ic_mac_20261224T115612Z",
+   "verifies": true,
+   "sha256sums_sha256": "f5268f008b6393d858b9cb7dbbf409e7fd81e088120dbf282212b67bf2e9362e"
+  },
+  {
+   "name": "sess_mac_01_20261224T123148Z",
+   "verifies": true,
+   "sha256sums_sha256": "23557fe4fbfd45ee20c224a907f5f87924f663f5570ceb0f5800dcea5ec2ae2c"
+  },
+  {
+   "name": "sess_mac_02_20261224T140701Z",
+   "verifies": true,
+   "sha256sums_sha256": "2e6e1426702c3830a1e7619105ded5b122cc071268a689a77a55c39bea5aa8cf"
+  },
+  {
+   "name": "sess_mac_03_20261225T020301Z",
+   "verifies": true,
+   "sha256sums_sha256": "88759aa281e29363cbf9a96fb8430ba0471c220bf677b524866637a20d7b1417"
+  },
+  {
+   "name": "sess_mac_04_20261225T034811Z",
+   "verifies": true,
+   "sha256sums_sha256": "83deb8f81fe12033720700d69a4dc3ee6115170faed9d4f21c0ec6181faa411b"
+  },
+  {
+   "name": "sess_mac_05_20261225T170632Z",
+   "verifies": true,
+   "sha256sums_sha256": "d4455b34d871cec058d6e97572e81b467a6ff234b9e10c65358f902ea25f861e"
+  },
+  {
+   "name": "sess_mac_06_20261225T185245Z",
+   "verifies": true,
+   "sha256sums_sha256": "f7897b3a04fccd1d24d0267759103ebcef1d77fec81d3d2ed68a74de37bae0a8"
+  },
+  {
+   "name": "state_mac_20261224T115603Z",
+   "verifies": true,
+   "sha256sums_sha256": "86554fc662d97b1825ef597ae559979490cf5dfd2419357eebea8109db4b03e6"
+  }
+ ],
+ "metrics": [
+  {
+   "id": "n_sessions_complete_mac",
+   "value": 6,
+   "formula": "number of session folders with status COMPLETE",
+   "numerator": null,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_sessions_partial_mac",
+   "value": 0,
+   "formula": "number of session folders with status PARTIAL",
+   "numerator": null,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_sessions_integrity_void_mac",
+   "value": 0,
+   "formula": "number of session folders with status INTEGRITY-VOID (names and reasons in the field 'sessions'; none of their triples is used)",
+   "numerator": null,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null,
+   "sessions": []
+  },
+  {
+   "id": "n_sessions_started_mac",
+   "value": 6,
+   "formula": "number of session folders (STARTED lines that reached raw/)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_truncated_lines_mac",
+   "value": 0,
+   "formula": "number of cut last lines counted in session.json",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_run_mac",
+   "value": 90,
+   "formula": "lines of triples.jsonl of the sessions that are not INTEGRITY-VOID",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_valid_mac",
+   "value": 90,
+   "formula": "triples with valid = true",
+   "numerator": 90,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_valid_mac",
+   "value": 60,
+   "formula": "valid A/A triples (the analysis sample)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_inj_valid_mac",
+   "value": 30,
+   "formula": "valid injected-5% triples",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v1_mac",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V1",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v2_mac",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V2",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v3_mac",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V3",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v4_mac",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V4",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v5_mac",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V5",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v7_mac",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V7",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_mac",
+   "value": 0,
+   "formula": "DUET pair attempts (both trials finished) that started more than 40 ms apart, counted from trials.jsonl, every triple of the sessions that are not INTEGRITY-VOID, valid or not",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_refused_method_mac",
+   "value": 0,
+   "formula": "REFUSED lines of type method in the ledger copies under raw/ (REFUSED is one of the four session states; it has no folder)",
+   "numerator": null,
+   "denominator": 0,
+   "source_file": "raw/sess_mac_*/ledger.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_refused_precondition_mac",
+   "value": 0,
+   "formula": "REFUSED lines of type precondition in the ledger copies under raw/ (REFUSED is one of the four session states; it has no folder)",
+   "numerator": null,
+   "denominator": 0,
+   "source_file": "raw/sess_mac_*/ledger.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_YÊN_mac",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label YÊN; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_YÊN_mac",
+   "value": 4,
+   "formula": "valid triples with usage label YÊN",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_YÊN_mac",
+   "value": 2,
+   "formula": "valid A/A triples with usage label YÊN",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_YÊN_mac",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label YÊN",
+   "numerator": null,
+   "denominator": 4,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_CÓ_NGƯỜI_mac",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label CÓ NGƯỜI; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_CÓ_NGƯỜI_mac",
+   "value": 29,
+   "formula": "valid triples with usage label CÓ NGƯỜI",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_CÓ_NGƯỜI_mac",
+   "value": 19,
+   "formula": "valid A/A triples with usage label CÓ NGƯỜI",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_CÓ_NGƯỜI_mac",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label CÓ NGƯỜI",
+   "numerator": null,
+   "denominator": 29,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_NỀN_BẬN_mac",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label NỀN BẬN; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_NỀN_BẬN_mac",
+   "value": 57,
+   "formula": "valid triples with usage label NỀN BẬN",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_NỀN_BẬN_mac",
+   "value": 39,
+   "formula": "valid A/A triples with usage label NỀN BẬN",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_NỀN_BẬN_mac",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label NỀN BẬN",
+   "numerator": null,
+   "denominator": 57,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_KHÔNG_RÕ_mac",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label KHÔNG RÕ; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_KHÔNG_RÕ_mac",
+   "value": 0,
+   "formula": "valid triples with usage label KHÔNG RÕ",
+   "numerator": null,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_KHÔNG_RÕ_mac",
+   "value": 0,
+   "formula": "valid A/A triples with usage label KHÔNG RÕ",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_KHÔNG_RÕ_mac",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label KHÔNG RÕ",
+   "numerator": null,
+   "denominator": 0,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_mac",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed, valid triples",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mae_seq_mac",
+   "value": 0.012010810836914488,
+   "formula": "MAE = (1/n) sum |e|, e = theta_hat - truth (log scale), valid A/A triples",
+   "numerator": 0.7206486502148692,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rmse_seq_mac",
+   "value": 0.020588409430033563,
+   "formula": "RMSE = sqrt((1/n) sum e^2), valid A/A triples",
+   "numerator": 0.0254329561715217,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "mae_rmit_mac",
+   "value": 0.007493236205454205,
+   "formula": "MAE = (1/n) sum |e|, e = theta_hat - truth (log scale), valid A/A triples",
+   "numerator": 0.4495941723272523,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rmse_rmit_mac",
+   "value": 0.01014176571285425,
+   "formula": "RMSE = sqrt((1/n) sum e^2), valid A/A triples",
+   "numerator": 0.006171324706465565,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "mae_duet_mac",
+   "value": 0.00256025367481134,
+   "formula": "MAE = (1/n) sum |e|, e = theta_hat - truth (log scale), valid A/A triples",
+   "numerator": 0.1536152204886804,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rmse_duet_mac",
+   "value": 0.00385909760494919,
+   "formula": "RMSE = sqrt((1/n) sum e^2), valid A/A triples",
+   "numerator": 0.0008935580594714743,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rho_seq_duet_mac",
+   "value": 4.691258118318896,
+   "formula": "rho = MAE_SEQ / MAE_DUET (valid A/A triples; n in both)",
+   "numerator": 0.7206486502148692,
+   "denominator": 0.1536152204886804,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 60
+  },
+  {
+   "id": "rho_seq_duet_adv_lo_mac",
+   "value": 2.860653255890355,
+   "formula": "lower end of the 97.5% interval of ln rho* (percentile 1.25), n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_adv_hi_mac",
+   "value": 7.738415448451664,
+   "formula": "upper end (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_eq_lo_mac",
+   "value": 3.106062026974952,
+   "formula": "lower end of the 94% interval of ln rho* (percentile 3), n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_eq_hi_mac",
+   "value": 7.124205434094551,
+   "formula": "upper end (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_d95_lo_mac",
+   "value": 3.0375946313940956,
+   "formula": "descriptive 95% interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_d95_hi_mac",
+   "value": 7.2769364375397485,
+   "formula": "descriptive 95% interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "label_mac",
+   "value": "ADV",
+   "formula": "label of the machine: KHÔNG ĐỦ DỮ LIỆU if n < 48, else EQ, ADV, REV, INC in that order",
+   "numerator": 60,
+   "denominator": 48,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "outcome": "R-A"
+  },
+  {
+   "id": "rho_rmit_duet_mac",
+   "value": 2.9267553755220628,
+   "formula": "ratio MAE_RMIT / MAE_DUET",
+   "numerator": 0.4495941723272523,
+   "denominator": 0.1536152204886804,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 60
+  },
+  {
+   "id": "rho_rmit_duet_d95_lo_mac",
+   "value": 2.051364111389319,
+   "formula": "descriptive nominal 95% bootstrap interval (same draws as the primary rho), lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_rmit_duet_d95_hi_mac",
+   "value": 4.299920655575232,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_rmit_mac",
+   "value": 1.602886991360557,
+   "formula": "ratio MAE_SEQ / MAE_RMIT",
+   "numerator": 0.7206486502148692,
+   "denominator": 0.4495941723272523,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 60
+  },
+  {
+   "id": "rho_seq_rmit_d95_lo_mac",
+   "value": 1.179317077699728,
+   "formula": "descriptive nominal 95% bootstrap interval (same draws as the primary rho), lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_rmit_d95_hi_mac",
+   "value": 2.1496039931808726,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_rmitpaired_duet_mac",
+   "value": 2.9267553755222133,
+   "formula": "ratio MAE_RMIT(paired in block) / MAE_DUET",
+   "numerator": 0.4495941723272754,
+   "denominator": 0.1536152204886804,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 60
+  },
+  {
+   "id": "s1_rho_rmitpaired_duet_d95_lo_mac",
+   "value": 2.051364111389472,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (same draws)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_rmitpaired_duet_d95_hi_mac",
+   "value": 4.299920655575353,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_seq_rmitpaired_mac",
+   "value": 1.6028869913604746,
+   "formula": "ratio MAE_SEQ / MAE_RMIT(paired in block)",
+   "numerator": 0.7206486502148692,
+   "denominator": 0.4495941723272754,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 60
+  },
+  {
+   "id": "s1_rho_seq_rmitpaired_d95_lo_mac",
+   "value": 1.179317077699696,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (same draws)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_seq_rmitpaired_d95_hi_mac",
+   "value": 2.1496039931807616,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s5_rho_rmse_seq_duet_mac",
+   "value": 5.3350320561028255,
+   "formula": "ratio RMSE_SEQ / RMSE_DUET",
+   "numerator": 0.0254329561715217,
+   "denominator": 0.0008935580594714743,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0,
+   "n": 60
+  },
+  {
+   "id": "s5_rho_rmse_seq_duet_d95_lo_mac",
+   "value": 3.4833198115279327,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (same draws)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s5_rho_rmse_seq_duet_d95_hi_mac",
+   "value": 8.100394934383171,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_duet_mac",
+   "value": 0.1391510521996879,
+   "formula": "kappa = sum s2_d / sum (s2_x + s2_y) over valid A/A triples, DUET pairs, ddof = 1 in every s2",
+   "numerator": 0.006737222541836237,
+   "denominator": 0.04841661227374713,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1,
+   "n": 60
+  },
+  {
+   "id": "kappa_duet_d95_lo_mac",
+   "value": 0.06991484076302446,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_duet_d95_hi_mac",
+   "value": 0.28787966256403735,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_duet_label_mac",
+   "value": "triệt",
+   "formula": "descriptive label: 'triệt' if the upper end is below 1, 'giành nhau' if the lower end is above 1, else 'không thấy bằng chứng triệt'",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_rmit_mac",
+   "value": 0.5357355954343614,
+   "formula": "kappa = sum s2_d / sum (s2_x + s2_y) over valid A/A triples, RMIT blocks, paired within a block, ddof = 1 in every s2",
+   "numerator": 0.051369850564721035,
+   "denominator": 0.09588657353086946,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1,
+   "n": 60
+  },
+  {
+   "id": "kappa_rmit_d95_lo_mac",
+   "value": 0.40273731313838523,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_rmit_d95_hi_mac",
+   "value": 0.8304637392882829,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_rmit_label_mac",
+   "value": "triệt",
+   "formula": "descriptive label: 'triệt' if the upper end is below 1, 'giành nhau' if the lower end is above 1, else 'không thấy bằng chứng triệt'",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_seq_mac",
+   "value": 0.16666666666666666,
+   "formula": "false-alarm rate: A/A comparisons whose 95% t interval excludes 0, over A/A comparisons",
+   "numerator": 10,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_seq_mac_wilson_lo",
+   "value": 0.09313176979191451,
+   "formula": "Wilson 95% lower bound of fpr_seq_mac",
+   "numerator": 10,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_seq_mac_wilson_hi",
+   "value": 0.2803161316361454,
+   "formula": "Wilson 95% upper bound of fpr_seq_mac",
+   "numerator": 10,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_seq_mac",
+   "value": 0.8444444444444444,
+   "formula": "coverage: comparisons (A/A and injected) whose 95% t interval contains the truth, over all comparisons",
+   "numerator": 76,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_seq_mac_wilson_lo",
+   "value": 0.7556715472270163,
+   "formula": "Wilson 95% lower bound of coverage_seq_mac",
+   "numerator": 76,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_seq_mac_wilson_hi",
+   "value": 0.9050172440508919,
+   "formula": "Wilson 95% upper bound of coverage_seq_mac",
+   "numerator": 76,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_seq_mac",
+   "value": 0.9,
+   "formula": "detection: injected comparisons whose 95% interval has a lower end above 0, over injected comparisons",
+   "numerator": 27,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_seq_mac_wilson_lo",
+   "value": 0.7437891742081592,
+   "formula": "Wilson 95% lower bound of detect_seq_mac",
+   "numerator": 27,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_seq_mac_wilson_hi",
+   "value": 0.9654001112526658,
+   "formula": "Wilson 95% upper bound of detect_seq_mac",
+   "numerator": 27,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_seq_mac_median",
+   "value": 0.013533538884398677,
+   "formula": "median (linear-interpolation quartile rule) of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_seq_mac_q1",
+   "value": 0.00514692574852843,
+   "formula": "first quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_seq_mac_q3",
+   "value": 0.027710334718257235,
+   "formula": "third quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_seq_mac_median",
+   "value": 52.366232,
+   "formula": "median (linear-interpolation quartile rule) of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_seq_mac_q1",
+   "value": 51.61158825,
+   "formula": "first quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_seq_mac_q3",
+   "value": 53.11634225,
+   "formula": "third quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "bias_inj_seq_mac",
+   "value": 0.004168067368764494,
+   "formula": "mean error of the injected comparisons (log scale)",
+   "numerator": 0.12504202106293483,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_mac",
+   "value": -0.003055020265503675,
+   "formula": "t interval, lower, df = n - 1",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_mac",
+   "value": 0.011391155003032663,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_sqlite_agg_mac",
+   "value": 0.007756137167730863,
+   "formula": "mean error of the injected comparisons of workload sqlite_agg",
+   "numerator": 0.046536823006385175,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_sqlite_agg_mac",
+   "value": -0.004957858985148555,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_sqlite_agg_mac",
+   "value": 0.02047013332061028,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_json_roundtrip_mac",
+   "value": -0.001060430175346035,
+   "formula": "mean error of the injected comparisons of workload json_roundtrip",
+   "numerator": -0.0063625810520762105,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_json_roundtrip_mac",
+   "value": -0.009934334510544984,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_json_roundtrip_mac",
+   "value": 0.007813474159852913,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_zlib_roundtrip_mac",
+   "value": 0.0015478158549734333,
+   "formula": "mean error of the injected comparisons of workload zlib_roundtrip",
+   "numerator": 0.0092868951298406,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_zlib_roundtrip_mac",
+   "value": -0.021042762297360792,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_zlib_roundtrip_mac",
+   "value": 0.02413839400730766,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_sha256_chain_mac",
+   "value": 0.011353502663960069,
+   "formula": "mean error of the injected comparisons of workload sha256_chain",
+   "numerator": 0.06812101598376041,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_sha256_chain_mac",
+   "value": -0.025106969270471853,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_sha256_chain_mac",
+   "value": 0.04781397459839199,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_py_nbody_mac",
+   "value": 0.0012433113325041416,
+   "formula": "mean error of the injected comparisons of workload py_nbody",
+   "numerator": 0.007459867995024849,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_py_nbody_mac",
+   "value": -0.011729284792330942,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_py_nbody_mac",
+   "value": 0.014215907457339224,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "spearman_abs_e_idle_seq_mac",
+   "value": 0.634231731036399,
+   "formula": "Spearman rank correlation (average ranks) between |e| and 1 - cpu_frac, cpu_frac = mean(cpu_ns / wall_ns) over the trials of the comparison",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_rmit_mac",
+   "value": 0.03333333333333333,
+   "formula": "false-alarm rate: A/A comparisons whose 95% t interval excludes 0, over A/A comparisons",
+   "numerator": 2,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_rmit_mac_wilson_lo",
+   "value": 0.009189319256197875,
+   "formula": "Wilson 95% lower bound of fpr_rmit_mac",
+   "numerator": 2,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_rmit_mac_wilson_hi",
+   "value": 0.113637742743086,
+   "formula": "Wilson 95% upper bound of fpr_rmit_mac",
+   "numerator": 2,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_rmit_mac",
+   "value": 0.9666666666666667,
+   "formula": "coverage: comparisons (A/A and injected) whose 95% t interval contains the truth, over all comparisons",
+   "numerator": 87,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_rmit_mac_wilson_lo",
+   "value": 0.9065271396961013,
+   "formula": "Wilson 95% lower bound of coverage_rmit_mac",
+   "numerator": 87,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_rmit_mac_wilson_hi",
+   "value": 0.9885996097771939,
+   "formula": "Wilson 95% upper bound of coverage_rmit_mac",
+   "numerator": 87,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_rmit_mac",
+   "value": 0.8333333333333334,
+   "formula": "detection: injected comparisons whose 95% interval has a lower end above 0, over injected comparisons",
+   "numerator": 25,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_rmit_mac_wilson_lo",
+   "value": 0.6643564949358397,
+   "formula": "Wilson 95% lower bound of detect_rmit_mac",
+   "numerator": 25,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_rmit_mac_wilson_hi",
+   "value": 0.9266345762815145,
+   "formula": "Wilson 95% upper bound of detect_rmit_mac",
+   "numerator": 25,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_rmit_mac_median",
+   "value": 0.014550557413338883,
+   "formula": "median (linear-interpolation quartile rule) of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_rmit_mac_q1",
+   "value": 0.006492280984769394,
+   "formula": "first quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_rmit_mac_q3",
+   "value": 0.027537465644593473,
+   "formula": "third quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_rmit_mac_median",
+   "value": 52.4619455,
+   "formula": "median (linear-interpolation quartile rule) of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_rmit_mac_q1",
+   "value": 51.668916,
+   "formula": "first quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_rmit_mac_q3",
+   "value": 53.16167075,
+   "formula": "third quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "bias_inj_rmit_mac",
+   "value": 0.000675316738286343,
+   "formula": "mean error of the injected comparisons (log scale)",
+   "numerator": 0.02025950214859029,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_mac",
+   "value": -0.002322522063326669,
+   "formula": "t interval, lower, df = n - 1",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_mac",
+   "value": 0.0036731555398993553,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_sqlite_agg_mac",
+   "value": -0.003405668539569843,
+   "formula": "mean error of the injected comparisons of workload sqlite_agg",
+   "numerator": -0.02043401123741906,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_sqlite_agg_mac",
+   "value": -0.008409597481476527,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_sqlite_agg_mac",
+   "value": 0.0015982604023368411,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_json_roundtrip_mac",
+   "value": 0.001578278609088805,
+   "formula": "mean error of the injected comparisons of workload json_roundtrip",
+   "numerator": 0.00946967165453283,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_json_roundtrip_mac",
+   "value": -0.004243130463558851,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_json_roundtrip_mac",
+   "value": 0.007399687681736462,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_zlib_roundtrip_mac",
+   "value": 0.0008742223225553328,
+   "formula": "mean error of the injected comparisons of workload zlib_roundtrip",
+   "numerator": 0.005245333935331997,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_zlib_roundtrip_mac",
+   "value": -0.005008727389465233,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_zlib_roundtrip_mac",
+   "value": 0.006757172034575899,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_sha256_chain_mac",
+   "value": 0.0025345154703569905,
+   "formula": "mean error of the injected comparisons of workload sha256_chain",
+   "numerator": 0.015207092822141943,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_sha256_chain_mac",
+   "value": -0.013426198128608124,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_sha256_chain_mac",
+   "value": 0.018495229069322106,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_py_nbody_mac",
+   "value": 0.00179523582900043,
+   "formula": "mean error of the injected comparisons of workload py_nbody",
+   "numerator": 0.01077141497400258,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_py_nbody_mac",
+   "value": -0.004041240601044542,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_py_nbody_mac",
+   "value": 0.007631712259045402,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "spearman_abs_e_idle_rmit_mac",
+   "value": 0.2162823006390664,
+   "formula": "Spearman rank correlation (average ranks) between |e| and 1 - cpu_frac, cpu_frac = mean(cpu_ns / wall_ns) over the trials of the comparison",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_duet_mac",
+   "value": 0.016666666666666666,
+   "formula": "false-alarm rate: A/A comparisons whose 95% t interval excludes 0, over A/A comparisons",
+   "numerator": 1,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_duet_mac_wilson_lo",
+   "value": 0.0029481597947862486,
+   "formula": "Wilson 95% lower bound of fpr_duet_mac",
+   "numerator": 1,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_duet_mac_wilson_hi",
+   "value": 0.08855129727590061,
+   "formula": "Wilson 95% upper bound of fpr_duet_mac",
+   "numerator": 1,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_duet_mac",
+   "value": 0.9444444444444444,
+   "formula": "coverage: comparisons (A/A and injected) whose 95% t interval contains the truth, over all comparisons",
+   "numerator": 85,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_duet_mac_wilson_lo",
+   "value": 0.8764626377820048,
+   "formula": "Wilson 95% lower bound of coverage_duet_mac",
+   "numerator": 85,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_duet_mac_wilson_hi",
+   "value": 0.976039028383038,
+   "formula": "Wilson 95% upper bound of coverage_duet_mac",
+   "numerator": 85,
+   "denominator": 90,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_duet_mac",
+   "value": 1.0,
+   "formula": "detection: injected comparisons whose 95% interval has a lower end above 0, over injected comparisons",
+   "numerator": 30,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_duet_mac_wilson_lo",
+   "value": 0.8864866068260312,
+   "formula": "Wilson 95% lower bound of detect_duet_mac",
+   "numerator": 30,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_duet_mac_wilson_hi",
+   "value": 1.0,
+   "formula": "Wilson 95% upper bound of detect_duet_mac",
+   "numerator": 30,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_duet_mac_median",
+   "value": 0.004422578879726635,
+   "formula": "median (linear-interpolation quartile rule) of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_duet_mac_q1",
+   "value": 0.002673526968009099,
+   "formula": "first quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_duet_mac_q3",
+   "value": 0.007180070628919288,
+   "formula": "third quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_duet_mac_median",
+   "value": 27.112769999999998,
+   "formula": "median (linear-interpolation quartile rule) of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_duet_mac_q1",
+   "value": 26.393597749999998,
+   "formula": "first quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_duet_mac_q3",
+   "value": 27.72943475,
+   "formula": "third quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 90,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "bias_inj_duet_mac",
+   "value": -0.0007826922847580846,
+   "formula": "mean error of the injected comparisons (log scale)",
+   "numerator": -0.023480768542742537,
+   "denominator": 30,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_mac",
+   "value": -0.0018832559966553662,
+   "formula": "t interval, lower, df = n - 1",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_mac",
+   "value": 0.0003178714271391969,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_sqlite_agg_mac",
+   "value": -0.00178415381565127,
+   "formula": "mean error of the injected comparisons of workload sqlite_agg",
+   "numerator": -0.01070492289390762,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_sqlite_agg_mac",
+   "value": -0.00385272754440694,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_sqlite_agg_mac",
+   "value": 0.00028441991310439976,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_json_roundtrip_mac",
+   "value": 0.00011173826329576725,
+   "formula": "mean error of the injected comparisons of workload json_roundtrip",
+   "numerator": 0.0006704295797746035,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_json_roundtrip_mac",
+   "value": -0.002371754839419488,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_json_roundtrip_mac",
+   "value": 0.0025952313660110226,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_zlib_roundtrip_mac",
+   "value": -0.0006465284372611258,
+   "formula": "mean error of the injected comparisons of workload zlib_roundtrip",
+   "numerator": -0.003879170623566755,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_zlib_roundtrip_mac",
+   "value": -0.0025486980617854334,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_zlib_roundtrip_mac",
+   "value": 0.001255641187263182,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_sha256_chain_mac",
+   "value": -0.0018055395211650515,
+   "formula": "mean error of the injected comparisons of workload sha256_chain",
+   "numerator": -0.01083323712699031,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_sha256_chain_mac",
+   "value": -0.0026823731205161765,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_sha256_chain_mac",
+   "value": -0.0009287059218139267,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_py_nbody_mac",
+   "value": 0.00021102208699125732,
+   "formula": "mean error of the injected comparisons of workload py_nbody",
+   "numerator": 0.0012661325219475439,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_py_nbody_mac",
+   "value": -0.0057522246569003295,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_py_nbody_mac",
+   "value": 0.0061742688308828435,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "spearman_abs_e_idle_duet_mac",
+   "value": -0.09352597943873298,
+   "formula": "Spearman rank correlation (average ranks) between |e| and 1 - cpu_frac, cpu_frac = mean(cpu_ns / wall_ns) over the trials of the comparison",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "spearman_abs_e_idle_duet_pos_first_mac",
+   "value": -0.10669630452903585,
+   "formula": "Spearman between |e_DUET| and 1 - mean cpu_frac of the side that received GO first, over the pairs used",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "spearman_abs_e_idle_duet_pos_second_mac",
+   "value": -0.08152264517921645,
+   "formula": "Spearman between |e_DUET| and 1 - mean cpu_frac of the side that received GO second, over the pairs used",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_YÊN_mac",
+   "value": null,
+   "formula": "fewer than 12 valid A/A triples in the group: only the count is reported",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 2
+  },
+  {
+   "id": "rho_usage_CÓ_NGƯỜI_mac",
+   "value": 15.176316147360172,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.500704030329814,
+   "denominator": 0.03299246177188451,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 19
+  },
+  {
+   "id": "rho_usage_CÓ_NGƯỜI_d95_lo_mac",
+   "value": 7.38162995272608,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_CÓ_NGƯỜI_d95_hi_mac",
+   "value": 35.1854847366101,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_NỀN_BẬN_mac",
+   "value": 1.8639627238122756,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.2167238344169924,
+   "denominator": 0.11627047668299788,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 39
+  },
+  {
+   "id": "rho_usage_NỀN_BẬN_d95_lo_mac",
+   "value": 1.0806203373348218,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_NỀN_BẬN_d95_hi_mac",
+   "value": 3.266631848725211,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_KHÔNG_RÕ_mac",
+   "value": null,
+   "formula": "fewer than 12 valid A/A triples in the group: only the count is reported",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 0
+  },
+  {
+   "id": "rho_workload_sqlite_agg_mac",
+   "value": 5.151156923244637,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.1264723565207042,
+   "denominator": 0.02455222358884015,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 12
+  },
+  {
+   "id": "rho_workload_sqlite_agg_d95_lo_mac",
+   "value": 4.419928890337403,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_sqlite_agg_d95_hi_mac",
+   "value": 6.1950706303995124,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_json_roundtrip_mac",
+   "value": 5.568065670326464,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.1283278539837518,
+   "denominator": 0.02304711574571421,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 12
+  },
+  {
+   "id": "rho_workload_json_roundtrip_d95_lo_mac",
+   "value": 2.829230188421502,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_json_roundtrip_d95_hi_mac",
+   "value": 13.61361441048273,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_zlib_roundtrip_mac",
+   "value": 9.562159100865733,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.23814973830086217,
+   "denominator": 0.02490543566455621,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 12
+  },
+  {
+   "id": "rho_workload_zlib_roundtrip_d95_lo_mac",
+   "value": 4.9477480137892345,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_zlib_roundtrip_d95_hi_mac",
+   "value": 21.641766556746756,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_sha256_chain_mac",
+   "value": 38.23693164521271,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.15541189077376316,
+   "denominator": 0.004064444611188378,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 12
+  },
+  {
+   "id": "rho_workload_sha256_chain_d95_lo_mac",
+   "value": 26.424088800458186,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_sha256_chain_d95_hi_mac",
+   "value": 54.65447878166511,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_py_nbody_mac",
+   "value": 0.9382292372305472,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.0722868106357879,
+   "denominator": 0.07704600087838145,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 12
+  },
+  {
+   "id": "rho_workload_py_nbody_d95_lo_mac",
+   "value": 0.5784186930657813,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_py_nbody_d95_hi_mac",
+   "value": 1.388893252813865,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_n_aa_mac",
+   "value": 60,
+   "formula": "A/A triples usable for S2: valid, or voided by V3 only, with SEQ and the first 10 DUET attempts complete",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_n_v3_voided_mac",
+   "value": 0,
+   "formula": "of which voided by V3",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_rho_seq_duet_mac",
+   "value": 4.691258118318896,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (first 10 attempts) (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7206486502148692,
+   "denominator": 0.1536152204886804,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 60
+  },
+  {
+   "id": "s2_rho_seq_duet_d95_lo_mac",
+   "value": 3.0375946313940956,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_rho_seq_duet_d95_hi_mac",
+   "value": 7.2769364375397485,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_n_aa_mac",
+   "value": 60,
+   "formula": "valid A/A triples in sessions without state_changed = 1",
+   "numerator": null,
+   "denominator": 60,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_mac",
+   "value": 4.691258118318896,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7206486502148692,
+   "denominator": 0.1536152204886804,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 60
+  },
+  {
+   "id": "s3_rho_seq_duet_adv_lo_mac",
+   "value": 2.860653255890355,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_adv_hi_mac",
+   "value": 7.738415448451664,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_eq_lo_mac",
+   "value": 3.106062026974952,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_eq_hi_mac",
+   "value": 7.124205434094551,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_d95_lo_mac",
+   "value": 3.0375946313940956,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_d95_hi_mac",
+   "value": 7.2769364375397485,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_label_mac",
+   "value": "ADV",
+   "formula": "label of the machine without the flagged sessions",
+   "numerator": 60,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_01_mac",
+   "value": 5.5394074841009955,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.6925729183129832,
+   "denominator": 0.12502653402927671,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 50
+  },
+  {
+   "id": "s4_rho_without_session_01_adv_lo_mac",
+   "value": 3.1684805373311455,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_01_adv_hi_mac",
+   "value": 9.862703023506473,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_01_eq_lo_mac",
+   "value": 3.4647899062617924,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_01_eq_hi_mac",
+   "value": 8.931977242455465,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_01_d95_lo_mac",
+   "value": 3.3904146676497953,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_01_d95_hi_mac",
+   "value": 9.111393777660236,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_01_mac",
+   "value": "ADV",
+   "formula": "label of the machine without session 1",
+   "numerator": 50,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_02_mac",
+   "value": 5.007015772582445,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.6470706162048288,
+   "denominator": 0.12923278966846397,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 50
+  },
+  {
+   "id": "s4_rho_without_session_02_adv_lo_mac",
+   "value": 2.8206617867622996,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_02_adv_hi_mac",
+   "value": 8.888776773119005,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_02_eq_lo_mac",
+   "value": 3.0808886773970885,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_02_eq_hi_mac",
+   "value": 8.042638096019582,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_02_d95_lo_mac",
+   "value": 3.02807885875296,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_02_d95_hi_mac",
+   "value": 8.235787920921455,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_02_mac",
+   "value": "ADV",
+   "formula": "label of the machine without session 2",
+   "numerator": 50,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_03_mac",
+   "value": 4.297157262635142,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.5794672943968422,
+   "denominator": 0.13484898480105798,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 50
+  },
+  {
+   "id": "s4_rho_without_session_03_adv_lo_mac",
+   "value": 2.509767281357037,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_03_adv_hi_mac",
+   "value": 7.503429172526675,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_03_eq_lo_mac",
+   "value": 2.7387140074821983,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_03_eq_hi_mac",
+   "value": 6.824804064976543,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_03_d95_lo_mac",
+   "value": 2.678778027143049,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_03_d95_hi_mac",
+   "value": 6.95968401929462,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_03_mac",
+   "value": "ADV",
+   "formula": "label of the machine without session 3",
+   "numerator": 50,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_04_mac",
+   "value": 2.6368570787193586,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.360986151732952,
+   "denominator": 0.13690015839169867,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 50
+  },
+  {
+   "id": "s4_rho_without_session_04_adv_lo_mac",
+   "value": 1.4818786758360307,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_04_adv_hi_mac",
+   "value": 4.761644402117024,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_04_eq_lo_mac",
+   "value": 1.6075343033367107,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_04_eq_hi_mac",
+   "value": 4.344770845005029,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_04_d95_lo_mac",
+   "value": 1.578972038678364,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_04_d95_hi_mac",
+   "value": 4.423001679157352,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_04_mac",
+   "value": "ADV",
+   "formula": "label of the machine without session 4",
+   "numerator": 50,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_05_mac",
+   "value": 5.313577241353171,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.6707665667644847,
+   "denominator": 0.12623634442428192,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 50
+  },
+  {
+   "id": "s4_rho_without_session_05_adv_lo_mac",
+   "value": 3.1490112960479113,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_05_adv_hi_mac",
+   "value": 9.179334229994945,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_05_eq_lo_mac",
+   "value": 3.4172977443516475,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_05_eq_hi_mac",
+   "value": 8.417842013561136,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_05_d95_lo_mac",
+   "value": 3.3525270052921545,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_05_d95_hi_mac",
+   "value": 8.570030906364105,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_05_mac",
+   "value": "ADV",
+   "formula": "label of the machine without session 5",
+   "numerator": 50,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_06_mac",
+   "value": 5.632154293590946,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.6523797036622554,
+   "denominator": 0.11583129112862274,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 50
+  },
+  {
+   "id": "s4_rho_without_session_06_adv_lo_mac",
+   "value": 3.3511851779144872,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_06_adv_hi_mac",
+   "value": 9.432501031936054,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_06_eq_lo_mac",
+   "value": 3.6724744951390123,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_06_eq_hi_mac",
+   "value": 8.693556264350224,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_06_d95_lo_mac",
+   "value": 3.6141490414420976,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_06_d95_hi_mac",
+   "value": 8.83791052603181,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_06_mac",
+   "value": "ADV",
+   "formula": "label of the machine without session 6",
+   "numerator": 50,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s6_rho_seq_duet_mac",
+   "value": 4.88227839554934,
+   "formula": "ratio of sum |e_SEQ| to sum |e_DUET| (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 1.0707654510892015,
+   "denominator": 0.21931675425664085,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 90
+  },
+  {
+   "id": "s6_rho_seq_duet_d95_lo_mac",
+   "value": 3.4905139913383336,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s6_rho_seq_duet_d95_hi_mac",
+   "value": 6.834774224619778,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "state_n_changed_sessions_mac",
+   "value": 0,
+   "formula": "sessions with state_changed = 1",
+   "numerator": null,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "state_class_DEFAULT_mac",
+   "value": 6,
+   "formula": "sessions with state class: DEFAULT",
+   "numerator": null,
+   "denominator": 6,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null,
+   "state_class": "DEFAULT"
+  },
+  {
+   "id": "hours_sessions_mac",
+   "value": 3.3288880924999997,
+   "formula": "machine hours of the sessions, from the STARTED line to the last checkpoint (end_epoch_ns - start_epoch_ns)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "outcome_study",
+   "value": "R-A",
+   "formula": "outcome of the study, decided by the label of the Mac alone (R-A ADV, R-B REV, R-C EQ, R-D INC or not enough data)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "label_mac",
+   "ddof": null,
+   "mac_label": "ADV"
+  }
+ ]
+}

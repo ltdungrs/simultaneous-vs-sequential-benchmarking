@@ -1,0 +1,52 @@
+Fix of the Bootstrap row of Table 1 (finding B9, review_manuscript_round3.md). Host: Windows 11, Python 3.11.9. Old commit: bbe5df30d.
+Before the edit, the unchanged build_tables.py with --out <scratch> gave all 7 table files byte for byte equal to the committed ones.
+
+=== python 03_derived/tables/build_tables.py
+metrics_posthoc.json: 314 of 412 entries enter a table (248 printed as such, 66 read only to print a smallest value or a count over the omit-one runs of analysis S4); the 98 others are control bounds (equal to the locked intervals by construction), numbers of comparisons of the omit-one runs and empty groups
+TABLES OK: 5 body tables and 7 appendix tables, 1284 reads of 840 distinct ids, none missing
+exit 0
+
+=== python 03_derived/tables/test_build_tables.py
+baseline build: 837 distinct ids read
+A (removed id is named): 0 of 837 failed; B (null value is handled): 0 failures; 18 s
+C ok: an unknown label code stops the build
+D ok: a missing bound is announced in the note of table S6
+E ok: a missing median is announced in the note of table S7
+TEST OK
+exit 0
+
+=== python 03_derived/compare_seed_row.py
+== tab_01_design_machine.tex: CHANGED
+   old f05fb5e3549f972b934b6ad0926d21ff5f73bc50be8434f50f6ff3b91160ca68
+   new 74dc9ea0585bf0148dfa071a4d370df783aa6469380c9e39229f8c901919b0ef
+   line 26
+   - Bootstrap & B = 10000; seed 20261224 (main series) and 20261226 (replication series; $D$ pairs replicate $i$ with $i$)\\
+   + Bootstrap & B = 10000. Intervals within one series, main or replication: seed 20261224. Comparisons of the two series ($D$, $D$ by medians, MAE ratios replication / main): seed 20261224 for the main series, 20261226 for the replication, replicate $i$ paired with $i$\\
+   numbers in file: old 40, new 41; removed {}; added {'20261224': 1}
+== tab_02_sessions_triples.tex: IDENTICAL
+   old c865feeb3bfe3571cc64a25e9681de37f06bbbee53429f4f2a2a98b09421dd6d
+   new c865feeb3bfe3571cc64a25e9681de37f06bbbee53429f4f2a2a98b09421dd6d
+== tab_03_results.tex: IDENTICAL
+   old de2fc7429290db2fb926cdcbc4ee22e6ae967cd581cad21251d4213a8d9eb788
+   new de2fc7429290db2fb926cdcbc4ee22e6ae967cd581cad21251d4213a8d9eb788
+== tab_04_replication.tex: IDENTICAL
+   old d87249fd7bef7df7f87d9ed74f864704348f97390237fc0de88f2ba33ca23c7d
+   new d87249fd7bef7df7f87d9ed74f864704348f97390237fc0de88f2ba33ca23c7d
+== tab_05_per_workload.tex: IDENTICAL
+   old 221ebf126a6916bc1228fee255a7dd7364c5fe3b2404a200388ecee89e74e597
+   new 221ebf126a6916bc1228fee255a7dd7364c5fe3b2404a200388ecee89e74e597
+== appendix_online_tables.tex: IDENTICAL
+   old 84e6c46c1f0cfcb744a00fc6e8bafe93bf7777ab1ef048330e79e3d815c72418
+   new 84e6c46c1f0cfcb744a00fc6e8bafe93bf7777ab1ef048330e79e3d815c72418
+== tables_sources.json: CHANGED
+   old 071ea38e2d48a00a89872751e7feafa2ba0890e30bed2337435dc341c57bcfba
+   new c09e7eb7780144f06de4c4998fba1cd5362d19a1704f770b8aeb0b564ce01160
+   sources: old 1283, new 1284; removed []; added ['{"cell": "bootstrap", "file": "metrics_replication.json", "id": "bootstrap.seed_main", "table": "tab_01"}']
+RESULT: OK, only the Bootstrap row changed
+exit 0
+
+=== Table 1 boxed at the text width in sn-jnl (05_build/sn_template, sn-mathphys-num), pdflatex, old file then new file
+BLOCK 372.0pt x 552.69478pt
+HEIGHT before 311.54192pt
+HEIGHT after 344.54192pt
+Overfull boxes in the log: 0

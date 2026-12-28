@@ -1,0 +1,97 @@
+seed=20261224 sims=1000 boot=1000 sessions=6 SESOI=1.5 (Monte Carlo SE of a proportion p: sqrt(p(1-p)/1000); at p=0.8 -> 0.013)
+== A. homogeneous sessions, n = 60 A/A triples per machine (6 sessions x 10), two machines in the family ==
+A rho=1.000                              n= 60 M=2 dist=normal stat=mae  true_rho= 1.00 | ADV=0.022 EQ=0.827 REV=0.021 INC=0.130
+A rho=1.000                              n= 60 M=2 dist=normal stat=rmse true_rho= 1.00 | ADV=0.025 EQ=0.873 REV=0.029 INC=0.073
+A rho=1.250                              n= 60 M=2 dist=normal stat=mae  true_rho= 1.25 | ADV=0.311 EQ=0.405 REV=0.000 INC=0.284
+A rho=1.250                              n= 60 M=2 dist=normal stat=rmse true_rho= 1.25 | ADV=0.347 EQ=0.442 REV=0.000 INC=0.211
+A rho=1.500                              n= 60 M=2 dist=normal stat=mae  true_rho= 1.50 | ADV=0.782 EQ=0.060 REV=0.000 INC=0.158
+A rho=1.500                              n= 60 M=2 dist=normal stat=rmse true_rho= 1.50 | ADV=0.849 EQ=0.067 REV=0.000 INC=0.084
+A rho=2.000                              n= 60 M=2 dist=normal stat=mae  true_rho= 2.00 | ADV=0.998 EQ=0.000 REV=0.000 INC=0.002
+A rho=2.000                              n= 60 M=2 dist=normal stat=rmse true_rho= 2.00 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+A rho=3.000                              n= 60 M=2 dist=normal stat=mae  true_rho= 3.00 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+A rho=3.000                              n= 60 M=2 dist=normal stat=rmse true_rho= 3.00 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+A rho=0.667                              n= 60 M=2 dist=normal stat=mae  true_rho= 0.67 | ADV=0.000 EQ=0.070 REV=0.793 INC=0.137
+A rho=0.667                              n= 60 M=2 dist=normal stat=rmse true_rho= 0.67 | ADV=0.000 EQ=0.077 REV=0.840 INC=0.083
+A rho=0.500                              n= 60 M=2 dist=normal stat=mae  true_rho= 0.50 | ADV=0.000 EQ=0.000 REV=0.998 INC=0.002
+A rho=0.500                              n= 60 M=2 dist=normal stat=rmse true_rho= 0.50 | ADV=0.000 EQ=0.000 REV=1.000 INC=0.000
+A rho=1.000                              n= 60 M=2 dist=t4     stat=mae  true_rho= 1.00 | ADV=0.013 EQ=0.550 REV=0.021 INC=0.416
+A rho=1.000                              n= 60 M=2 dist=t4     stat=rmse true_rho= 1.00 | ADV=0.027 EQ=0.395 REV=0.031 INC=0.547
+A rho=1.250                              n= 60 M=2 dist=t4     stat=mae  true_rho= 1.25 | ADV=0.198 EQ=0.273 REV=0.000 INC=0.529
+A rho=1.250                              n= 60 M=2 dist=t4     stat=rmse true_rho= 1.25 | ADV=0.194 EQ=0.225 REV=0.000 INC=0.581
+A rho=1.500                              n= 60 M=2 dist=t4     stat=mae  true_rho= 1.50 | ADV=0.595 EQ=0.058 REV=0.000 INC=0.347
+A rho=1.500                              n= 60 M=2 dist=t4     stat=rmse true_rho= 1.50 | ADV=0.512 EQ=0.067 REV=0.000 INC=0.421
+A rho=2.000                              n= 60 M=2 dist=t4     stat=mae  true_rho= 2.00 | ADV=0.954 EQ=0.000 REV=0.000 INC=0.046
+A rho=2.000                              n= 60 M=2 dist=t4     stat=rmse true_rho= 2.00 | ADV=0.872 EQ=0.000 REV=0.000 INC=0.128
+A rho=3.000                              n= 60 M=2 dist=t4     stat=mae  true_rho= 3.00 | ADV=0.999 EQ=0.000 REV=0.000 INC=0.001
+A rho=3.000                              n= 60 M=2 dist=t4     stat=rmse true_rho= 3.00 | ADV=0.987 EQ=0.000 REV=0.000 INC=0.013
+A rho=0.667                              n= 60 M=2 dist=t4     stat=mae  true_rho= 0.67 | ADV=0.000 EQ=0.060 REV=0.570 INC=0.370
+A rho=0.667                              n= 60 M=2 dist=t4     stat=rmse true_rho= 0.67 | ADV=0.000 EQ=0.067 REV=0.508 INC=0.425
+A rho=0.500                              n= 60 M=2 dist=t4     stat=mae  true_rho= 0.50 | ADV=0.000 EQ=0.000 REV=0.961 INC=0.039
+A rho=0.500                              n= 60 M=2 dist=t4     stat=rmse true_rho= 0.50 | ADV=0.000 EQ=0.000 REV=0.879 INC=0.121
+== B. mixed sessions: 3 IDLE (both layouts sd 1) + 3 IN-USE (DUET sd d, SEQ sd d*r), n = 60 ==
+B inuse: duet_sd=1.0 seq/duet=2.0        n= 60 M=2 dist=normal stat=mae  true_rho= 1.50 | ADV=0.763 EQ=0.061 REV=0.000 INC=0.176
+B inuse: duet_sd=1.0 seq/duet=2.0        n= 60 M=2 dist=normal stat=rmse true_rho= 1.58 | ADV=0.875 EQ=0.036 REV=0.000 INC=0.089
+B inuse: duet_sd=1.5 seq/duet=2.0        n= 60 M=2 dist=normal stat=mae  true_rho= 1.60 | ADV=0.847 EQ=0.024 REV=0.000 INC=0.129
+B inuse: duet_sd=1.5 seq/duet=2.0        n= 60 M=2 dist=normal stat=rmse true_rho= 1.75 | ADV=0.930 EQ=0.009 REV=0.000 INC=0.061
+B inuse: duet_sd=1.5 seq/duet=3.0        n= 60 M=2 dist=normal stat=mae  true_rho= 2.20 | ADV=0.998 EQ=0.000 REV=0.000 INC=0.002
+B inuse: duet_sd=1.5 seq/duet=3.0        n= 60 M=2 dist=normal stat=rmse true_rho= 2.56 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+B inuse: duet_sd=2.0 seq/duet=1.0        n= 60 M=2 dist=normal stat=mae  true_rho= 1.00 | ADV=0.027 EQ=0.774 REV=0.022 INC=0.177
+B inuse: duet_sd=2.0 seq/duet=1.0        n= 60 M=2 dist=normal stat=rmse true_rho= 1.00 | ADV=0.031 EQ=0.756 REV=0.022 INC=0.191
+B inuse: duet_sd=1.0 seq/duet=2.0        n= 60 M=2 dist=t4     stat=mae  true_rho= 1.50 | ADV=0.569 EQ=0.072 REV=0.000 INC=0.359
+B inuse: duet_sd=1.0 seq/duet=2.0        n= 60 M=2 dist=t4     stat=rmse true_rho= 1.58 | ADV=0.538 EQ=0.059 REV=0.000 INC=0.403
+B inuse: duet_sd=1.5 seq/duet=2.0        n= 60 M=2 dist=t4     stat=mae  true_rho= 1.60 | ADV=0.650 EQ=0.043 REV=0.000 INC=0.307
+B inuse: duet_sd=1.5 seq/duet=2.0        n= 60 M=2 dist=t4     stat=rmse true_rho= 1.75 | ADV=0.639 EQ=0.022 REV=0.000 INC=0.339
+B inuse: duet_sd=1.5 seq/duet=3.0        n= 60 M=2 dist=t4     stat=mae  true_rho= 2.20 | ADV=0.959 EQ=0.001 REV=0.000 INC=0.040
+B inuse: duet_sd=1.5 seq/duet=3.0        n= 60 M=2 dist=t4     stat=rmse true_rho= 2.56 | ADV=0.933 EQ=0.000 REV=0.000 INC=0.067
+B inuse: duet_sd=2.0 seq/duet=1.0        n= 60 M=2 dist=t4     stat=mae  true_rho= 1.00 | ADV=0.023 EQ=0.481 REV=0.024 INC=0.472
+B inuse: duet_sd=2.0 seq/duet=1.0        n= 60 M=2 dist=t4     stat=rmse true_rho= 1.00 | ADV=0.025 EQ=0.315 REV=0.033 INC=0.627
+== C. smaller and larger n (homogeneous) ==
+C 48 = floor for analysis; rho=1.0       n= 48 M=2 dist=normal stat=mae  true_rho= 1.00 | ADV=0.021 EQ=0.707 REV=0.027 INC=0.245
+C 48 = floor for analysis; rho=1.0       n= 48 M=2 dist=normal stat=rmse true_rho= 1.00 | ADV=0.020 EQ=0.784 REV=0.025 INC=0.171
+C 48 = floor for analysis; rho=1.5       n= 48 M=2 dist=normal stat=mae  true_rho= 1.50 | ADV=0.680 EQ=0.065 REV=0.000 INC=0.255
+C 48 = floor for analysis; rho=1.5       n= 48 M=2 dist=normal stat=rmse true_rho= 1.50 | ADV=0.754 EQ=0.071 REV=0.000 INC=0.175
+C 48 = floor for analysis; rho=2.0       n= 48 M=2 dist=normal stat=mae  true_rho= 2.00 | ADV=0.987 EQ=0.000 REV=0.000 INC=0.013
+C 48 = floor for analysis; rho=2.0       n= 48 M=2 dist=normal stat=rmse true_rho= 2.00 | ADV=0.993 EQ=0.000 REV=0.000 INC=0.007
+C 48 = floor for analysis; rho=1.0       n= 48 M=2 dist=t4     stat=mae  true_rho= 1.00 | ADV=0.019 EQ=0.428 REV=0.023 INC=0.530
+C 48 = floor for analysis; rho=1.0       n= 48 M=2 dist=t4     stat=rmse true_rho= 1.00 | ADV=0.029 EQ=0.314 REV=0.030 INC=0.627
+C 48 = floor for analysis; rho=1.5       n= 48 M=2 dist=t4     stat=mae  true_rho= 1.50 | ADV=0.514 EQ=0.065 REV=0.000 INC=0.421
+C 48 = floor for analysis; rho=1.5       n= 48 M=2 dist=t4     stat=rmse true_rho= 1.50 | ADV=0.463 EQ=0.069 REV=0.000 INC=0.468
+C 48 = floor for analysis; rho=2.0       n= 48 M=2 dist=t4     stat=mae  true_rho= 2.00 | ADV=0.928 EQ=0.001 REV=0.000 INC=0.071
+C 48 = floor for analysis; rho=2.0       n= 48 M=2 dist=t4     stat=rmse true_rho= 2.00 | ADV=0.858 EQ=0.001 REV=0.000 INC=0.141
+C 60 = planned; rho=1.0                  n= 60 M=2 dist=normal stat=mae  true_rho= 1.00 | ADV=0.022 EQ=0.827 REV=0.021 INC=0.130
+C 60 = planned; rho=1.0                  n= 60 M=2 dist=normal stat=rmse true_rho= 1.00 | ADV=0.025 EQ=0.873 REV=0.029 INC=0.073
+C 60 = planned; rho=1.5                  n= 60 M=2 dist=normal stat=mae  true_rho= 1.50 | ADV=0.782 EQ=0.060 REV=0.000 INC=0.158
+C 60 = planned; rho=1.5                  n= 60 M=2 dist=normal stat=rmse true_rho= 1.50 | ADV=0.849 EQ=0.067 REV=0.000 INC=0.084
+C 60 = planned; rho=2.0                  n= 60 M=2 dist=normal stat=mae  true_rho= 2.00 | ADV=0.998 EQ=0.000 REV=0.000 INC=0.002
+C 60 = planned; rho=2.0                  n= 60 M=2 dist=normal stat=rmse true_rho= 2.00 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+C 60 = planned; rho=1.0                  n= 60 M=2 dist=t4     stat=mae  true_rho= 1.00 | ADV=0.013 EQ=0.550 REV=0.021 INC=0.416
+C 60 = planned; rho=1.0                  n= 60 M=2 dist=t4     stat=rmse true_rho= 1.00 | ADV=0.027 EQ=0.395 REV=0.031 INC=0.547
+C 60 = planned; rho=1.5                  n= 60 M=2 dist=t4     stat=mae  true_rho= 1.50 | ADV=0.595 EQ=0.058 REV=0.000 INC=0.347
+C 60 = planned; rho=1.5                  n= 60 M=2 dist=t4     stat=rmse true_rho= 1.50 | ADV=0.512 EQ=0.067 REV=0.000 INC=0.421
+C 60 = planned; rho=2.0                  n= 60 M=2 dist=t4     stat=mae  true_rho= 2.00 | ADV=0.954 EQ=0.000 REV=0.000 INC=0.046
+C 60 = planned; rho=2.0                  n= 60 M=2 dist=t4     stat=rmse true_rho= 2.00 | ADV=0.872 EQ=0.000 REV=0.000 INC=0.128
+C 78 ~ 8 sessions cap; rho=1.0           n= 78 M=2 dist=normal stat=mae  true_rho= 1.00 | ADV=0.017 EQ=0.915 REV=0.016 INC=0.052
+C 78 ~ 8 sessions cap; rho=1.0           n= 78 M=2 dist=normal stat=rmse true_rho= 1.00 | ADV=0.012 EQ=0.955 REV=0.014 INC=0.019
+C 78 ~ 8 sessions cap; rho=1.5           n= 78 M=2 dist=normal stat=mae  true_rho= 1.50 | ADV=0.873 EQ=0.055 REV=0.000 INC=0.072
+C 78 ~ 8 sessions cap; rho=1.5           n= 78 M=2 dist=normal stat=rmse true_rho= 1.50 | ADV=0.887 EQ=0.068 REV=0.000 INC=0.045
+C 78 ~ 8 sessions cap; rho=2.0           n= 78 M=2 dist=normal stat=mae  true_rho= 2.00 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+C 78 ~ 8 sessions cap; rho=2.0           n= 78 M=2 dist=normal stat=rmse true_rho= 2.00 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+C 78 ~ 8 sessions cap; rho=1.0           n= 78 M=2 dist=t4     stat=mae  true_rho= 1.00 | ADV=0.016 EQ=0.686 REV=0.024 INC=0.274
+C 78 ~ 8 sessions cap; rho=1.0           n= 78 M=2 dist=t4     stat=rmse true_rho= 1.00 | ADV=0.025 EQ=0.490 REV=0.027 INC=0.458
+C 78 ~ 8 sessions cap; rho=1.5           n= 78 M=2 dist=t4     stat=mae  true_rho= 1.50 | ADV=0.679 EQ=0.058 REV=0.000 INC=0.263
+C 78 ~ 8 sessions cap; rho=1.5           n= 78 M=2 dist=t4     stat=rmse true_rho= 1.50 | ADV=0.573 EQ=0.063 REV=0.000 INC=0.364
+C 78 ~ 8 sessions cap; rho=2.0           n= 78 M=2 dist=t4     stat=mae  true_rho= 2.00 | ADV=0.984 EQ=0.001 REV=0.000 INC=0.015
+C 78 ~ 8 sessions cap; rho=2.0           n= 78 M=2 dist=t4     stat=rmse true_rho= 2.00 | ADV=0.915 EQ=0.001 REV=0.000 INC=0.084
+== D. single-machine family (M = 1: only one machine measured), n = 60 ==
+D rho=1.0                                n= 60 M=1 dist=normal stat=mae  true_rho= 1.00 | ADV=0.044 EQ=0.827 REV=0.039 INC=0.090
+D rho=1.0                                n= 60 M=1 dist=normal stat=rmse true_rho= 1.00 | ADV=0.040 EQ=0.873 REV=0.036 INC=0.051
+D rho=1.5                                n= 60 M=1 dist=normal stat=mae  true_rho= 1.50 | ADV=0.857 EQ=0.060 REV=0.000 INC=0.083
+D rho=1.5                                n= 60 M=1 dist=normal stat=rmse true_rho= 1.50 | ADV=0.895 EQ=0.067 REV=0.000 INC=0.038
+D rho=2.0                                n= 60 M=1 dist=normal stat=mae  true_rho= 2.00 | ADV=0.999 EQ=0.000 REV=0.000 INC=0.001
+D rho=2.0                                n= 60 M=1 dist=normal stat=rmse true_rho= 2.00 | ADV=1.000 EQ=0.000 REV=0.000 INC=0.000
+D rho=1.0                                n= 60 M=1 dist=t4     stat=mae  true_rho= 1.00 | ADV=0.026 EQ=0.550 REV=0.043 INC=0.381
+D rho=1.0                                n= 60 M=1 dist=t4     stat=rmse true_rho= 1.00 | ADV=0.043 EQ=0.395 REV=0.047 INC=0.515
+D rho=1.5                                n= 60 M=1 dist=t4     stat=mae  true_rho= 1.50 | ADV=0.683 EQ=0.058 REV=0.000 INC=0.259
+D rho=1.5                                n= 60 M=1 dist=t4     stat=rmse true_rho= 1.50 | ADV=0.588 EQ=0.067 REV=0.000 INC=0.345
+D rho=2.0                                n= 60 M=1 dist=t4     stat=mae  true_rho= 2.00 | ADV=0.972 EQ=0.000 REV=0.000 INC=0.028
+D rho=2.0                                n= 60 M=1 dist=t4     stat=rmse true_rho= 2.00 | ADV=0.905 EQ=0.000 REV=0.000 INC=0.095

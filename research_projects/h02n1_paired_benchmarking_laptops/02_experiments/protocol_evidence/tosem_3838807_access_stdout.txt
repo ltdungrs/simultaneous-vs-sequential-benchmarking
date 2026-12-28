@@ -1,0 +1,17 @@
+run_utc 2026-12-24T01:34:35Z
+crossref_http 200
+title: Practical Benchmarking Configurations for Reproducible Execution-Time Measurements of CI/CD-Style Workloads
+journal: ACM Transactions on Software Engineering and Methodology
+issued: [2026, 8, 14]
+authors: Stanojević; Jovanović; Vujošević Janičić
+license entries in Crossref: 0
+full-text links in Crossref: ['https://dl.acm.org/doi/pdf/10.1145/3838807']
+abstract_words: 199
+abstract (verbatim from Crossref, tags removed):
+Early detection of performance regressions during software development enables precise attribution of performance changes to specific code revisions and significantly reduces debugging effort and development costs. Regression detection requires stable measurements, since run-to-run noise can obscure important performance changes. Achieving stable measurements is particularly challenging for short-running benchmarks commonly used in CI/CD pipelines. We propose two benchmarking configurations that guarantee measurement stability. The first is a general-purpose configuration, aimed at highly stable measurements, enabling regression detection and reliable performance comparisons across single-threaded benchmarks and different versions of the same multi-threaded benchmark. The second targets multi-threaded benchmarks requiring cross-benchmark performance comparisons. These configurations control multiple factors, grouped into three classes: hardware optimizations, system settings, and runtime options. We evaluate these configurations, together with additional variants that isolate each individual factor and quantify their impact, for a total of 29 configurations. We evaluate across five environments, including idle and busy UMA/NUMA servers and a personal laptop, using benchmarks implemented in managed and unmanaged languages. Experimental results show that the proposed configurations are stable: the general-purpose configuration achieves an average relative median absolute deviation (RMAD) below 0.55% across all workloads and environments, while the multi-threaded configuration achieves an average RMAD below 2%.
+--- other access attempts of this pass (2026-12-24, typed log of tool results; not produced by the script above) ---
+A1 | python3 scripts/research_cli.py fetch --doi 10.1145/3838807 --out <scratchpad>  -> {"ok": false, "status": "PAYWALLED_VERIFIED candidate: no legal open PDF worked", "errors": []}
+A2 | python3 scripts/research_cli.py search --source arxiv --query "<exact title>" --limit 5  -> {"ok": true, "count": 0, "results": []}
+A3 | web search, exact title in quotes, standard mode  -> answered; no page with this title; nearest hits arXiv 2510.18640 and 2501.12878 (other papers)
+A4 | WebFetch https://dl.acm.org/doi/10.1145/3838807  -> HTTP 403 Forbidden; one attempt, not retried, no other route tried
+RESULT: full text NOT READ. Only the Crossref abstract above was read. No sentence of the body, no table and no limitation of this paper is quoted anywhere in protocol_lock.md.

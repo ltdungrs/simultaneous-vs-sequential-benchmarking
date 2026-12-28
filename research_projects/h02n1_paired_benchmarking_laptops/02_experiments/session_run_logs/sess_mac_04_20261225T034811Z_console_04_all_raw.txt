@@ -1,0 +1,6 @@
+RAW OK ic_mac_20261224T115612Z: 4 manifest files hash-matched, 0 CR bytes, PASS
+RAW OK sess_mac_01_20261224T123148Z: 7 manifest files hash-matched, 0 CR bytes, status COMPLETE, valid triples 15 (A/A 10)
+RAW OK sess_mac_02_20261224T140701Z: 7 manifest files hash-matched, 0 CR bytes, status COMPLETE, valid triples 15 (A/A 10)
+RAW OK sess_mac_03_20261225T020301Z: 7 manifest files hash-matched, 0 CR bytes, status COMPLETE, valid triples 15 (A/A 10)
+RAW OK sess_mac_04_20261225T034811Z: 7 manifest files hash-matched, 0 CR bytes, status COMPLETE, valid triples 15 (A/A 10)
+RAW OK state_mac_20261224T115603Z: 3 manifest files hash-matched, 0 CR bytes, DEFAULT

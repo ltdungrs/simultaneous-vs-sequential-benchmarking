@@ -1,0 +1,2016 @@
+{
+ "machine": "mac",
+ "seed": 14980313497749036474,
+ "triples": [
+  {
+   "index": 0,
+   "workload": "py_nbody",
+   "kind": "aa",
+   "layout_order": [
+    "RMIT",
+    "SEQ",
+    "DUET"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "rmit_first": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "duet": [
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "workload": "zlib_roundtrip",
+   "kind": "inj",
+   "layout_order": [
+    "SEQ",
+    "DUET",
+    "RMIT"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "rmit_first": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "workload": "json_roundtrip",
+   "kind": "aa",
+   "layout_order": [
+    "DUET",
+    "RMIT",
+    "SEQ"
+   ],
+   "seq_first": "B",
+   "seq_cpu_bits": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "rmit_first": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "workload": "zlib_roundtrip",
+   "kind": "aa",
+   "layout_order": [
+    "RMIT",
+    "SEQ",
+    "DUET"
+   ],
+   "seq_first": "B",
+   "seq_cpu_bits": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "rmit_first": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "workload": "sha256_chain",
+   "kind": "aa",
+   "layout_order": [
+    "SEQ",
+    "DUET",
+    "RMIT"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "rmit_first": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "workload": "json_roundtrip",
+   "kind": "inj",
+   "layout_order": [
+    "DUET",
+    "RMIT",
+    "SEQ"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "rmit_first": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "rmit_cpu_bits": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "workload": "sha256_chain",
+   "kind": "aa",
+   "layout_order": [
+    "SEQ",
+    "RMIT",
+    "DUET"
+   ],
+   "seq_first": "B",
+   "seq_cpu_bits": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "rmit_first": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "duet": [
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "workload": "py_nbody",
+   "kind": "aa",
+   "layout_order": [
+    "RMIT",
+    "SEQ",
+    "DUET"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "rmit_first": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "workload": "sqlite_agg",
+   "kind": "aa",
+   "layout_order": [
+    "SEQ",
+    "RMIT",
+    "DUET"
+   ],
+   "seq_first": "B",
+   "seq_cpu_bits": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "rmit_first": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "workload": "py_nbody",
+   "kind": "inj",
+   "layout_order": [
+    "SEQ",
+    "DUET",
+    "RMIT"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "rmit_first": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "workload": "sqlite_agg",
+   "kind": "inj",
+   "layout_order": [
+    "RMIT",
+    "DUET",
+    "SEQ"
+   ],
+   "seq_first": "B",
+   "seq_cpu_bits": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "rmit_first": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "workload": "sqlite_agg",
+   "kind": "aa",
+   "layout_order": [
+    "DUET",
+    "RMIT",
+    "SEQ"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "rmit_first": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "workload": "sha256_chain",
+   "kind": "inj",
+   "layout_order": [
+    "RMIT",
+    "DUET",
+    "SEQ"
+   ],
+   "seq_first": "B",
+   "seq_cpu_bits": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "rmit_first": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "workload": "zlib_roundtrip",
+   "kind": "aa",
+   "layout_order": [
+    "DUET",
+    "RMIT",
+    "SEQ"
+   ],
+   "seq_first": "B",
+   "seq_cpu_bits": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "rmit_first": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "rmit_cpu_bits": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "duet": [
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "workload": "json_roundtrip",
+   "kind": "aa",
+   "layout_order": [
+    "DUET",
+    "SEQ",
+    "RMIT"
+   ],
+   "seq_first": "A",
+   "seq_cpu_bits": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "rmit_first": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "rmit_cpu_bits": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "duet": [
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "A",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "B",
+     "cpu_a_bit": 1
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "A",
+     "go_first": "B",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    },
+    {
+     "spawn_first": "B",
+     "go_first": "A",
+     "cpu_a_bit": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5584 @@
+{
+ "script": "02_experiments/replication/compute_replication.py",
+ "bootstrap": {
+  "B": 10000,
+  "seed_main": 20261224,
+  "seed_rep": 20261226,
+  "rule": "n_h - 1 draws with replacement per session; D* pairs replicate i with replicate i"
+ },
+ "stop": {
+  "main": "6 COMPLETE sessions",
+  "replication": "stop rule: 18 sessions of the series started"
+ },
+ "raw_folders_rep": [
+  {
+   "name": "sess_mac_101_20261225T202806Z",
+   "sha256sums_sha256": "6b4682b2d26fe7821433a26a943570c030d8767355f3ae1a8d2c39e4a597ce6a"
+  },
+  {
+   "name": "sess_mac_102_20261225T211116Z",
+   "sha256sums_sha256": "1efebf96d2c21f9c5fb4b7717e681ef4599463b7146bca05cf3d8c9adb006fdd"
+  },
+  {
+   "name": "sess_mac_103_20261225T215427Z",
+   "sha256sums_sha256": "c5792972b55004c63d87f43750ad5e9813acc06d5ce585121cd647a064aeb534"
+  },
+  {
+   "name": "sess_mac_104_20261225T223740Z",
+   "sha256sums_sha256": "2f8815d7115eb47082318b8877d968d555c0d33639dfa6c7677fd112c8ed2b2b"
+  },
+  {
+   "name": "sess_mac_105_20261225T232051Z",
+   "sha256sums_sha256": "65751c837e8a523a29ed699b24d884d7acadb04f7d3be2e0f436d9b8f1cf2d48"
+  },
+  {
+   "name": "sess_mac_106_20261226T000404Z",
+   "sha256sums_sha256": "c8e47b87007d9ddeb882edc79c7713994541ab6d695c921a694841a75f9a2f64"
+  },
+  {
+   "name": "sess_mac_107_20261226T004717Z",
+   "sha256sums_sha256": "6359e3c3a90a7c7a88bb9047d9167ae60efb6755bb8d35a69457bc67329586f5"
+  },
+  {
+   "name": "sess_mac_108_20261226T013029Z",
+   "sha256sums_sha256": "af2a07c5924f17f04f104d85694842343bbdbb3ab7eb700956db8ac9ecb68376"
+  },
+  {
+   "name": "sess_mac_109_20261226T021450Z",
+   "sha256sums_sha256": "bf48d63e6a7602dd257f94cb3e3b395a99dd57fc93cfd7c2aa9f7a1620b1967f"
+  },
+  {
+   "name": "sess_mac_110_20261226T025909Z",
+   "sha256sums_sha256": "68a3cd0ecf14d3efc804e6e5979f5e0b0f47ffcd092a077138ee6b07cfee051b"
+  },
+  {
+   "name": "sess_mac_111_20261226T034328Z",
+   "sha256sums_sha256": "91dfcfeec06c3e7fe1a270fd7b715f99a08de12e1ece5db8e28be365a8c62952"
+  },
+  {
+   "name": "sess_mac_112_20261226T042748Z",
+   "sha256sums_sha256": "a52fab5a43a7c3c53d6c86743ff028061f94f92a6de27924c3da082fa34c4bc3"
+  },
+  {
+   "name": "sess_mac_113_20261226T051207Z",
+   "sha256sums_sha256": "1515f7130d46dcd8f8d17d2dc93cc1143782408414e3f5e16f07284cc68a1fb4"
+  },
+  {
+   "name": "sess_mac_114_20261226T055556Z",
+   "sha256sums_sha256": "0c20349db6dba84c9974d45b1f7904475f328d175dead74a7f3cd50ba34bf326"
+  },
+  {
+   "name": "sess_mac_115_20261226T064014Z",
+   "sha256sums_sha256": "49c16dec4b076e3b4e48c1f22c5010a20686ff9a9af932dc6d67bf25ad5d9ab7"
+  },
+  {
+   "name": "sess_mac_116_20261226T072433Z",
+   "sha256sums_sha256": "4ae310684cf1e89ec773490351143a76a91c9a7b22ba5f186645e20326c49a78"
+  },
+  {
+   "name": "sess_mac_117_20261226T080853Z",
+   "sha256sums_sha256": "cb070640b8656cb0aaf0c5b9c9a8f231cb018dc68188593e447ff85bd9fe56f4"
+  },
+  {
+   "name": "sess_mac_118_20261226T085313Z",
+   "sha256sums_sha256": "182b3a94298f09409ab510f014751d8e6f9150cc38cccbf9e07cb31bfad6080b"
+  }
+ ],
+ "metrics": [
+  {
+   "id": "rep_n_aa_main",
+   "value": 60,
+   "formula": "valid A/A triples of the main series",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_n_aa_rep",
+   "value": 180,
+   "formula": "valid A/A triples of the replication series",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_n_sessions_rep_started",
+   "value": 18,
+   "formula": "sessions of the replication series that were started",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_rho_main",
+   "value": 4.691258118318896,
+   "formula": "rho = MAE_SEQ / MAE_DUET of the main series, recomputed from raw/ (equals metrics.json)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_rho_rep",
+   "value": 1.9895656681084464,
+   "formula": "rho = MAE_SEQ / MAE_DUET of the replication series",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_label_main",
+   "value": "ADV",
+   "formula": "label of the main series (h02n1_lib.label_machine, seed 20261224)",
+   "numerator": 60,
+   "denominator": 48,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_label_rep",
+   "value": "ADV",
+   "formula": "label of the replication series (h02n1_lib.label_machine, seed 20261224)",
+   "numerator": 180,
+   "denominator": 48,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_D",
+   "value": -0.8577844443063198,
+   "formula": "D = ln(rho_rep) - ln(rho_main)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_D_d975_lo",
+   "value": -1.4303706946853916,
+   "formula": "97.5% interval of D, lower (percentile 1.25; D* = replicate i of the replication minus replicate i of the main series; B=10000, seeds 20261226 and 20261224)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_D_d975_hi",
+   "value": -0.2944971372853639,
+   "formula": "97.5% interval of D, upper (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_D_d94_lo",
+   "value": -1.33369743387571,
+   "formula": "94% interval of D, lower (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_D_d94_hi",
+   "value": -0.3845272297950253,
+   "formula": "94% interval of D, upper (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_mae_ratio_seq",
+   "value": 0.35564429702006517,
+   "formula": "MAE_rep / MAE_main of the layout",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": 0
+  },
+  {
+   "id": "rep_mae_ratio_seq_d95_lo",
+   "value": 0.25239525508765315,
+   "formula": "nominal 95% bootstrap interval of the ratio, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_mae_ratio_seq_d95_hi",
+   "value": 0.5079290876692062,
+   "formula": "nominal 95% bootstrap interval of the ratio, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_mae_ratio_rmit",
+   "value": 0.4557788668600805,
+   "formula": "MAE_rep / MAE_main of the layout",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": 0
+  },
+  {
+   "id": "rep_mae_ratio_rmit_d95_lo",
+   "value": 0.3367246185682569,
+   "formula": "nominal 95% bootstrap interval of the ratio, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_mae_ratio_rmit_d95_hi",
+   "value": 0.6208508493362008,
+   "formula": "nominal 95% bootstrap interval of the ratio, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_mae_ratio_duet",
+   "value": 0.8385846330045623,
+   "formula": "MAE_rep / MAE_main of the layout",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": 0
+  },
+  {
+   "id": "rep_mae_ratio_duet_d95_lo",
+   "value": 0.6138876044421945,
+   "formula": "nominal 95% bootstrap interval of the ratio, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_mae_ratio_duet_d95_hi",
+   "value": 1.198060467223086,
+   "formula": "nominal 95% bootstrap interval of the ratio, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_outcome",
+   "value": "LỆCH",
+   "formula": "outcome of the comparison, in the order of section 3",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_same_label",
+   "value": true,
+   "formula": "the two series have the same label (an INC replication counts as a different label)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_sentence",
+   "value": "Đo lại trên cùng máy ra cùng kết luận [ADV], nhưng độ lớn khác nhau; con số rho của loạt chính chỉ đúng cho tình trạng dùng hằng ngày của những ngày đã đo; ba khác biệt: người và agent dùng máy, khoảng nghỉ, ngày đo (không chọn một làm nguyên nhân).",
+   "formula": "the one sentence of the table of section 4 that fits this outcome and these labels",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_1_n_aa",
+   "value": 60,
+   "formula": "valid A/A triples of block 1 (sessions 101 to 106)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_1_rho",
+   "value": 2.47915313641294,
+   "formula": "rho of block 1",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_1_label",
+   "value": "ADV",
+   "formula": "label of block 1 (seed 20261224)",
+   "numerator": 60,
+   "denominator": 48,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_1_rho_adv_lo",
+   "value": 1.411967085420435,
+   "formula": "97.5% interval of rho of block 1, lower (percentile 1.25; seed 20261224)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_1_rho_adv_hi",
+   "value": 4.271566402326371,
+   "formula": "same interval, upper (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_1_rho_eq_lo",
+   "value": 1.534367617615021,
+   "formula": "94% interval of rho of block 1, lower (percentile 3; seed 20261224)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_1_rho_eq_hi",
+   "value": 3.933756538163268,
+   "formula": "same interval, upper (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_2_n_aa",
+   "value": 60,
+   "formula": "valid A/A triples of block 2 (sessions 107 to 112)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_2_rho",
+   "value": 1.7566105080566536,
+   "formula": "rho of block 2",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_2_label",
+   "value": "ADV",
+   "formula": "label of block 2 (seed 20261224)",
+   "numerator": 60,
+   "denominator": 48,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_2_rho_adv_lo",
+   "value": 1.1624951783651443,
+   "formula": "97.5% interval of rho of block 2, lower (percentile 1.25; seed 20261224)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_2_rho_adv_hi",
+   "value": 2.8041602545758892,
+   "formula": "same interval, upper (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_2_rho_eq_lo",
+   "value": 1.2286152078525165,
+   "formula": "94% interval of rho of block 2, lower (percentile 3; seed 20261224)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_2_rho_eq_hi",
+   "value": 2.5912391409354427,
+   "formula": "same interval, upper (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_3_n_aa",
+   "value": 60,
+   "formula": "valid A/A triples of block 3 (sessions 113 to 118)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_3_rho",
+   "value": 1.7473631952559936,
+   "formula": "rho of block 3",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_3_label",
+   "value": "ADV",
+   "formula": "label of block 3 (seed 20261224)",
+   "numerator": 60,
+   "denominator": 48,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_3_rho_adv_lo",
+   "value": 1.1087691335481664,
+   "formula": "97.5% interval of rho of block 3, lower (percentile 1.25; seed 20261224)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_3_rho_adv_hi",
+   "value": 2.6885722823711378,
+   "formula": "same interval, upper (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_3_rho_eq_lo",
+   "value": 1.190291443019696,
+   "formula": "94% interval of rho of block 3, lower (percentile 3; seed 20261224)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_block_3_rho_eq_hi",
+   "value": 2.5248355049618683,
+   "formula": "same interval, upper (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_blocks_same_label_as_main",
+   "value": 3,
+   "formula": "blocks with the same label as the main series",
+   "numerator": null,
+   "denominator": 3,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_quiet_fraction",
+   "value": 0.005555555555555556,
+   "formula": "share of the valid A/A triples of the replication series labelled YÊN",
+   "numerator": 1,
+   "denominator": 180,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_quiet_label",
+   "value": "máy không có người dùng",
+   "formula": "'máy yên' only if at least 80% of the valid A/A triples are YÊN, else 'máy không có người dùng'",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_n_aa_rep_usage_YÊN",
+   "value": 1,
+   "formula": "valid A/A triples of the replication series with label YÊN",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_n_aa_rep_usage_CÓ_NGƯỜI",
+   "value": 0,
+   "formula": "valid A/A triples of the replication series with label CÓ NGƯỜI",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_n_aa_rep_usage_NỀN_BẬN",
+   "value": 179,
+   "formula": "valid A/A triples of the replication series with label NỀN BẬN",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_n_aa_rep_usage_KHÔNG_RÕ",
+   "value": 0,
+   "formula": "valid A/A triples of the replication series with label KHÔNG RÕ",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/",
+   "ddof": null
+  },
+  {
+   "id": "rep_D_yen",
+   "value": null,
+   "formula": "fewer than 12 YÊN valid A/A triples on one side: not computed (main 2, replication 1)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/sess_mac_* and raw_rep/sess_mac_*",
+   "ddof": null
+  },
+  {
+   "id": "n_sessions_complete_rep",
+   "value": 18,
+   "formula": "number of session folders with status COMPLETE",
+   "numerator": null,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_sessions_partial_rep",
+   "value": 0,
+   "formula": "number of session folders with status PARTIAL",
+   "numerator": null,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_sessions_integrity_void_rep",
+   "value": 0,
+   "formula": "number of session folders with status INTEGRITY-VOID (names and reasons in the field 'sessions'; none of their triples is used)",
+   "numerator": null,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null,
+   "sessions": []
+  },
+  {
+   "id": "n_sessions_started_rep",
+   "value": 18,
+   "formula": "number of session folders (STARTED lines that reached raw/)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_truncated_lines_rep",
+   "value": 0,
+   "formula": "number of cut last lines counted in session.json",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_run_rep",
+   "value": 270,
+   "formula": "lines of triples.jsonl of the sessions that are not INTEGRITY-VOID",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_valid_rep",
+   "value": 270,
+   "formula": "triples with valid = true",
+   "numerator": 270,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_valid_rep",
+   "value": 180,
+   "formula": "valid A/A triples (the analysis sample)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_inj_valid_rep",
+   "value": 90,
+   "formula": "valid injected-5% triples",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v1_rep",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V1",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v2_rep",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V2",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v3_rep",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V3",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v4_rep",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V4",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v5_rep",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V5",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_void_v7_rep",
+   "value": 0,
+   "formula": "triples not valid whose reasons include V7",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_rep",
+   "value": 0,
+   "formula": "DUET pair attempts (both trials finished) that started more than 40 ms apart, counted from trials.jsonl, every triple of the sessions that are not INTEGRITY-VOID, valid or not",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_refused_method_rep",
+   "value": 0,
+   "formula": "REFUSED lines of type method in the ledger copies under raw/ (REFUSED is one of the four session states; it has no folder)",
+   "numerator": null,
+   "denominator": 6,
+   "source_file": "raw_rep/sess_mac_*/ledger.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_refused_precondition_rep",
+   "value": 6,
+   "formula": "REFUSED lines of type precondition in the ledger copies under raw/ (REFUSED is one of the four session states; it has no folder)",
+   "numerator": null,
+   "denominator": 6,
+   "source_file": "raw_rep/sess_mac_*/ledger.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_YÊN_rep",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label YÊN; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_YÊN_rep",
+   "value": 1,
+   "formula": "valid triples with usage label YÊN",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_YÊN_rep",
+   "value": 1,
+   "formula": "valid A/A triples with usage label YÊN",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_YÊN_rep",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label YÊN",
+   "numerator": null,
+   "denominator": 1,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_CÓ_NGƯỜI_rep",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label CÓ NGƯỜI; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_CÓ_NGƯỜI_rep",
+   "value": 0,
+   "formula": "valid triples with usage label CÓ NGƯỜI",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_CÓ_NGƯỜI_rep",
+   "value": 0,
+   "formula": "valid A/A triples with usage label CÓ NGƯỜI",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_CÓ_NGƯỜI_rep",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label CÓ NGƯỜI",
+   "numerator": null,
+   "denominator": 0,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_NỀN_BẬN_rep",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label NỀN BẬN; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_NỀN_BẬN_rep",
+   "value": 269,
+   "formula": "valid triples with usage label NỀN BẬN",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_NỀN_BẬN_rep",
+   "value": 179,
+   "formula": "valid A/A triples with usage label NỀN BẬN",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_NỀN_BẬN_rep",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label NỀN BẬN",
+   "numerator": null,
+   "denominator": 269,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_skewed_pairs_usage_KHÔNG_RÕ_rep",
+   "value": 0,
+   "formula": "DUET pair attempts that started more than 40 ms apart, every triple (valid or not) with usage label KHÔNG RÕ; the four labels add up to n_duet_skewed_pairs",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_triples_usage_KHÔNG_RÕ_rep",
+   "value": 0,
+   "formula": "valid triples with usage label KHÔNG RÕ",
+   "numerator": null,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_aa_usage_KHÔNG_RÕ_rep",
+   "value": 0,
+   "formula": "valid A/A triples with usage label KHÔNG RÕ",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_usage_KHÔNG_RÕ_rep",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed (replaced in the main analysis), valid triples with label KHÔNG RÕ",
+   "numerator": null,
+   "denominator": 0,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "n_duet_replaced_pairs_rep",
+   "value": 0,
+   "formula": "DUET pairs among the first 10 attempts that were skewed, valid triples",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mae_seq_rep",
+   "value": 0.004271576376735434,
+   "formula": "MAE = (1/n) sum |e|, e = theta_hat - truth (log scale), valid A/A triples",
+   "numerator": 0.768883747812378,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rmse_seq_rep",
+   "value": 0.0073603901759590395,
+   "formula": "RMSE = sqrt((1/n) sum e^2), valid A/A triples",
+   "numerator": 0.009751561837623782,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "mae_rmit_rep",
+   "value": 0.0034152587068368473,
+   "formula": "MAE = (1/n) sum |e|, e = theta_hat - truth (log scale), valid A/A triples",
+   "numerator": 0.6147465672306325,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rmse_rmit_rep",
+   "value": 0.005740348052067604,
+   "formula": "RMSE = sqrt((1/n) sum e^2), valid A/A triples",
+   "numerator": 0.005931287236597741,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "mae_duet_rep",
+   "value": 0.0021469893882902487,
+   "formula": "MAE = (1/n) sum |e|, e = theta_hat - truth (log scale), valid A/A triples",
+   "numerator": 0.3864580898922448,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rmse_duet_rep",
+   "value": 0.0031221171203459626,
+   "formula": "RMSE = sqrt((1/n) sum e^2), valid A/A triples",
+   "numerator": 0.0017545707563683256,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0
+  },
+  {
+   "id": "rho_seq_duet_rep",
+   "value": 1.9895656681084464,
+   "formula": "rho = MAE_SEQ / MAE_DUET (valid A/A triples; n in both)",
+   "numerator": 0.768883747812378,
+   "denominator": 0.3864580898922448,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 180
+  },
+  {
+   "id": "rho_seq_duet_adv_lo_rep",
+   "value": 1.5012385833540616,
+   "formula": "lower end of the 97.5% interval of ln rho* (percentile 1.25), n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_adv_hi_rep",
+   "value": 2.616008281497964,
+   "formula": "upper end (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_eq_lo_rep",
+   "value": 1.5567642911868447,
+   "formula": "lower end of the 94% interval of ln rho* (percentile 3), n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_eq_hi_rep",
+   "value": 2.511950994581092,
+   "formula": "upper end (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_d95_lo_rep",
+   "value": 1.544559197514042,
+   "formula": "descriptive 95% interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_duet_d95_hi_rep",
+   "value": 2.5328459229444835,
+   "formula": "descriptive 95% interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "label_rep",
+   "value": "ADV",
+   "formula": "label of the machine: KHÔNG ĐỦ DỮ LIỆU if n < 48, else EQ, ADV, REV, INC in that order",
+   "numerator": 180,
+   "denominator": 48,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "outcome": "R-A"
+  },
+  {
+   "id": "rho_rmit_duet_rep",
+   "value": 1.5907198822051851,
+   "formula": "ratio MAE_RMIT / MAE_DUET",
+   "numerator": 0.6147465672306325,
+   "denominator": 0.3864580898922448,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 180
+  },
+  {
+   "id": "rho_rmit_duet_d95_lo_rep",
+   "value": 1.240814897055767,
+   "formula": "descriptive nominal 95% bootstrap interval (same draws as the primary rho), lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_rmit_duet_d95_hi_rep",
+   "value": 2.0226765956497625,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_rmit_rep",
+   "value": 1.2507328853841626,
+   "formula": "ratio MAE_SEQ / MAE_RMIT",
+   "numerator": 0.768883747812378,
+   "denominator": 0.6147465672306325,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 180
+  },
+  {
+   "id": "rho_seq_rmit_d95_lo_rep",
+   "value": 1.0125842605352167,
+   "formula": "descriptive nominal 95% bootstrap interval (same draws as the primary rho), lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_seq_rmit_d95_hi_rep",
+   "value": 1.5480413016513794,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_rmitpaired_duet_rep",
+   "value": 1.5907198822052357,
+   "formula": "ratio MAE_RMIT(paired in block) / MAE_DUET",
+   "numerator": 0.614746567230652,
+   "denominator": 0.3864580898922448,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 180
+  },
+  {
+   "id": "s1_rho_rmitpaired_duet_d95_lo_rep",
+   "value": 1.240814897055833,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (same draws)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_rmitpaired_duet_d95_hi_rep",
+   "value": 2.0226765956497963,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_seq_rmitpaired_rep",
+   "value": 1.2507328853841229,
+   "formula": "ratio MAE_SEQ / MAE_RMIT(paired in block)",
+   "numerator": 0.768883747812378,
+   "denominator": 0.614746567230652,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 180
+  },
+  {
+   "id": "s1_rho_seq_rmitpaired_d95_lo_rep",
+   "value": 1.0125842605352013,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (same draws)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s1_rho_seq_rmitpaired_d95_hi_rep",
+   "value": 1.5480413016512546,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s5_rho_rmse_seq_duet_rep",
+   "value": 2.3574997004415494,
+   "formula": "ratio RMSE_SEQ / RMSE_DUET",
+   "numerator": 0.009751561837623782,
+   "denominator": 0.0017545707563683256,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 0,
+   "n": 180
+  },
+  {
+   "id": "s5_rho_rmse_seq_duet_d95_lo_rep",
+   "value": 1.7823396606701842,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (same draws)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s5_rho_rmse_seq_duet_d95_hi_rep",
+   "value": 3.0335413451909456,
+   "formula": "descriptive nominal 95% bootstrap interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_duet_rep",
+   "value": 0.640678178469461,
+   "formula": "kappa = sum s2_d / sum (s2_x + s2_y) over valid A/A triples, DUET pairs, ddof = 1 in every s2",
+   "numerator": 0.026127344878758074,
+   "denominator": 0.04078076288031945,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1,
+   "n": 180
+  },
+  {
+   "id": "kappa_duet_d95_lo_rep",
+   "value": 0.5153587650279807,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_duet_d95_hi_rep",
+   "value": 0.7634102209576111,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_duet_label_rep",
+   "value": "triệt",
+   "formula": "descriptive label: 'triệt' if the upper end is below 1, 'giành nhau' if the lower end is above 1, else 'không thấy bằng chứng triệt'",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_rmit_rep",
+   "value": 0.9651686718128398,
+   "formula": "kappa = sum s2_d / sum (s2_x + s2_y) over valid A/A triples, RMIT blocks, paired within a block, ddof = 1 in every s2",
+   "numerator": 0.055098636755029094,
+   "denominator": 0.05708705469225333,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1,
+   "n": 180
+  },
+  {
+   "id": "kappa_rmit_d95_lo_rep",
+   "value": 0.8835780404522793,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_rmit_d95_hi_rep",
+   "value": 1.0418064046758484,
+   "formula": "descriptive nominal 95% bootstrap interval of kappa, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "kappa_rmit_label_rep",
+   "value": "không thấy bằng chứng triệt",
+   "formula": "descriptive label: 'triệt' if the upper end is below 1, 'giành nhau' if the lower end is above 1, else 'không thấy bằng chứng triệt'",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_seq_rep",
+   "value": 0.07222222222222222,
+   "formula": "false-alarm rate: A/A comparisons whose 95% t interval excludes 0, over A/A comparisons",
+   "numerator": 13,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_seq_rep_wilson_lo",
+   "value": 0.042689740056337105,
+   "formula": "Wilson 95% lower bound of fpr_seq_rep",
+   "numerator": 13,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_seq_rep_wilson_hi",
+   "value": 0.11963196372104293,
+   "formula": "Wilson 95% upper bound of fpr_seq_rep",
+   "numerator": 13,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_seq_rep",
+   "value": 0.937037037037037,
+   "formula": "coverage: comparisons (A/A and injected) whose 95% t interval contains the truth, over all comparisons",
+   "numerator": 253,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_seq_rep_wilson_lo",
+   "value": 0.901491617026128,
+   "formula": "Wilson 95% lower bound of coverage_seq_rep",
+   "numerator": 253,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_seq_rep_wilson_hi",
+   "value": 0.9603209113482846,
+   "formula": "Wilson 95% upper bound of coverage_seq_rep",
+   "numerator": 253,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_seq_rep",
+   "value": 0.9777777777777777,
+   "formula": "detection: injected comparisons whose 95% interval has a lower end above 0, over injected comparisons",
+   "numerator": 88,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_seq_rep_wilson_lo",
+   "value": 0.9225547331137463,
+   "formula": "Wilson 95% lower bound of detect_seq_rep",
+   "numerator": 88,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_seq_rep_wilson_hi",
+   "value": 0.9938845580136747,
+   "formula": "Wilson 95% upper bound of detect_seq_rep",
+   "numerator": 88,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_seq_rep_median",
+   "value": 0.005551327448194754,
+   "formula": "median (linear-interpolation quartile rule) of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_seq_rep_q1",
+   "value": 0.004209722369941771,
+   "formula": "first quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_seq_rep_q3",
+   "value": 0.012983231802209838,
+   "formula": "third quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_seq_rep_median",
+   "value": 52.873549499999996,
+   "formula": "median (linear-interpolation quartile rule) of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_seq_rep_q1",
+   "value": 51.86584475,
+   "formula": "first quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_seq_rep_q3",
+   "value": 53.432233000000004,
+   "formula": "third quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "bias_inj_seq_rep",
+   "value": -0.0019131149560994167,
+   "formula": "mean error of the injected comparisons (log scale)",
+   "numerator": -0.1721803460489475,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_rep",
+   "value": -0.003263200530829215,
+   "formula": "t interval, lower, df = n - 1",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_rep",
+   "value": -0.0005630293813696182,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_sqlite_agg_rep",
+   "value": -0.0024469335842486587,
+   "formula": "mean error of the injected comparisons of workload sqlite_agg",
+   "numerator": -0.044044804516475855,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_sqlite_agg_rep",
+   "value": -0.006063338415029014,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_sqlite_agg_rep",
+   "value": 0.001169471246531697,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_json_roundtrip_rep",
+   "value": -0.000918073101955414,
+   "formula": "mean error of the injected comparisons of workload json_roundtrip",
+   "numerator": -0.01652531583519745,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_json_roundtrip_rep",
+   "value": -0.0020793171939978575,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_json_roundtrip_rep",
+   "value": 0.00024317099008702942,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_zlib_roundtrip_rep",
+   "value": 0.00025853926086653417,
+   "formula": "mean error of the injected comparisons of workload zlib_roundtrip",
+   "numerator": 0.004653706695597615,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_zlib_roundtrip_rep",
+   "value": -0.0010018131161887737,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_zlib_roundtrip_rep",
+   "value": 0.0015188916379218422,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_sha256_chain_rep",
+   "value": -0.0029156144761760786,
+   "formula": "mean error of the injected comparisons of workload sha256_chain",
+   "numerator": -0.05248106057116941,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_sha256_chain_rep",
+   "value": -0.007602120153545175,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_sha256_chain_rep",
+   "value": 0.0017708912011930177,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_seq_py_nbody_rep",
+   "value": -0.0035434928789834664,
+   "formula": "mean error of the injected comparisons of workload py_nbody",
+   "numerator": -0.06378287182170239,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_seq_py_nbody_rep",
+   "value": -0.007188722679582022,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_seq_py_nbody_rep",
+   "value": 0.0001017369216150892,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "spearman_abs_e_idle_seq_rep",
+   "value": 0.02042244102184224,
+   "formula": "Spearman rank correlation (average ranks) between |e| and 1 - cpu_frac, cpu_frac = mean(cpu_ns / wall_ns) over the trials of the comparison",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_rmit_rep",
+   "value": 0.05,
+   "formula": "false-alarm rate: A/A comparisons whose 95% t interval excludes 0, over A/A comparisons",
+   "numerator": 9,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_rmit_rep_wilson_lo",
+   "value": 0.026525138483007187,
+   "formula": "Wilson 95% lower bound of fpr_rmit_rep",
+   "numerator": 9,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_rmit_rep_wilson_hi",
+   "value": 0.09228080964644456,
+   "formula": "Wilson 95% upper bound of fpr_rmit_rep",
+   "numerator": 9,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_rmit_rep",
+   "value": 0.9629629629629629,
+   "formula": "coverage: comparisons (A/A and injected) whose 95% t interval contains the truth, over all comparisons",
+   "numerator": 260,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_rmit_rep_wilson_lo",
+   "value": 0.9331770379183789,
+   "formula": "Wilson 95% lower bound of coverage_rmit_rep",
+   "numerator": 260,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_rmit_rep_wilson_hi",
+   "value": 0.9797599624782446,
+   "formula": "Wilson 95% upper bound of coverage_rmit_rep",
+   "numerator": 260,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_rmit_rep",
+   "value": 1.0,
+   "formula": "detection: injected comparisons whose 95% interval has a lower end above 0, over injected comparisons",
+   "numerator": 90,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_rmit_rep_wilson_lo",
+   "value": 0.9590643744356733,
+   "formula": "Wilson 95% lower bound of detect_rmit_rep",
+   "numerator": 90,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_rmit_rep_wilson_hi",
+   "value": 1.0000000000000002,
+   "formula": "Wilson 95% upper bound of detect_rmit_rep",
+   "numerator": 90,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_rmit_rep_median",
+   "value": 0.0057148244304866536,
+   "formula": "median (linear-interpolation quartile rule) of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_rmit_rep_q1",
+   "value": 0.004375842295893051,
+   "formula": "first quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_rmit_rep_q3",
+   "value": 0.012952766125731818,
+   "formula": "third quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_rmit_rep_median",
+   "value": 52.856252,
+   "formula": "median (linear-interpolation quartile rule) of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_rmit_rep_q1",
+   "value": 51.80306375,
+   "formula": "first quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_rmit_rep_q3",
+   "value": 53.429175,
+   "formula": "third quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "bias_inj_rmit_rep",
+   "value": -0.0002977950292700858,
+   "formula": "mean error of the injected comparisons (log scale)",
+   "numerator": -0.026801552634307724,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_rep",
+   "value": -0.0013002700829925049,
+   "formula": "t interval, lower, df = n - 1",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_rep",
+   "value": 0.0007046800244523333,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_sqlite_agg_rep",
+   "value": 0.0006001802889307431,
+   "formula": "mean error of the injected comparisons of workload sqlite_agg",
+   "numerator": 0.010803245200753375,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_sqlite_agg_rep",
+   "value": -0.0010727026401464903,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_sqlite_agg_rep",
+   "value": 0.0022730632180079768,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_json_roundtrip_rep",
+   "value": 0.00010484328969056427,
+   "formula": "mean error of the injected comparisons of workload json_roundtrip",
+   "numerator": 0.001887179214430157,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_json_roundtrip_rep",
+   "value": -0.0012844719721894565,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_json_roundtrip_rep",
+   "value": 0.0014941585515705852,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_zlib_roundtrip_rep",
+   "value": -0.001185650028850528,
+   "formula": "mean error of the injected comparisons of workload zlib_roundtrip",
+   "numerator": -0.021341700519309503,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_zlib_roundtrip_rep",
+   "value": -0.002307730194284649,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_zlib_roundtrip_rep",
+   "value": -6.356986341640703e-05,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_sha256_chain_rep",
+   "value": -0.0007021357689653716,
+   "formula": "mean error of the injected comparisons of workload sha256_chain",
+   "numerator": -0.01263844384137669,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_sha256_chain_rep",
+   "value": -0.004077600143218218,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_sha256_chain_rep",
+   "value": 0.0026733286052874755,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_rmit_py_nbody_rep",
+   "value": -0.00030621292715583685,
+   "formula": "mean error of the injected comparisons of workload py_nbody",
+   "numerator": -0.005511832688805063,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_rmit_py_nbody_rep",
+   "value": -0.0037376722287266687,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_rmit_py_nbody_rep",
+   "value": 0.0031252463744149946,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "spearman_abs_e_idle_rmit_rep",
+   "value": 0.11054867948599237,
+   "formula": "Spearman rank correlation (average ranks) between |e| and 1 - cpu_frac, cpu_frac = mean(cpu_ns / wall_ns) over the trials of the comparison",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_duet_rep",
+   "value": 0.044444444444444446,
+   "formula": "false-alarm rate: A/A comparisons whose 95% t interval excludes 0, over A/A comparisons",
+   "numerator": 8,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_duet_rep_wilson_lo",
+   "value": 0.022690093453176883,
+   "formula": "Wilson 95% lower bound of fpr_duet_rep",
+   "numerator": 8,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "fpr_duet_rep_wilson_hi",
+   "value": 0.08523691576429276,
+   "formula": "Wilson 95% upper bound of fpr_duet_rep",
+   "numerator": 8,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_duet_rep",
+   "value": 0.9148148148148149,
+   "formula": "coverage: comparisons (A/A and injected) whose 95% t interval contains the truth, over all comparisons",
+   "numerator": 247,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_duet_rep_wilson_lo",
+   "value": 0.8754242455466342,
+   "formula": "Wilson 95% lower bound of coverage_duet_rep",
+   "numerator": 247,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "coverage_duet_rep_wilson_hi",
+   "value": 0.9425673068087406,
+   "formula": "Wilson 95% upper bound of coverage_duet_rep",
+   "numerator": 247,
+   "denominator": 270,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_duet_rep",
+   "value": 1.0,
+   "formula": "detection: injected comparisons whose 95% interval has a lower end above 0, over injected comparisons",
+   "numerator": 90,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_duet_rep_wilson_lo",
+   "value": 0.9590643744356733,
+   "formula": "Wilson 95% lower bound of detect_duet_rep",
+   "numerator": 90,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "detect_duet_rep_wilson_hi",
+   "value": 1.0000000000000002,
+   "formula": "Wilson 95% upper bound of detect_duet_rep",
+   "numerator": 90,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_duet_rep_median",
+   "value": 0.004567374768949195,
+   "formula": "median (linear-interpolation quartile rule) of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_duet_rep_q1",
+   "value": 0.0029292948705375577,
+   "formula": "first quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "mds_duet_rep_q3",
+   "value": 0.008013000884703025,
+   "formula": "third quartile of exp(t(0.975, df) * SE) - 1 of the valid comparisons",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_duet_rep_median",
+   "value": 27.24611,
+   "formula": "median (linear-interpolation quartile rule) of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_duet_rep_q1",
+   "value": 26.706142500000002,
+   "formula": "first quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "walltime_duet_rep_q3",
+   "value": 28.00366175,
+   "formula": "third quartile of seconds from the first launch to the last result of the comparison",
+   "numerator": 270,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "bias_inj_duet_rep",
+   "value": -0.0009260043399381752,
+   "formula": "mean error of the injected comparisons (log scale)",
+   "numerator": -0.08334039059443576,
+   "denominator": 90,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_rep",
+   "value": -0.0017268173597449678,
+   "formula": "t interval, lower, df = n - 1",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_rep",
+   "value": -0.00012519132013138253,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_sqlite_agg_rep",
+   "value": -0.0005508123057788969,
+   "formula": "mean error of the injected comparisons of workload sqlite_agg",
+   "numerator": -0.009914621504020144,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_sqlite_agg_rep",
+   "value": -0.0017973099763916986,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_sqlite_agg_rep",
+   "value": 0.0006956853648339048,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_json_roundtrip_rep",
+   "value": -0.0007980664325495895,
+   "formula": "mean error of the injected comparisons of workload json_roundtrip",
+   "numerator": -0.014365195785892612,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_json_roundtrip_rep",
+   "value": -0.001788563196797209,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_json_roundtrip_rep",
+   "value": 0.00019243033169802988,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_zlib_roundtrip_rep",
+   "value": -0.0011546324662941696,
+   "formula": "mean error of the injected comparisons of workload zlib_roundtrip",
+   "numerator": -0.02078338439329505,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_zlib_roundtrip_rep",
+   "value": -0.002426486322573973,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_zlib_roundtrip_rep",
+   "value": 0.00011722138998563367,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_sha256_chain_rep",
+   "value": -0.001150049791117453,
+   "formula": "mean error of the injected comparisons of workload sha256_chain",
+   "numerator": -0.020700896240114154,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_sha256_chain_rep",
+   "value": -0.0015910652235441552,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_sha256_chain_rep",
+   "value": -0.0007090343586907508,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_duet_py_nbody_rep",
+   "value": -0.0009764607039507669,
+   "formula": "mean error of the injected comparisons of workload py_nbody",
+   "numerator": -0.017576292671113804,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_lo_duet_py_nbody_rep",
+   "value": -0.004785811667625031,
+   "formula": "t interval, lower",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "bias_inj_t95_hi_duet_py_nbody_rep",
+   "value": 0.002832890259723497,
+   "formula": "t interval, upper",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": 1
+  },
+  {
+   "id": "spearman_abs_e_idle_duet_rep",
+   "value": 0.03685710464314742,
+   "formula": "Spearman rank correlation (average ranks) between |e| and 1 - cpu_frac, cpu_frac = mean(cpu_ns / wall_ns) over the trials of the comparison",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "spearman_abs_e_idle_duet_pos_first_rep",
+   "value": 0.03383849295760157,
+   "formula": "Spearman between |e_DUET| and 1 - mean cpu_frac of the side that received GO first, over the pairs used",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "spearman_abs_e_idle_duet_pos_second_rep",
+   "value": 0.02516538576293507,
+   "formula": "Spearman between |e_DUET| and 1 - mean cpu_frac of the side that received GO second, over the pairs used",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_YÊN_rep",
+   "value": null,
+   "formula": "fewer than 12 valid A/A triples in the group: only the count is reported",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 1
+  },
+  {
+   "id": "rho_usage_CÓ_NGƯỜI_rep",
+   "value": null,
+   "formula": "fewer than 12 valid A/A triples in the group: only the count is reported",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 0
+  },
+  {
+   "id": "rho_usage_NỀN_BẬN_rep",
+   "value": 1.9874858912885318,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7671922764097445,
+   "denominator": 0.3860114327213445,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 179
+  },
+  {
+   "id": "rho_usage_NỀN_BẬN_d95_lo_rep",
+   "value": 1.540943012377866,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_NỀN_BẬN_d95_hi_rep",
+   "value": 2.530482141681413,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_usage_KHÔNG_RÕ_rep",
+   "value": null,
+   "formula": "fewer than 12 valid A/A triples in the group: only the count is reported",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 0
+  },
+  {
+   "id": "rho_workload_sqlite_agg_rep",
+   "value": 1.2749773879621291,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.07690077058213873,
+   "denominator": 0.060315399557833514,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 36
+  },
+  {
+   "id": "rho_workload_sqlite_agg_d95_lo_rep",
+   "value": 0.8425905473001086,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_sqlite_agg_d95_hi_rep",
+   "value": 1.8933158707894573,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_json_roundtrip_rep",
+   "value": 1.1442736602070194,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.06746619760690109,
+   "denominator": 0.05895984496811302,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 36
+  },
+  {
+   "id": "rho_workload_json_roundtrip_d95_lo_rep",
+   "value": 0.8205062713520449,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_json_roundtrip_d95_hi_rep",
+   "value": 1.6284105148866026,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_zlib_roundtrip_rep",
+   "value": 1.3724733833579545,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.12341545329182324,
+   "denominator": 0.08992192838732471,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 36
+  },
+  {
+   "id": "rho_workload_zlib_roundtrip_d95_lo_rep",
+   "value": 0.7568565674802404,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_zlib_roundtrip_d95_hi_rep",
+   "value": 2.154516550456671,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_sha256_chain_rep",
+   "value": 16.42716134890293,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.2572116067962682,
+   "denominator": 0.015657702589829726,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 36
+  },
+  {
+   "id": "rho_workload_sha256_chain_d95_lo_rep",
+   "value": 9.492501079847356,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_sha256_chain_d95_hi_rep",
+   "value": 24.547266719267036,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_py_nbody_rep",
+   "value": 1.509188542178099,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.24388971953524674,
+   "denominator": 0.1616032143891438,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 36
+  },
+  {
+   "id": "rho_workload_py_nbody_d95_lo_rep",
+   "value": 1.138426194530435,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "rho_workload_py_nbody_d95_hi_rep",
+   "value": 2.0743489515303053,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_n_aa_rep",
+   "value": 180,
+   "formula": "A/A triples usable for S2: valid, or voided by V3 only, with SEQ and the first 10 DUET attempts complete",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_n_v3_voided_rep",
+   "value": 0,
+   "formula": "of which voided by V3",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_rho_seq_duet_rep",
+   "value": 1.9895656681084464,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (first 10 attempts) (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.768883747812378,
+   "denominator": 0.3864580898922448,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 180
+  },
+  {
+   "id": "s2_rho_seq_duet_d95_lo_rep",
+   "value": 1.544559197514042,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s2_rho_seq_duet_d95_hi_rep",
+   "value": 2.5328459229444835,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_n_aa_rep",
+   "value": 180,
+   "formula": "valid A/A triples in sessions without state_changed = 1",
+   "numerator": null,
+   "denominator": 180,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_rep",
+   "value": 1.9895656681084464,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.768883747812378,
+   "denominator": 0.3864580898922448,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 180
+  },
+  {
+   "id": "s3_rho_seq_duet_adv_lo_rep",
+   "value": 1.5012385833540616,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_adv_hi_rep",
+   "value": 2.616008281497964,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_eq_lo_rep",
+   "value": 1.5567642911868447,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_eq_hi_rep",
+   "value": 2.511950994581092,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_d95_lo_rep",
+   "value": 1.544559197514042,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_rho_seq_duet_d95_hi_rep",
+   "value": 2.5328459229444835,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s3_label_rep",
+   "value": "ADV",
+   "formula": "label of the machine without the flagged sessions",
+   "numerator": 180,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_101_rep",
+   "value": 1.9599967658700803,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7053085539161934,
+   "denominator": 0.3598518967979487,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_101_adv_lo_rep",
+   "value": 1.4760845290451667,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_101_adv_hi_rep",
+   "value": 2.5876227200784294,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_101_eq_lo_rep",
+   "value": 1.5432290092280951,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_101_eq_hi_rep",
+   "value": 2.468242665054463,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_101_d95_lo_rep",
+   "value": 1.529372210001779,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_101_d95_hi_rep",
+   "value": 2.488594217095528,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_101_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 101",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_102_rep",
+   "value": 1.9952652767688737,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.722139245650677,
+   "denominator": 0.3619264335718341,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_102_adv_lo_rep",
+   "value": 1.4918408510037149,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_102_adv_hi_rep",
+   "value": 2.67326674032866,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_102_eq_lo_rep",
+   "value": 1.561561812801734,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_102_eq_hi_rep",
+   "value": 2.545362496461409,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_102_d95_lo_rep",
+   "value": 1.547967814568285,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_102_d95_hi_rep",
+   "value": 2.5700319895139385,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_102_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 102",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_103_rep",
+   "value": 1.915182679232448,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7030953297982059,
+   "denominator": 0.3671165875831683,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_103_adv_lo_rep",
+   "value": 1.4255224910003212,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_103_adv_hi_rep",
+   "value": 2.569212970233462,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_103_eq_lo_rep",
+   "value": 1.4928229905175716,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_103_eq_hi_rep",
+   "value": 2.445394668392382,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_103_d95_lo_rep",
+   "value": 1.4790616285416165,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_103_d95_hi_rep",
+   "value": 2.468085000685378,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_103_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 103",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_104_rep",
+   "value": 1.9256737751866857,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7165289445515874,
+   "denominator": 0.3720925910631582,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_104_adv_lo_rep",
+   "value": 1.4454402158612374,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_104_adv_hi_rep",
+   "value": 2.5709394444095364,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_104_eq_lo_rep",
+   "value": 1.5067862839476005,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_104_eq_hi_rep",
+   "value": 2.4530265433892384,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_104_d95_lo_rep",
+   "value": 1.4906336195167698,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_104_d95_hi_rep",
+   "value": 2.4790509780968026,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_104_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 104",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_105_rep",
+   "value": 2.012851405878847,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7425020180236608,
+   "denominator": 0.36888069126964246,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_105_adv_lo_rep",
+   "value": 1.494163551636405,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_105_adv_hi_rep",
+   "value": 2.698647289795187,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_105_eq_lo_rep",
+   "value": 1.5603837892791574,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_105_eq_hi_rep",
+   "value": 2.5764359930000125,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_105_d95_lo_rep",
+   "value": 1.546588564221803,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_105_d95_hi_rep",
+   "value": 2.6037814609742975,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_105_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 105",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_106_rep",
+   "value": 1.9595907200419536,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7101232836651192,
+   "denominator": 0.3623834693654377,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_106_adv_lo_rep",
+   "value": 1.4552608171460462,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_106_adv_hi_rep",
+   "value": 2.6304726822620257,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_106_eq_lo_rep",
+   "value": 1.5295447255270935,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_106_eq_hi_rep",
+   "value": 2.5006261987545657,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_106_d95_lo_rep",
+   "value": 1.5163972647169148,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_106_d95_hi_rep",
+   "value": 2.524874361133352,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_106_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 106",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_107_rep",
+   "value": 1.985921865343813,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7219947536119733,
+   "denominator": 0.36355647531328117,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_107_adv_lo_rep",
+   "value": 1.4889803324626483,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_107_adv_hi_rep",
+   "value": 2.638510682307348,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_107_eq_lo_rep",
+   "value": 1.5599811347443782,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_107_eq_hi_rep",
+   "value": 2.517994564994727,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_107_d95_lo_rep",
+   "value": 1.5440830241117225,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_107_d95_hi_rep",
+   "value": 2.548577466977107,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_107_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 107",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_108_rep",
+   "value": 2.031576327627361,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7446703085826485,
+   "denominator": 0.3665480338867379,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_108_adv_lo_rep",
+   "value": 1.5093019466650741,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_108_adv_hi_rep",
+   "value": 2.71974217666258,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_108_eq_lo_rep",
+   "value": 1.5809291092473592,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_108_eq_hi_rep",
+   "value": 2.594371376852036,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_108_d95_lo_rep",
+   "value": 1.5654923834857868,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_108_d95_hi_rep",
+   "value": 2.6225198871123507,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_108_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 108",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_109_rep",
+   "value": 2.011232504842874,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7464929728421552,
+   "denominator": 0.37116194723616724,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_109_adv_lo_rep",
+   "value": 1.4943534233452227,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_109_adv_hi_rep",
+   "value": 2.689460360130789,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_109_eq_lo_rep",
+   "value": 1.5645313625171748,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_109_eq_hi_rep",
+   "value": 2.5708080839924445,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_109_d95_lo_rep",
+   "value": 1.5492100184825282,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_109_d95_hi_rep",
+   "value": 2.5960263726892374,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_109_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 109",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_110_rep",
+   "value": 2.0162735691357327,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7487909818969385,
+   "denominator": 0.3713737031319141,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_110_adv_lo_rep",
+   "value": 1.499407756587502,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_110_adv_hi_rep",
+   "value": 2.69695211608727,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_110_eq_lo_rep",
+   "value": 1.570886796728962,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_110_eq_hi_rep",
+   "value": 2.5716897043703235,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_110_d95_lo_rep",
+   "value": 1.5535796024942135,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_110_d95_hi_rep",
+   "value": 2.597092021114816,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_110_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 110",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_111_rep",
+   "value": 1.9810966619818675,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7223734687336254,
+   "denominator": 0.36463312598334846,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_111_adv_lo_rep",
+   "value": 1.4638672834202975,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_111_adv_hi_rep",
+   "value": 2.6595580848643827,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_111_eq_lo_rep",
+   "value": 1.525761161162444,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_111_eq_hi_rep",
+   "value": 2.5341748203085444,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_111_d95_lo_rep",
+   "value": 1.5150365896079838,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_111_d95_hi_rep",
+   "value": 2.560038079029131,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_111_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 111",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_112_rep",
+   "value": 1.9815910483667767,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7329483317690766,
+   "denominator": 0.36987870548424767,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_112_adv_lo_rep",
+   "value": 1.4635233373715775,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_112_adv_hi_rep",
+   "value": 2.6738879316048125,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_112_eq_lo_rep",
+   "value": 1.5268464003719684,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_112_eq_hi_rep",
+   "value": 2.5327570868282656,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_112_d95_lo_rep",
+   "value": 1.5142042454062876,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_112_d95_hi_rep",
+   "value": 2.55723158391477,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_112_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 112",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_113_rep",
+   "value": 1.8759542013089276,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.6809639815062347,
+   "denominator": 0.3629960587689716,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_113_adv_lo_rep",
+   "value": 1.4240948068977832,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_113_adv_hi_rep",
+   "value": 2.49374797119751,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_113_eq_lo_rep",
+   "value": 1.473636467363217,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_113_eq_hi_rep",
+   "value": 2.3779242462719337,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_113_d95_lo_rep",
+   "value": 1.4619811486507905,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_113_d95_hi_rep",
+   "value": 2.4051796949757898,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_113_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 113",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_114_rep",
+   "value": 2.02372729633921,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.721061261643797,
+   "denominator": 0.35630357061850654,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_114_adv_lo_rep",
+   "value": 1.4901514068310022,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_114_adv_hi_rep",
+   "value": 2.7393346732977437,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_114_eq_lo_rep",
+   "value": 1.5591508432713126,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_114_eq_hi_rep",
+   "value": 2.5950098074040624,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_114_d95_lo_rep",
+   "value": 1.546519804849513,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_114_d95_hi_rep",
+   "value": 2.6236751738254585,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_114_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 114",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_115_rep",
+   "value": 2.033045070183647,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7470735429083284,
+   "denominator": 0.36746531292631135,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_115_adv_lo_rep",
+   "value": 1.5117393792446256,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_115_adv_hi_rep",
+   "value": 2.74103710709166,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_115_eq_lo_rep",
+   "value": 1.5767822649978325,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_115_eq_hi_rep",
+   "value": 2.5922991713986887,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_115_d95_lo_rep",
+   "value": 1.564090778333347,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_115_d95_hi_rep",
+   "value": 2.6204298948671,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_115_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 115",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_116_rep",
+   "value": 1.980518983705184,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.733142204725862,
+   "denominator": 0.37017681262225965,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_116_adv_lo_rep",
+   "value": 1.4705870443588374,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_116_adv_hi_rep",
+   "value": 2.6506516871346224,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_116_eq_lo_rep",
+   "value": 1.531937619202846,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_116_eq_hi_rep",
+   "value": 2.520143242135498,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_116_d95_lo_rep",
+   "value": 1.5152258791879374,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_116_d95_hi_rep",
+   "value": 2.5532247048948,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_116_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 116",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_117_rep",
+   "value": 2.053038457432869,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.727857167344613,
+   "denominator": 0.3545268062122567,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_117_adv_lo_rep",
+   "value": 1.513959180140787,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_117_adv_hi_rep",
+   "value": 2.78479582624063,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_117_eq_lo_rep",
+   "value": 1.5783744187053244,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_117_eq_hi_rep",
+   "value": 2.6375313220414434,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_117_d95_lo_rep",
+   "value": 1.5633158279283366,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_117_d95_hi_rep",
+   "value": 2.6660626421874234,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_117_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 117",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_118_rep",
+   "value": 2.072793632683787,
+   "formula": "ratio of MAE_SEQ to MAE_DUET (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 0.7439573616397297,
+   "denominator": 0.3589153063329693,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 170
+  },
+  {
+   "id": "s4_rho_without_session_118_adv_lo_rep",
+   "value": 1.5344588660519796,
+   "formula": "lower end of the 97.5% interval (percentile 1.25) of rho, n_h-1 bootstrap, B=10000, seed 20261224",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_118_adv_hi_rep",
+   "value": 2.780436201001918,
+   "formula": "upper end of the 97.5% interval (percentile 98.75)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_118_eq_lo_rep",
+   "value": 1.6036926339439126,
+   "formula": "lower end of the 94% interval (percentile 3)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_118_eq_hi_rep",
+   "value": 2.65739329528195,
+   "formula": "upper end of the 94% interval (percentile 97)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_118_d95_lo_rep",
+   "value": 1.586777803552838,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_rho_without_session_118_d95_hi_rep",
+   "value": 2.6755598818017434,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s4_label_without_session_118_rep",
+   "value": "ADV",
+   "formula": "label of the machine without session 118",
+   "numerator": 170,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s6_rho_seq_duet_rep",
+   "value": 1.7644801347935717,
+   "formula": "ratio of sum |e_SEQ| to sum |e_DUET| (sums over n valid A/A triples; the 1/n cancels)",
+   "numerator": 1.1034609934421455,
+   "denominator": 0.6253745631266291,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null,
+   "n": 270
+  },
+  {
+   "id": "s6_rho_seq_duet_d95_lo_rep",
+   "value": 1.4409924426603182,
+   "formula": "descriptive nominal 95% bootstrap interval, lower (percentile 2.5; coverage not simulated)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "s6_rho_seq_duet_d95_hi_rep",
+   "value": 2.1543188299703364,
+   "formula": "descriptive nominal 95% bootstrap interval, upper (percentile 97.5)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/{triples,trials,diag}.jsonl",
+   "ddof": null
+  },
+  {
+   "id": "state_n_changed_sessions_rep",
+   "value": 0,
+   "formula": "sessions with state_changed = 1",
+   "numerator": null,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "state_class_DEFAULT_rep",
+   "value": 18,
+   "formula": "sessions with state class: DEFAULT",
+   "numerator": null,
+   "denominator": 18,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null,
+   "state_class": "DEFAULT"
+  },
+  {
+   "id": "hours_sessions_rep",
+   "value": 10.018772792222222,
+   "formula": "machine hours of the sessions, from the STARTED line to the last checkpoint (end_epoch_ns - start_epoch_ns)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw_rep/sess_mac_*/session.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_sessions_complete",
+   "value": {
+    "main": 6,
+    "rep": 18
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_sessions_partial",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_sessions_integrity_void",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_sessions_started",
+   "value": {
+    "main": 6,
+    "rep": 18
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_truncated_lines",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_triples_run",
+   "value": {
+    "main": 90,
+    "rep": 270
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_triples_valid",
+   "value": {
+    "main": 90,
+    "rep": 270
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_aa_valid",
+   "value": {
+    "main": 60,
+    "rep": 180
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_inj_valid",
+   "value": {
+    "main": 30,
+    "rep": 90
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_void_v1",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_void_v2",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_void_v3",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_void_v4",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_void_v5",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_void_v7",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_skewed_pairs",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_refused_method",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_refused_precondition",
+   "value": {
+    "main": 0,
+    "rep": 6
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_skewed_pairs_usage_YÊN",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_triples_usage_YÊN",
+   "value": {
+    "main": 4,
+    "rep": 1
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_aa_usage_YÊN",
+   "value": {
+    "main": 2,
+    "rep": 1
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_replaced_pairs_usage_YÊN",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_skewed_pairs_usage_CÓ_NGƯỜI",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_triples_usage_CÓ_NGƯỜI",
+   "value": {
+    "main": 29,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_aa_usage_CÓ_NGƯỜI",
+   "value": {
+    "main": 19,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_replaced_pairs_usage_CÓ_NGƯỜI",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_skewed_pairs_usage_NỀN_BẬN",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_triples_usage_NỀN_BẬN",
+   "value": {
+    "main": 57,
+    "rep": 269
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_aa_usage_NỀN_BẬN",
+   "value": {
+    "main": 39,
+    "rep": 179
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_replaced_pairs_usage_NỀN_BẬN",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_skewed_pairs_usage_KHÔNG_RÕ",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_triples_usage_KHÔNG_RÕ",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_aa_usage_KHÔNG_RÕ",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_replaced_pairs_usage_KHÔNG_RÕ",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_n_duet_replaced_pairs",
+   "value": {
+    "main": 0,
+    "rep": 0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_mae_seq",
+   "value": {
+    "main": 0.012010810836914488,
+    "rep": 0.004271576376735434
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rmse_seq",
+   "value": {
+    "main": 0.020588409430033563,
+    "rep": 0.0073603901759590395
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_mae_rmit",
+   "value": {
+    "main": 0.007493236205454205,
+    "rep": 0.0034152587068368473
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rmse_rmit",
+   "value": {
+    "main": 0.01014176571285425,
+    "rep": 0.005740348052067604
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_mae_duet",
+   "value": {
+    "main": 0.00256025367481134,
+    "rep": 0.0021469893882902487
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rmse_duet",
+   "value": {
+    "main": 0.00385909760494919,
+    "rep": 0.0031221171203459626
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_duet",
+   "value": {
+    "main": 4.691258118318896,
+    "rep": 1.9895656681084464
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_duet_adv_lo",
+   "value": {
+    "main": 2.860653255890355,
+    "rep": 1.5012385833540616
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_duet_adv_hi",
+   "value": {
+    "main": 7.738415448451664,
+    "rep": 2.616008281497964
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_duet_eq_lo",
+   "value": {
+    "main": 3.106062026974952,
+    "rep": 1.5567642911868447
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_duet_eq_hi",
+   "value": {
+    "main": 7.124205434094551,
+    "rep": 2.511950994581092
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_duet_d95_lo",
+   "value": {
+    "main": 3.0375946313940956,
+    "rep": 1.544559197514042
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_duet_d95_hi",
+   "value": {
+    "main": 7.2769364375397485,
+    "rep": 2.5328459229444835
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_label",
+   "value": {
+    "main": "ADV",
+    "rep": "ADV"
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_rmit_duet",
+   "value": {
+    "main": 2.9267553755220628,
+    "rep": 1.5907198822051851
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_rmit_duet_d95_lo",
+   "value": {
+    "main": 2.051364111389319,
+    "rep": 1.240814897055767
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_rmit_duet_d95_hi",
+   "value": {
+    "main": 4.299920655575232,
+    "rep": 2.0226765956497625
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_rmit",
+   "value": {
+    "main": 1.602886991360557,
+    "rep": 1.2507328853841626
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_rmit_d95_lo",
+   "value": {
+    "main": 1.179317077699728,
+    "rep": 1.0125842605352167
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_seq_rmit_d95_hi",
+   "value": {
+    "main": 2.1496039931808726,
+    "rep": 1.5480413016513794
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_duet",
+   "value": {
+    "main": 0.1391510521996879,
+    "rep": 0.640678178469461
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_duet_d95_lo",
+   "value": {
+    "main": 0.06991484076302446,
+    "rep": 0.5153587650279807
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_duet_d95_hi",
+   "value": {
+    "main": 0.28787966256403735,
+    "rep": 0.7634102209576111
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_duet_label",
+   "value": {
+    "main": "triệt",
+    "rep": "triệt"
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_rmit",
+   "value": {
+    "main": 0.5357355954343614,
+    "rep": 0.9651686718128398
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_rmit_d95_lo",
+   "value": {
+    "main": 0.40273731313838523,
+    "rep": 0.8835780404522793
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_rmit_d95_hi",
+   "value": {
+    "main": 0.8304637392882829,
+    "rep": 1.0418064046758484
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_kappa_rmit_label",
+   "value": {
+    "main": "triệt",
+    "rep": "không thấy bằng chứng triệt"
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_fpr_seq",
+   "value": {
+    "main": 0.16666666666666666,
+    "rep": 0.07222222222222222
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_coverage_seq",
+   "value": {
+    "main": 0.8444444444444444,
+    "rep": 0.937037037037037
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_detect_seq",
+   "value": {
+    "main": 0.9,
+    "rep": 0.9777777777777777
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_seq",
+   "value": {
+    "main": 0.004168067368764494,
+    "rep": -0.0019131149560994167
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_seq",
+   "value": {
+    "main": -0.003055020265503675,
+    "rep": -0.003263200530829215
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_seq",
+   "value": {
+    "main": 0.011391155003032663,
+    "rep": -0.0005630293813696182
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_seq_sqlite_agg",
+   "value": {
+    "main": 0.007756137167730863,
+    "rep": -0.0024469335842486587
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_seq_sqlite_agg",
+   "value": {
+    "main": -0.004957858985148555,
+    "rep": -0.006063338415029014
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_seq_sqlite_agg",
+   "value": {
+    "main": 0.02047013332061028,
+    "rep": 0.001169471246531697
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_seq_json_roundtrip",
+   "value": {
+    "main": -0.001060430175346035,
+    "rep": -0.000918073101955414
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_seq_json_roundtrip",
+   "value": {
+    "main": -0.009934334510544984,
+    "rep": -0.0020793171939978575
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_seq_json_roundtrip",
+   "value": {
+    "main": 0.007813474159852913,
+    "rep": 0.00024317099008702942
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_seq_zlib_roundtrip",
+   "value": {
+    "main": 0.0015478158549734333,
+    "rep": 0.00025853926086653417
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_seq_zlib_roundtrip",
+   "value": {
+    "main": -0.021042762297360792,
+    "rep": -0.0010018131161887737
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_seq_zlib_roundtrip",
+   "value": {
+    "main": 0.02413839400730766,
+    "rep": 0.0015188916379218422
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_seq_sha256_chain",
+   "value": {
+    "main": 0.011353502663960069,
+    "rep": -0.0029156144761760786
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_seq_sha256_chain",
+   "value": {
+    "main": -0.025106969270471853,
+    "rep": -0.007602120153545175
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_seq_sha256_chain",
+   "value": {
+    "main": 0.04781397459839199,
+    "rep": 0.0017708912011930177
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_seq_py_nbody",
+   "value": {
+    "main": 0.0012433113325041416,
+    "rep": -0.0035434928789834664
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_seq_py_nbody",
+   "value": {
+    "main": -0.011729284792330942,
+    "rep": -0.007188722679582022
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_seq_py_nbody",
+   "value": {
+    "main": 0.014215907457339224,
+    "rep": 0.0001017369216150892
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_fpr_rmit",
+   "value": {
+    "main": 0.03333333333333333,
+    "rep": 0.05
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_coverage_rmit",
+   "value": {
+    "main": 0.9666666666666667,
+    "rep": 0.9629629629629629
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_detect_rmit",
+   "value": {
+    "main": 0.8333333333333334,
+    "rep": 1.0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_rmit",
+   "value": {
+    "main": 0.000675316738286343,
+    "rep": -0.0002977950292700858
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_rmit",
+   "value": {
+    "main": -0.002322522063326669,
+    "rep": -0.0013002700829925049
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_rmit",
+   "value": {
+    "main": 0.0036731555398993553,
+    "rep": 0.0007046800244523333
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_rmit_sqlite_agg",
+   "value": {
+    "main": -0.003405668539569843,
+    "rep": 0.0006001802889307431
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_rmit_sqlite_agg",
+   "value": {
+    "main": -0.008409597481476527,
+    "rep": -0.0010727026401464903
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_rmit_sqlite_agg",
+   "value": {
+    "main": 0.0015982604023368411,
+    "rep": 0.0022730632180079768
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_rmit_json_roundtrip",
+   "value": {
+    "main": 0.001578278609088805,
+    "rep": 0.00010484328969056427
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_rmit_json_roundtrip",
+   "value": {
+    "main": -0.004243130463558851,
+    "rep": -0.0012844719721894565
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_rmit_json_roundtrip",
+   "value": {
+    "main": 0.007399687681736462,
+    "rep": 0.0014941585515705852
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_rmit_zlib_roundtrip",
+   "value": {
+    "main": 0.0008742223225553328,
+    "rep": -0.001185650028850528
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_rmit_zlib_roundtrip",
+   "value": {
+    "main": -0.005008727389465233,
+    "rep": -0.002307730194284649
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_rmit_zlib_roundtrip",
+   "value": {
+    "main": 0.006757172034575899,
+    "rep": -6.356986341640703e-05
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_rmit_sha256_chain",
+   "value": {
+    "main": 0.0025345154703569905,
+    "rep": -0.0007021357689653716
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_rmit_sha256_chain",
+   "value": {
+    "main": -0.013426198128608124,
+    "rep": -0.004077600143218218
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_rmit_sha256_chain",
+   "value": {
+    "main": 0.018495229069322106,
+    "rep": 0.0026733286052874755
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_rmit_py_nbody",
+   "value": {
+    "main": 0.00179523582900043,
+    "rep": -0.00030621292715583685
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_rmit_py_nbody",
+   "value": {
+    "main": -0.004041240601044542,
+    "rep": -0.0037376722287266687
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_rmit_py_nbody",
+   "value": {
+    "main": 0.007631712259045402,
+    "rep": 0.0031252463744149946
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_fpr_duet",
+   "value": {
+    "main": 0.016666666666666666,
+    "rep": 0.044444444444444446
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_coverage_duet",
+   "value": {
+    "main": 0.9444444444444444,
+    "rep": 0.9148148148148149
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_detect_duet",
+   "value": {
+    "main": 1.0,
+    "rep": 1.0
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_duet",
+   "value": {
+    "main": -0.0007826922847580846,
+    "rep": -0.0009260043399381752
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_duet",
+   "value": {
+    "main": -0.0018832559966553662,
+    "rep": -0.0017268173597449678
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_duet",
+   "value": {
+    "main": 0.0003178714271391969,
+    "rep": -0.00012519132013138253
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_duet_sqlite_agg",
+   "value": {
+    "main": -0.00178415381565127,
+    "rep": -0.0005508123057788969
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_duet_sqlite_agg",
+   "value": {
+    "main": -0.00385272754440694,
+    "rep": -0.0017973099763916986
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_duet_sqlite_agg",
+   "value": {
+    "main": 0.00028441991310439976,
+    "rep": 0.0006956853648339048
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_duet_json_roundtrip",
+   "value": {
+    "main": 0.00011173826329576725,
+    "rep": -0.0007980664325495895
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_duet_json_roundtrip",
+   "value": {
+    "main": -0.002371754839419488,
+    "rep": -0.001788563196797209
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_duet_json_roundtrip",
+   "value": {
+    "main": 0.0025952313660110226,
+    "rep": 0.00019243033169802988
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_duet_zlib_roundtrip",
+   "value": {
+    "main": -0.0006465284372611258,
+    "rep": -0.0011546324662941696
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_duet_zlib_roundtrip",
+   "value": {
+    "main": -0.0025486980617854334,
+    "rep": -0.002426486322573973
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_duet_zlib_roundtrip",
+   "value": {
+    "main": 0.001255641187263182,
+    "rep": 0.00011722138998563367
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_duet_sha256_chain",
+   "value": {
+    "main": -0.0018055395211650515,
+    "rep": -0.001150049791117453
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_duet_sha256_chain",
+   "value": {
+    "main": -0.0026823731205161765,
+    "rep": -0.0015910652235441552
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_duet_sha256_chain",
+   "value": {
+    "main": -0.0009287059218139267,
+    "rep": -0.0007090343586907508
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_duet_py_nbody",
+   "value": {
+    "main": 0.00021102208699125732,
+    "rep": -0.0009764607039507669
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_lo_duet_py_nbody",
+   "value": {
+    "main": -0.0057522246569003295,
+    "rep": -0.004785811667625031
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_bias_inj_t95_hi_duet_py_nbody",
+   "value": {
+    "main": 0.0061742688308828435,
+    "rep": 0.002832890259723497
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_usage_NỀN_BẬN",
+   "value": {
+    "main": 1.8639627238122756,
+    "rep": 1.9874858912885318
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_usage_NỀN_BẬN_d95_lo",
+   "value": {
+    "main": 1.0806203373348218,
+    "rep": 1.540943012377866
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_usage_NỀN_BẬN_d95_hi",
+   "value": {
+    "main": 3.266631848725211,
+    "rep": 2.530482141681413
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_sqlite_agg",
+   "value": {
+    "main": 5.151156923244637,
+    "rep": 1.2749773879621291
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_sqlite_agg_d95_lo",
+   "value": {
+    "main": 4.419928890337403,
+    "rep": 0.8425905473001086
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_sqlite_agg_d95_hi",
+   "value": {
+    "main": 6.1950706303995124,
+    "rep": 1.8933158707894573
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_json_roundtrip",
+   "value": {
+    "main": 5.568065670326464,
+    "rep": 1.1442736602070194
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_json_roundtrip_d95_lo",
+   "value": {
+    "main": 2.829230188421502,
+    "rep": 0.8205062713520449
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_json_roundtrip_d95_hi",
+   "value": {
+    "main": 13.61361441048273,
+    "rep": 1.6284105148866026
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_zlib_roundtrip",
+   "value": {
+    "main": 9.562159100865733,
+    "rep": 1.3724733833579545
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_zlib_roundtrip_d95_lo",
+   "value": {
+    "main": 4.9477480137892345,
+    "rep": 0.7568565674802404
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_zlib_roundtrip_d95_hi",
+   "value": {
+    "main": 21.641766556746756,
+    "rep": 2.154516550456671
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_sha256_chain",
+   "value": {
+    "main": 38.23693164521271,
+    "rep": 16.42716134890293
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_sha256_chain_d95_lo",
+   "value": {
+    "main": 26.424088800458186,
+    "rep": 9.492501079847356
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_sha256_chain_d95_hi",
+   "value": {
+    "main": 54.65447878166511,
+    "rep": 24.547266719267036
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_py_nbody",
+   "value": {
+    "main": 0.9382292372305472,
+    "rep": 1.509188542178099
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_py_nbody_d95_lo",
+   "value": {
+    "main": 0.5784186930657813,
+    "rep": 1.138426194530435
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  },
+  {
+   "id": "compare_rho_workload_py_nbody_d95_hi",
+   "value": {
+    "main": 1.388893252813865,
+    "rep": 2.0743489515303053
+   },
+   "formula": "the same entry of metrics.json (main, read from the file) and of the replication series, side by side",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "03_derived/metrics.json",
+   "ddof": null
+  }
+ ]
+}

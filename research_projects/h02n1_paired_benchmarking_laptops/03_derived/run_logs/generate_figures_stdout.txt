@@ -1,0 +1,1 @@
+FIGURES OK: 6 files; points read: main 60, replication 180 A/A comparisons; 151 id reads

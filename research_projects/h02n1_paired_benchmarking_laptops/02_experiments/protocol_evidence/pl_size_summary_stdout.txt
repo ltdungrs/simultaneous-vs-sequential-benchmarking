@@ -1,0 +1,20 @@
+[S-CHOICE] selection rule: largest grid value whose worst (rate + 2 se) is <= 0.045 -> a_nom = 0.025 (two-sided 97.5% interval, percentiles 1.25 and 98.75); a_eq = 0.03 (two-sided 94% interval, percentiles 3 and 97)
+[S-FD] false difference (ADV + REV when the true ratio is 1), 8 null scenarios (n = 60 and n = 48, normal and t4, equal and unequal sessions): 0.0308 to 0.0387
+[S-FD-60] the same for the 4 scenarios with n = 60: 0.0308 to 0.0325
+[S-FD-TWO] if a second machine also runs under the same rule, at least one of the two shows a false difference: 0.0607 to 0.0759
+[S-FE] false equivalence (EQ when the true ratio is 1.5), 8 boundary scenarios: 0.0222 to 0.0330
+[S-EQ-NULL-60] correct EQ when the true ratio is 1, n = 60: normal 0.6190 to 0.6903 ; t4 0.2775 to 0.3367
+[S-PWR15-60] ADV when the true ratio is 1.5, n = 60: normal 0.7035 to 0.7486 ; t4 0.5093 to 0.5423
+[S-PWR15-48] ADV when the true ratio is 1.5, n = 48: normal 0.5954 to 0.6431 ; t4 0.4234 to 0.4493
+[S-PWR15-ALL] ADV when the true ratio is 1.5, n = 60, all four scenarios: 0.5093 to 0.7486
+[S-PWR20-60] ADV when the true ratio is 2.0, n = 60: 0.9446 to 0.9968
+[S-PWR20-48] ADV when the true ratio is 2.0, n = 48: 0.8948 to 0.9840
+[S-PWR125-60] ADV when the true ratio is 1.25, n = 60: 0.1836 to 0.2726
+[S-MIX-60] ADV when quiet sessions have ratio 1 and busy sessions have SEQ twice DUET (overall ratio 1.5), n = 60: 0.5156 to 0.7146
+[S-REV05-60] REV when the true ratio is 0.5, n = 60: 0.9428 to 0.9942
+[S-BOOT-SD] bootstrap standard deviation of ln rho divided by its true standard deviation, all 28 scenarios: 0.9660 to 1.0120
+[S-WORST-FD] largest (P(interval excludes 1) + 2 se) over the null scenarios = 0.0414 ; target 0.05 ; HELD
+[S-WORST-FE] largest (P(EQ) + 2 se) over the boundary scenarios = 0.0355 ; target 0.05 ; HELD
+[S-MCSE] Monte Carlo standard error of the false-difference rate, 8 null scenarios: 0.0012 to 0.0014
+[S-ROUND] the same ranges rounded for the plain-language summary: false difference 0.031 to 0.039 ; ADV at ratio 2.0, n = 60: 0.94 to 1.00 ; ADV at ratio 1.5, n = 60: 0.51 to 0.75
+[S-ROWS] phase B rows read: 28

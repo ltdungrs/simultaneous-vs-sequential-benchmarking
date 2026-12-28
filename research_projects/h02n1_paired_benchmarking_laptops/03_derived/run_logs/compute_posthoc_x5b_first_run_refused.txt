@@ -1,0 +1,4 @@
+X5 control, mac, all A/A comparisons: ratio of sums, same draws [3.0376; 7.2769]; locked 95% interval of rho [3.0376; 7.2769]: EQUAL
+X5 control, rep, all A/A comparisons: ratio of sums, same draws [1.5446; 2.5328]; locked 95% interval of rho [1.5446; 2.5328]: EQUAL
+X5b control, s6, mac: ratio of sums, same draws [3.4675; 6.8429]; locked interval of rho (s6_rho_seq_duet_d95_lo_mac, s6_rho_seq_duet_d95_hi_mac) [3.4905; 6.8348]: DIFFERENT
+POSTHOC REFUSED: X5b control failed: s6, mac series

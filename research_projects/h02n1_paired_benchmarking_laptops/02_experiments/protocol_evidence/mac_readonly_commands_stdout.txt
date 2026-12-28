@@ -1,0 +1,38 @@
+READ-ONLY COMMAND AVAILABILITY CHECK on the macOS checkout host, 2026-12-24T01:31:06Z
+Purpose: confirm that the unprivileged state-read commands named in protocol_lock.md P5 exist and what their output looks like.
+Not a measurement: no workload, no timing loop, no setting changed, no sudo. Host name and serial number are not read.
+--- $ sw_vers
+ProductName:		macOS
+ProductVersion:		15.7.7
+BuildVersion:		24G720
+--- $ sysctl -n machdep.cpu.brand_string
+Apple M3 Pro
+--- $ sysctl -n hw.ncpu
+11
+--- $ sysctl -n hw.perflevel0.physicalcpu
+5
+--- $ sysctl -n hw.perflevel1.physicalcpu
+6
+--- $ sysctl -n hw.memsize
+19327352832
+--- $ pmset -g batt
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=REDACTED)	100%; charged; 0:00 remaining present: true
+--- $ pmset -g therm
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+--- $ which caffeinate
+/usr/bin/caffeinate
+--- $ python3 --version
+Python 3.15.3
+--- $ pmset -g | grep -E 'lowpowermode|powermode| sleep '
+ sleep                0 (sleep prevented by powerd, caffeinate)
+ lowpowermode         0
+--- $ python3 -c 'clock metadata (no timing loop)'
+python 3.15.3 bits 64 Darwin arm64
+perf_counter impl= mach_absolute_time() monotonic= True resolution= 4.166666666666666e-08
+process_time impl= clock_gettime(CLOCK_PROCESS_CPUTIME_ID) monotonic= True resolution= 1.0000000000000002e-06
+time impl= clock_gettime(CLOCK_REALTIME) monotonic= False resolution= 1.0000000000000002e-06
+monotonic impl= mach_absolute_time() monotonic= True resolution= 4.166666666666666e-08
+resource.getrusage has ru_nivcsw: True

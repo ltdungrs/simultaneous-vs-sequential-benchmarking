@@ -1,0 +1,45 @@
+Loạt chính
+  mọi buổi       n  60 | trung vị SEQ, RMIT, DUET 0.00528 0.00496 0.00148 | SEQ/DUET 3.565 [1.701; 8.574] | ρ theo trung bình 4.69, đối chứng TRÙNG
+  S6             n  90 | trung vị SEQ, RMIT, DUET 0.00468 0.00461 0.00148 | SEQ/DUET 3.162 [1.752; 5.933] | ρ theo trung bình 4.88, đối chứng TRÙNG
+  S4, bỏ 1       n  50 | trung vị SEQ, RMIT, DUET 0.00643 0.00586 0.00117 | SEQ/DUET 5.508 [2.123; 11.743] | ρ theo trung bình 5.54, đối chứng TRÙNG
+  S4, bỏ 2       n  50 | trung vị SEQ, RMIT, DUET 0.00381 0.00539 0.00135 | SEQ/DUET 2.824 [1.504; 9.387] | ρ theo trung bình 5.01, đối chứng TRÙNG
+  S4, bỏ 3       n  50 | trung vị SEQ, RMIT, DUET 0.00413 0.00440 0.00159 | SEQ/DUET 2.603 [1.509; 7.734] | ρ theo trung bình 4.30, đối chứng TRÙNG
+  S4, bỏ 4       n  50 | trung vị SEQ, RMIT, DUET 0.00365 0.00486 0.00174 | SEQ/DUET 2.097 [1.188; 6.286] | ρ theo trung bình 2.64, đối chứng TRÙNG
+  S4, bỏ 5       n  50 | trung vị SEQ, RMIT, DUET 0.00643 0.00539 0.00159 | SEQ/DUET 4.052 [1.813; 9.413] | ρ theo trung bình 5.31, đối chứng TRÙNG
+  S4, bỏ 6       n  50 | trung vị SEQ, RMIT, DUET 0.00643 0.00496 0.00148 | SEQ/DUET 4.344 [1.971; 9.854] | ρ theo trung bình 5.63, đối chứng TRÙNG
+  S4: khoảng chứa 1 khi bỏ buổi [] tức 0 trên 6
+Loạt lặp lại
+  mọi buổi       n 180 | trung vị SEQ, RMIT, DUET 0.00208 0.00193 0.00136 | SEQ/DUET 1.535 [1.053; 2.234] | ρ theo trung bình 1.99, đối chứng TRÙNG
+  khối 1         n  60 | trung vị SEQ, RMIT, DUET 0.00242 0.00231 0.00117 | SEQ/DUET 2.075 [1.092; 3.323] | ρ theo trung bình 2.48, đối chứng TRÙNG
+  khối 2         n  60 | trung vị SEQ, RMIT, DUET 0.00175 0.00190 0.00108 | SEQ/DUET 1.620 [0.949; 2.541] CHỨA 1 | ρ theo trung bình 1.76, đối chứng TRÙNG
+  khối 3         n  60 | trung vị SEQ, RMIT, DUET 0.00178 0.00160 0.00204 | SEQ/DUET 0.873 [0.641; 1.865] CHỨA 1 | ρ theo trung bình 1.75, đối chứng TRÙNG
+  S6             n 270 | trung vị SEQ, RMIT, DUET 0.00193 0.00206 0.00155 | SEQ/DUET 1.244 [0.939; 1.695] CHỨA 1 | ρ theo trung bình 1.76, đối chứng TRÙNG
+  S4, bỏ 101     n 170 | trung vị SEQ, RMIT, DUET 0.00196 0.00190 0.00139 | SEQ/DUET 1.417 [0.993; 2.226] CHỨA 1 | ρ theo trung bình 1.96, đối chứng TRÙNG
+  S4, bỏ 102     n 170 | trung vị SEQ, RMIT, DUET 0.00208 0.00193 0.00133 | SEQ/DUET 1.561 [1.074; 2.273] | ρ theo trung bình 2.00, đối chứng TRÙNG
+  S4, bỏ 103     n 170 | trung vị SEQ, RMIT, DUET 0.00187 0.00193 0.00140 | SEQ/DUET 1.335 [0.941; 2.086] CHỨA 1 | ρ theo trung bình 1.92, đối chứng TRÙNG
+  S4, bỏ 104     n 170 | trung vị SEQ, RMIT, DUET 0.00212 0.00193 0.00133 | SEQ/DUET 1.594 [0.989; 2.312] CHỨA 1 | ρ theo trung bình 1.93, đối chứng TRÙNG
+  S4, bỏ 105     n 170 | trung vị SEQ, RMIT, DUET 0.00212 0.00190 0.00139 | SEQ/DUET 1.533 [1.037; 2.220] | ρ theo trung bình 2.01, đối chứng TRÙNG
+  S4, bỏ 106     n 170 | trung vị SEQ, RMIT, DUET 0.00202 0.00190 0.00136 | SEQ/DUET 1.488 [1.035; 2.218] | ρ theo trung bình 1.96, đối chứng TRÙNG
+  S4, bỏ 107     n 170 | trung vị SEQ, RMIT, DUET 0.00202 0.00179 0.00136 | SEQ/DUET 1.488 [1.060; 2.208] | ρ theo trung bình 1.99, đối chứng TRÙNG
+  S4, bỏ 108     n 170 | trung vị SEQ, RMIT, DUET 0.00215 0.00201 0.00136 | SEQ/DUET 1.587 [1.069; 2.337] | ρ theo trung bình 2.03, đối chứng TRÙNG
+  S4, bỏ 109     n 170 | trung vị SEQ, RMIT, DUET 0.00208 0.00193 0.00140 | SEQ/DUET 1.487 [0.999; 2.197] CHỨA 1 | ρ theo trung bình 2.01, đối chứng TRÙNG
+  S4, bỏ 110     n 170 | trung vị SEQ, RMIT, DUET 0.00215 0.00190 0.00140 | SEQ/DUET 1.537 [1.028; 2.247] | ρ theo trung bình 2.02, đối chứng TRÙNG
+  S4, bỏ 111     n 170 | trung vị SEQ, RMIT, DUET 0.00202 0.00201 0.00133 | SEQ/DUET 1.513 [1.003; 2.330] | ρ theo trung bình 1.98, đối chứng TRÙNG
+  S4, bỏ 112     n 170 | trung vị SEQ, RMIT, DUET 0.00202 0.00193 0.00136 | SEQ/DUET 1.488 [0.994; 2.247] CHỨA 1 | ρ theo trung bình 1.98, đối chứng TRÙNG
+  S4, bỏ 113     n 170 | trung vị SEQ, RMIT, DUET 0.00208 0.00196 0.00133 | SEQ/DUET 1.561 [1.065; 2.330] | ρ theo trung bình 1.88, đối chứng TRÙNG
+  S4, bỏ 114     n 170 | trung vị SEQ, RMIT, DUET 0.00202 0.00193 0.00133 | SEQ/DUET 1.513 [1.065; 2.283] | ρ theo trung bình 2.02, đối chứng TRÙNG
+  S4, bỏ 115     n 170 | trung vị SEQ, RMIT, DUET 0.00212 0.00193 0.00133 | SEQ/DUET 1.594 [1.109; 2.354] | ρ theo trung bình 2.03, đối chứng TRÙNG
+  S4, bỏ 116     n 170 | trung vị SEQ, RMIT, DUET 0.00215 0.00190 0.00140 | SEQ/DUET 1.537 [1.036; 2.216] | ρ theo trung bình 1.98, đối chứng TRÙNG
+  S4, bỏ 117     n 170 | trung vị SEQ, RMIT, DUET 0.00202 0.00201 0.00124 | SEQ/DUET 1.621 [1.115; 2.313] | ρ theo trung bình 2.05, đối chứng TRÙNG
+  S4, bỏ 118     n 170 | trung vị SEQ, RMIT, DUET 0.00212 0.00196 0.00133 | SEQ/DUET 1.594 [1.110; 2.343] | ρ theo trung bình 2.07, đối chứng TRÙNG
+  S4: khoảng chứa 1 khi bỏ buổi [101, 103, 104, 109, 112] tức 5 trên 18
+Trung vị theo tình trạng máy, đã lưu; có in ở bảng nào không:
+  x5_median_abs_e_seq_usage_CÓ_NGƯỜI_mac         0.01871 KHÔNG
+  x5_median_abs_e_rmit_usage_CÓ_NGƯỜI_mac        0.00902 KHÔNG
+  x5_median_abs_e_duet_usage_CÓ_NGƯỜI_mac        0.00078 KHÔNG
+  x5_median_abs_e_seq_usage_NỀN_BẬN_mac          0.00346 KHÔNG
+  x5_median_abs_e_rmit_usage_NỀN_BẬN_mac         0.00326 KHÔNG
+  x5_median_abs_e_duet_usage_NỀN_BẬN_mac         0.00230 KHÔNG
+  x5_median_abs_e_seq_usage_NỀN_BẬN_rep          0.00212 KHÔNG
+  x5_median_abs_e_rmit_usage_NỀN_BẬN_rep         0.00195 KHÔNG
+  x5_median_abs_e_duet_usage_NỀN_BẬN_rep         0.00137 KHÔNG

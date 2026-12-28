@@ -1,0 +1,29 @@
+scratch clone: repository's own .gitignore checked out (374 lines); rule '*.jsonl' on line(s) [193]; topic-level research_projects/h02n1_paired_benchmarking_laptops/02_experiments/.gitignore present in the clone before the test: False
+== A. which names of the Appendix B layout does the repository ignore? (git check-ignore) ==
+IGNORED | raw/sess_mac_01_20270101T000000Z/trials.jsonl | by .gitignore:193:*.jsonl
+IGNORED | raw/sess_mac_01_20270101T000000Z/triples.jsonl | by .gitignore:193:*.jsonl
+IGNORED | raw/sess_mac_01_20270101T000000Z/diag.jsonl | by .gitignore:193:*.jsonl
+IGNORED | raw/sess_mac_01_20270101T000000Z/ledger.jsonl | by .gitignore:193:*.jsonl
+IGNORED | raw/ic_mac_20270101T000000Z/trials.jsonl | by .gitignore:193:*.jsonl
+names tested: 22; ignored: 5; every ignored name ends in .jsonl: True
+PASS | the five .jsonl names of the layout are ignored, nothing else
+== B. the round-2 command (plain `git add <folder>`): reproduces the reviewer's finding, and the new check catches it ==
+$ git add <folder> -> exit 0, output ''
+$ 04_verify_raw.py --committed <folder>   (logic of the check, run here) -> exit 1
+COMMIT INCOMPLETE sess_mac_03_20270103T000000Z: 3/7 manifest files in HEAD, 3/7 blob hashes match, SHA256SUMS.txt in HEAD: yes; missing: diag.jsonl, ledger.jsonl, trials.jsonl, triples.jsonl
+PASS | plain add leaves the four .jsonl files out; the --committed check exits 1 and names them
+== C. the corrected commands of Appendix A (`git add -f -- <folder>`, commit, check), no topic-level .gitignore ==
+COMMITTED sess_mac_01_20270101T000000Z: 7/7 manifest files in HEAD, 7/7 blob hashes match, SHA256SUMS.txt in HEAD: yes
+PASS | sess_mac_01_20270101T000000Z: every manifest file is in the commit and every blob hash matches
+COMMITTED ic_mac_20270101T000000Z: 4/4 manifest files in HEAD, 4/4 blob hashes match, SHA256SUMS.txt in HEAD: yes
+PASS | ic_mac_20270101T000000Z: every manifest file is in the commit and every blob hash matches
+COMMITTED state_mac_20270101T000000Z: 3/3 manifest files in HEAD, 3/3 blob hashes match, SHA256SUMS.txt in HEAD: yes
+PASS | state_mac_20270101T000000Z: every manifest file is in the commit and every blob hash matches
+PASS | `git status --ignored` under raw/ lists no ignored file left untracked in the three folders (lines: 0)
+== D. the topic-level .gitignore the worker creates (`!raw/**/*.jsonl`): plain add then works too ==
+names still ignored after the topic-level file exists: 0
+PASS | git check-ignore reports none of the layout names as ignored
+COMMITTED sess_mac_02_20270102T000000Z: 7/7 manifest files in HEAD, 7/7 blob hashes match, SHA256SUMS.txt in HEAD: yes
+PASS | plain add under the topic-level rule: every manifest file is in the commit
+PASS | the real repository's raw/ folder was not touched by this demo
+RESULT: ALL PASS

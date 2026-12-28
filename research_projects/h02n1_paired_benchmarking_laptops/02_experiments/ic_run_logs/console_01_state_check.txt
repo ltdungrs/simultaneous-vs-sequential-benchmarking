@@ -1,0 +1,8 @@
+Written: raw/state_mac_20261224T115603Z
+Lines to copy:
+  git add -f -- research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/state_mac_20261224T115603Z
+  git commit -m "H02N1 raw: state_mac_20261224T115603Z" -- research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/state_mac_20261224T115603Z
+  python3 research_projects/h02n1_paired_benchmarking_laptops/02_experiments/scripts/04_verify_raw.py --committed research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/state_mac_20261224T115603Z
+  git push origin main
+STATE CHECK mac: class=DEFAULT
+Nothing was changed on this machine.

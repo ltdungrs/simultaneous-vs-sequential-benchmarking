@@ -1,0 +1,55 @@
+2026-12-26T02:27:38+0700 CALL 1: rep_session.py (limit 4200 s)
+2026-12-26T02:27:38+0700 CALL 1: exit 3; new ledger lines: REFUSED precondition
+2026-12-26T02:27:38+0700 REFUSED (precondition): try again in 10 minutes
+2026-12-26T02:37:38+0700 CALL 2: rep_session.py (limit 4200 s)
+2026-12-26T02:37:38+0700 CALL 2: exit 3; new ledger lines: REFUSED precondition
+2026-12-26T02:37:38+0700 REFUSED (precondition): try again in 10 minutes
+2026-12-26T02:47:38+0700 CALL 3: rep_session.py (limit 4200 s)
+2026-12-26T02:47:38+0700 CALL 3: exit 3; new ledger lines: REFUSED precondition
+2026-12-26T02:47:38+0700 REFUSED (precondition): try again in 10 minutes
+2026-12-26T02:57:38+0700 CALL 4: rep_session.py (limit 4200 s)
+2026-12-26T02:57:39+0700 CALL 4: exit 3; new ledger lines: REFUSED precondition
+2026-12-26T02:57:39+0700 REFUSED (precondition): try again in 10 minutes
+2026-12-26T03:07:39+0700 CALL 5: rep_session.py (limit 4200 s)
+2026-12-26T03:07:39+0700 CALL 5: exit 3; new ledger lines: REFUSED precondition
+2026-12-26T03:07:39+0700 REFUSED (precondition): try again in 10 minutes
+2026-12-26T03:17:39+0700 CALL 6: rep_session.py (limit 4200 s)
+2026-12-26T03:17:39+0700 CALL 6: exit 3; new ledger lines: REFUSED precondition
+2026-12-26T03:17:39+0700 REFUSED (precondition): try again in 10 minutes
+2026-12-26T03:27:39+0700 CALL 7: rep_session.py (limit 4200 s)
+2026-12-26T04:00:49+0700 CALL 7: exit 0; new ledger lines: STARTED k=101 ; STATUS k=101 COMPLETE
+2026-12-26T04:10:49+0700 CALL 8: rep_session.py (limit 4200 s)
+2026-12-26T04:44:00+0700 CALL 8: exit 0; new ledger lines: STARTED k=102 ; STATUS k=102 COMPLETE
+2026-12-26T04:54:00+0700 CALL 9: rep_session.py (limit 4200 s)
+2026-12-26T05:27:13+0700 CALL 9: exit 0; new ledger lines: STARTED k=103 ; STATUS k=103 COMPLETE
+2026-12-26T05:37:13+0700 CALL 10: rep_session.py (limit 4200 s)
+2026-12-26T06:10:24+0700 CALL 10: exit 0; new ledger lines: STARTED k=104 ; STATUS k=104 COMPLETE
+2026-12-26T06:20:24+0700 CALL 11: rep_session.py (limit 4200 s)
+2026-12-26T06:53:37+0700 CALL 11: exit 0; new ledger lines: STARTED k=105 ; STATUS k=105 COMPLETE
+2026-12-26T07:03:37+0700 CALL 12: rep_session.py (limit 4200 s)
+2026-12-26T07:36:49+0700 CALL 12: exit 0; new ledger lines: STARTED k=106 ; STATUS k=106 COMPLETE
+2026-12-26T07:46:49+0700 CALL 13: rep_session.py (limit 4200 s)
+2026-12-26T08:20:01+0700 CALL 13: exit 0; new ledger lines: STARTED k=107 ; STATUS k=107 COMPLETE
+2026-12-26T08:30:01+0700 CALL 14: rep_session.py (limit 4200 s)
+2026-12-26T09:04:22+0700 CALL 14: exit 0; new ledger lines: STARTED k=108 ; STATUS k=108 COMPLETE
+2026-12-26T09:14:22+0700 CALL 15: rep_session.py (limit 4200 s)
+2026-12-26T09:48:41+0700 CALL 15: exit 0; new ledger lines: STARTED k=109 ; STATUS k=109 COMPLETE
+2026-12-26T09:58:41+0700 CALL 16: rep_session.py (limit 4200 s)
+2026-12-26T10:33:00+0700 CALL 16: exit 0; new ledger lines: STARTED k=110 ; STATUS k=110 COMPLETE
+2026-12-26T10:43:00+0700 CALL 17: rep_session.py (limit 4200 s)
+2026-12-26T11:17:20+0700 CALL 17: exit 0; new ledger lines: STARTED k=111 ; STATUS k=111 COMPLETE
+2026-12-26T11:27:20+0700 CALL 18: rep_session.py (limit 4200 s)
+2026-12-26T12:01:39+0700 CALL 18: exit 0; new ledger lines: STARTED k=112 ; STATUS k=112 COMPLETE
+2026-12-26T12:11:39+0700 CALL 19: rep_session.py (limit 4200 s)
+2026-12-26T12:45:28+0700 CALL 19: exit 0; new ledger lines: STARTED k=113 ; STATUS k=113 COMPLETE
+2026-12-26T12:55:28+0700 CALL 20: rep_session.py (limit 4200 s)
+2026-12-26T13:29:46+0700 CALL 20: exit 0; new ledger lines: STARTED k=114 ; STATUS k=114 COMPLETE
+2026-12-26T13:39:46+0700 CALL 21: rep_session.py (limit 4200 s)
+2026-12-26T14:14:04+0700 CALL 21: exit 0; new ledger lines: STARTED k=115 ; STATUS k=115 COMPLETE
+2026-12-26T14:24:04+0700 CALL 22: rep_session.py (limit 4200 s)
+2026-12-26T14:58:24+0700 CALL 22: exit 0; new ledger lines: STARTED k=116 ; STATUS k=116 COMPLETE
+2026-12-26T15:08:24+0700 CALL 23: rep_session.py (limit 4200 s)
+2026-12-26T15:42:45+0700 CALL 23: exit 0; new ledger lines: STARTED k=117 ; STATUS k=117 COMPLETE
+2026-12-26T15:52:45+0700 CALL 24: rep_session.py (limit 4200 s)
+2026-12-26T16:27:05+0700 CALL 24: exit 0; new ledger lines: STARTED k=118 ; STATUS k=118 COMPLETE
+2026-12-26T16:27:05+0700 SERIES OVER: stop rule: 18 sessions of the series started

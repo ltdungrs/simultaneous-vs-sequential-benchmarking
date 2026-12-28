@@ -1,0 +1,90 @@
+{
+ "machine": "mac",
+ "dir": "ic_mac_20261224T115612Z",
+ "status": "DONE",
+ "counted": true,
+ "data_counted": false,
+ "items": {
+  "IC1": {
+   "pass": true,
+   "detail": "python 3.15.3 64-bit; scripts 7/7; power AC; awake held; staging writable; counter difference after 1 s: -1791 ns"
+  },
+  "IC2": {
+   "pass": true,
+   "detail": "perf_counter monotonic=True resolution=4.17e-08 s (mach_absolute_time())"
+  },
+  "IC3": {
+   "pass": true,
+   "detail": "shared clock perf_counter_ns; perf_counter_ns: 20/20"
+  },
+  "IC4": {
+   "pass": true,
+   "detail": "sqlite_agg: N_A=1380 median 2.044 s ok; json_roundtrip: N_A=5120 median 2.015 s ok; zlib_roundtrip: N_A=300 median 2.014 s ok; sha256_chain: N_A=5720 median 2.055 s ok; py_nbody: N_A=4160 median 1.989 s ok"
+  },
+  "IC5": {
+   "pass": true,
+   "detail": "sqlite_agg: 3/3 codes equal; json_roundtrip: 3/3 codes equal; zlib_roundtrip: 3/3 codes equal; sha256_chain: 3/3 codes equal; py_nbody: 3/3 codes equal"
+  },
+  "IC6": {
+   "pass": true,
+   "detail": "sqlite_agg: first-block ratio 1.010 ok; json_roundtrip: first-block ratio 1.011 ok; zlib_roundtrip: first-block ratio 0.999 ok; sha256_chain: first-block ratio 1.033 ok; py_nbody: first-block ratio 1.000 ok"
+  },
+  "IC7": {
+   "pass": true,
+   "detail": "15 of 15 trials measured; limit 256 MiB; sqlite_agg: peak 33.8 MiB; json_roundtrip: peak 27.1 MiB; zlib_roundtrip: peak 30.4 MiB; sha256_chain: peak 30.5 MiB; py_nbody: peak 27.6 MiB"
+  },
+  "IC13": {
+   "pass": true,
+   "detail": "reported durations: 1.006, 1.010, 1.010 s (window 0.99-1.25 s)"
+  },
+  "IC8": {
+   "pass": true,
+   "detail": "20 of 20 pairs started within 40 ms (need 19)"
+  },
+  "IC9": {
+   "pass": true,
+   "detail": "N/A (no pinning on this OS)"
+  },
+  "IC10": {
+   "pass": true,
+   "detail": "A/A (window 0.80-1.25) ratios SEQ 1.017, RMIT 1.019, DUET 1.001; +50% (window 1.25-1.80) ratios SEQ 1.467, RMIT 1.476, DUET 1.469"
+  },
+  "IC14": {
+   "pass": true,
+   "detail": "skews with a 0.200 s delayed second GO: 0.210 s, 0.210 s, 0.210 s, 0.210 s, 0.210 s (window 0.18-0.40 s, all rejected by the 40 ms rule)"
+  },
+  "IC11": {
+   "pass": true,
+   "detail": "A/A triple took 132.5 s (window 30-240 s); whole run 458.5 s (session clock 19 min)"
+  },
+  "IC12": {
+   "pass": true,
+   "detail": "packed folder: hashes match for every file, 0 CR bytes, 04_verify_raw.py PASS"
+  }
+ },
+ "passed": 14,
+ "pass": true,
+ "failed": [],
+ "calibration_sha256": "a8c3c0c7f5b4dd1c086ba1e946ecf3f88df35d00331d92d87b123037c6ba194a",
+ "scripts_combined": "e9fa39b51c6f47bd9c1c64ff64797093440fbead330491999ea2e7d714beb8c1",
+ "preflight_lines": [
+  "IC1 python 3.15.3 64-bit; scripts 7/7; power AC; awake held; staging writable; counter difference after 1 s: -1791 ns"
+ ],
+ "hostname_sha256": "c78e904782e0b635a7dbeffc2533e748647209d9bb06819570f45185a8350731",
+ "nice": 0,
+ "ic10_ratios": {
+  "aa": {
+   "SEQ": 1.0170637689289979,
+   "RMIT": 1.0194215900028691,
+   "DUET": 1.0009531184976959
+  },
+  "ctl": {
+   "SEQ": 1.4666032288330795,
+   "RMIT": 1.4755962862740117,
+   "DUET": 1.4691830373020853
+  }
+ },
+ "ic11_aa_triple_s": 132.531342,
+ "elapsed_s": 458.587082125,
+ "end_utc": "2026-12-24T12:03:49Z"
+}

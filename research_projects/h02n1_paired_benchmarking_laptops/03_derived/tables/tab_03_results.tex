@@ -1,0 +1,42 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Results per series, A/A comparisons unless stated. $\rho$ is the mean absolute A/A error (MAE) of SEQ divided by that of DUET. Only $\rho$ SEQ/DUET of the main series is confirmatory; every other cell is exploratory. Intervals are 95\% nominal bootstrap intervals unless a level is given.}\label{tab:results}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{3.95cm}>{\raggedright\arraybackslash}p{4.35cm}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Main series} & \textbf{Replication}\\
+\midrule
+\multicolumn{3}{@{}p{13.0cm}@{}}{\textit{Confirmatory for the main series; the same quantity in the replication}}\\
+Valid A/A comparisons & 60 & 180\\
+MAE, SEQ (ln units) & 0.01201 & 0.00427\\
+MAE, RMIT (ln units) & 0.00749 & 0.00342\\
+MAE, DUET (ln units) & 0.00256 & 0.00215\\
+$\rho$ SEQ/DUET (label) & 4.69 (ADV) & 1.99 (ADV)\\
+\quad 97.5\% interval (ADV test) & [2.86, 7.74] & [1.50, 2.62]\\
+\quad 94\% interval (EQ test) & [3.11, 7.12] & [1.56, 2.51]\\
+\midrule
+\multicolumn{3}{@{}p{13.0cm}@{}}{\textit{Exploratory: $\rho$ SEQ/DUET by machine state during the comparison, 95\% nominal interval\textsuperscript{a}}}\\
+user present & 15.18 [7.38, 35.19], n = 19 & n = 0\\
+background busy & 1.86 [1.08, 3.27], n = 39 & 1.99 [1.54, 2.53], n = 179\\
+quiet & not computed, n = 2 & not computed, n = 1\\
+\midrule
+\multicolumn{3}{@{}p{13.0cm}@{}}{\textit{Exploratory: other ratios and shared noise}}\\
+$\rho$ RMIT/DUET\textsuperscript{b} & 2.93 [2.05, 4.30] & 1.59 [1.24, 2.02]\\
+$\rho$ SEQ/RMIT\textsuperscript{b} & 1.60 [1.18, 2.15] & 1.25 [1.01, 1.55]\\
+$\kappa$, DUET\textsuperscript{c} & 0.14 [0.07, 0.29] & 0.64 [0.52, 0.76]\\
+$\kappa$, RMIT\textsuperscript{c} & 0.54 [0.40, 0.83] & 0.97 [0.88, 1.04]\\
+\midrule
+\multicolumn{3}{@{}p{13.0cm}@{}}{\textit{Exploratory: sensitivity, analyses fixed in advance}}\\
+S2, S3: $\rho$ SEQ/DUET\textsuperscript{d} & 4.69 [3.04, 7.28] & 1.99 [1.54, 2.53]\\
+S4: smallest $\rho$ when one session is omitted\textsuperscript{e} & 2.64 (session 4) & 1.88 (session 113)\\
+S4: smallest 97.5\% lower bound (session omitted) & 1.48 (session 4) & 1.42 (session 113)\\
+S4: runs labelled ADV; runs with lower bound below 1.5 & 6 of 6; below 1.5 in 1 of 6 & 18 of 18; below 1.5 in 14 of 18\\
+S5: $\rho$ with RMSE in place of~MAE & 5.34 [3.48, 8.10] & 2.36 [1.78, 3.03]\\
+S6: $\rho$ with A/A and injected errors together & 4.88 [3.49, 6.83] & 1.76 [1.44, 2.15]\\
+\midrule
+\multicolumn{3}{@{}p{13.0cm}@{}}{\textit{Exploratory: false alarms of the 95\% interval on A/A comparisons (Wilson 95\%)}}\\
+False-alarm rate, SEQ\textsuperscript{f} & 0.167 [0.093, 0.280] (10/60) & 0.072 [0.043, 0.120] (13/180)\\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize\raggedright \textsuperscript{a}\,Groups with fewer than 12 valid A/A comparisons are not estimated (only n is shown). The machine-state label is not a cause: the user-present A/A comparisons of the main series are all in sessions 3 and 4; the replication has none. \quad \textsuperscript{b}\,S1 analyses RMIT in pairs; it gives the same two ratios by algebra, so it is no further check. \quad \textsuperscript{c}\,$\kappa$ below 1 means shared noise is suppressed. Descriptive label (its error rate was not simulated), main series then replication: DUET suppressed, suppressed; RMIT suppressed, no evidence of suppression. \quad \textsuperscript{d}\,Nothing was filtered, so S2 and S3 both equal the main estimate; the S3 label is the label of the series. \quad \textsuperscript{e}\,S4 omits one session at a time; every omit-one value is drawn in Fig.~\ref{fig:rho}, part c. \quad \textsuperscript{f}\,RMIT and DUET: Table S1 of the online appendix.}
+\end{table*}

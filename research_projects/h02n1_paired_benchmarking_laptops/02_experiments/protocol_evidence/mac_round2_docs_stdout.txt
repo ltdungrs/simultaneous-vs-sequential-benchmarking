@@ -1,0 +1,43 @@
+READ-ONLY DOCUMENT AND AVAILABILITY CHECK on the macOS checkout host, 2026-12-24T02:42:14Z (round 2, for codes F2 and the usage record)
+Not a measurement: no workload, no timing loop, no setting changed, no sudo. Process names, host name and serial number are not read.
+--- $ man clock_gettime | col -b   (lines describing the clocks used by rule V4 on macOS)
+     CLOCK_MONOTONIC	clock that increments monotonically, tracking the time
+			since an arbitrary point, and will continue to
+			increment while the system is asleep.
+
+     CLOCK_MONOTONIC_RAW
+			clock that increments monotonically, tracking the time
+			since an arbitrary point like CLOCK_MONOTONIC.
+			However, this clock is unaffected by frequency or time
+			adjustments.  It should not be compared to other
+			system time sources.
+
+     CLOCK_MONOTONIC_RAW_APPROX
+			like CLOCK_MONOTONIC_RAW, but reads a value cached by
+			the system at context switch.  This can be read
+			faster, but at a loss of accuracy as it may return
+			values that are milliseconds old.
+
+     CLOCK_UPTIME_RAW	clock that increments monotonically, in the same
+			manner as CLOCK_MONOTONIC_RAW, but that does not
+			increment while the system is asleep.  The returned
+			value is identical to the result of
+			mach_absolute_time() after the appropriate
+			mach_timebase conversion is applied.
+
+--- $ man clock_gettime | col -b | tail -1
+macOS 15.7		       January 26, 2016 		    macOS 15.7
+--- $ python3: do the two clock ids exist in the time module, and what resolution does the OS report
+python 3.15.3
+CLOCK_MONOTONIC_RAW present= True clock_getres= 4.2000000000000006e-08
+CLOCK_UPTIME_RAW present= True clock_getres= 4.2000000000000006e-08
+perf_counter implementation: mach_absolute_time()
+--- $ ioreg -c IOHIDSystem | grep -c HIDIdleTime   (count of lines only; the value is not printed here)
+1
+--- $ ps -A -o pid=,pcpu= | wc -l   (number of rows only)
+510
+--- $ python3 -c 'import os; print(len(os.getloadavg()))'
+3
+--- $ pmset -g | grep -c powermode ; pmset -g | grep -c lowpowermode   (reviewer note G4)
+0
+1

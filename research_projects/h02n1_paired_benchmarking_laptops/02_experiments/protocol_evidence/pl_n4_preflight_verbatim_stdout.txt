@@ -1,0 +1,84 @@
+P5 table: 17 rows, protocol lines 516-532; set-up read from Appendix B: {'.gitattributes': '* -text\n', '.gitignore': '!raw/**/*.jsonl\n'}; script names read from P2: 7
+
+== 1. which rows can be run today ==
+RUN     | L516 | Cây git sạch ở phần script
+NOT RUN | L517 | Bộ script đúng bản đã khoá | needs scripts/04_verify_raw.py, not written yet
+RUN     | L518 | Không dính cách đo cũ
+RUN     | L519 | Quy tắc xuống dòng đã đặt trước file thô đầu tiên
+RUN     | L520 | File số đo không bị luật ignore của repo chặn
+NOT RUN | L521 | Được phép chạy trên máy này | needs scripts/04_verify_raw.py, not written yet
+NOT RUN | L522 | Kiểm dụng cụ đã đạt trên máy này | needs scripts/04_verify_raw.py, not written yet
+NOT RUN | L523 | CPU governor / GPU rảnh | no command printed: a self-check inside a measurement script that is not written yet
+NOT RUN | L524 | Đang cắm sạc | no command printed: a self-check inside a measurement script that is not written yet
+RUN     | L525 | Ổ đĩa trống ≥ 1 GB (`pl_calc_stdout.txt#DISK`)
+RUN     | L526 | Phiên bản thư viện đã khoá
+NOT RUN | L527 | Hash dữ liệu đầu vào | no command printed: a self-check inside a measurement script that is not written yet
+NOT RUN | L528 | Không quá 2 buổi một ngày, cách lúc buổi trước kết thúc ít nhất 60 phút; chưa quá trần 8 buổi và 21 ngày | no command printed: a self-check inside a measurement script that is not written yet
+NOT RUN | L529 | Smoke test | needs scripts/03_session.py, not written yet
+NOT RUN | L530 | Không có phép đo khác trên máy; không còn buổi bị ngắt chưa đóng gói | no command printed: a self-check inside a measurement script that is not written yet
+NOT RUN | L531 | Máy không ngủ giữa buổi | no command printed: a self-check inside a measurement script that is not written yet
+NOT RUN | L532 | Hai bộ đếm của luật V4 đọc được | no command printed: a self-check inside a measurement script that is not written yet
+rows run: 6; rows not run: 11
+
+== 2. set-up of Appendix B in place: every runnable row, verbatim, must give its expected result ==
+  L516 $ git status --short -- research_projects/h02n1_paired_benchmarking_laptops/02_experiments/scripts research_projects/h02n1_paired_benchmarking_laptops/03_derived
+      exit 0; stdout: (nothing); stderr: (nothing)
+      expected cell: rỗng
+PASS | L516, set-up in place: expected result met (must be: met)
+  L518 $ grep -rn "h02_cross_hardware_latency" research_projects/h02n1_paired_benchmarking_laptops/02_experiments/scripts research_projects/h02n1_paired_benchmarking_laptops/03_derived
+      exit 1; stdout: (nothing); stderr: (nothing)
+      expected cell: không dòng nào
+PASS | L518, set-up in place: expected result met (must be: met)
+  L519 $ git check-attr text -- research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x
+      exit 0; stdout: research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x: text: unset; stderr: (nothing)
+      expected cell: dòng in ra kết thúc bằng `text: unset`
+PASS | L519, set-up in place: expected result met (must be: met)
+  L520 $ git check-ignore research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x/trials.jsonl
+      exit 1; stdout: (nothing); stderr: (nothing)
+      expected cell: không dòng nào, mã thoát 1 (file `02_experiments/.gitignore` của đề tài đã có dòng `!raw/**/*.jsonl`, Phụ lục B; thiếu file đó thì lệnh in lại đường dẫn trên, mã thoát 0)
+PASS | L520, set-up in place: expected result met (must be: met)
+  L525 $ python3 -c "import shutil;print(shutil.disk_usage('.').free//2**30)"
+      exit 0; stdout: one integer; stderr: (nothing)
+      expected cell: số ≥ 1
+PASS | L525, set-up in place: expected result met (must be: met)
+  L526 $ python3 --version
+      exit 0; stdout: Python 3.15.3; stderr: (nothing)
+      expected cell: đúng phiên bản ghi trong `calibration.json`
+      NOT COMPARABLE TODAY: the command runs, but the value it must equal lives in a file that does not exist yet
+
+== 3. N4: topic-level .gitignore missing: the ignore row must give a DIFFERENT result ==
+  L520 $ git check-ignore research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x/trials.jsonl
+      exit 0; stdout: research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x/trials.jsonl; stderr: (nothing)
+      expected cell: không dòng nào, mã thoát 1 (file `02_experiments/.gitignore` của đề tài đã có dòng `!raw/**/*.jsonl`, Phụ lục B; thiếu file đó thì lệnh in lại đường dẫn trên, mã thoát 0)
+PASS | L520, topic-level .gitignore missing: expected result NOT met (must be: NOT met)
+PASS | exit code and stdout both differ between the two states: 1 vs 0; 0 vs 1 line(s)
+PASS | the cell also states the failing result (the path is printed, with that exit code), and that is what is seen
+PASS | file put back: the good result returns
+
+== 4. the other rows can fail too (one broken state each) ==
+  L516 $ git status --short -- research_projects/h02n1_paired_benchmarking_laptops/02_experiments/scripts research_projects/h02n1_paired_benchmarking_laptops/03_derived
+      exit 0; stdout:  M research_projects/h02n1_paired_benchmarking_laptops/02_experiments/scripts/h02n1_lib.py; stderr: (nothing)
+      expected cell: rỗng
+PASS | L516, a script edited after its commit: expected result NOT met (must be: NOT met)
+  L518 $ grep -rn "h02_cross_hardware_latency" research_projects/h02n1_paired_benchmarking_laptops/02_experiments/scripts research_projects/h02n1_paired_benchmarking_laptops/03_derived
+      exit 0; stdout: research_projects/h02n1_paired_benchmarking_laptops/02_experiments/scripts/h02n1_lib.py:1:OLD = 'h02_cross_hardware_latency'; stderr: (nothing)
+      expected cell: không dòng nào
+PASS | L518, a script that holds the old path as a literal: expected result NOT met (must be: NOT met)
+  L519 $ git check-attr text -- research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x
+      exit 0; stdout: research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x: text: unspecified; stderr: (nothing)
+      expected cell: dòng in ra kết thúc bằng `text: unset`
+PASS | L519, topic-level .gitattributes missing: expected result NOT met (must be: NOT met)
+
+== 5. note J1: the expression of Appendix C keeps the grep row silent, also in the compiled .pyc file ==
+PASS | expression of Appendix C: imported, compiled, evaluates to the string of the grep row
+PASS | expression of Appendix C: the grep row prints 0 line(s)
+PASS | two literals joined by +: imported, compiled, evaluates to the string of the grep row
+PASS | two literals joined by +: the grep row prints 1 line(s)
+
+== 6. control: the ignore row as printed at aabaeaba1, same test: this script must catch the defect of the ruling ==
+  L520 $ git check-ignore -v research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x/trials.jsonl
+      exit 0; stdout: research_projects/h02n1_paired_benchmarking_laptops/02_experiments/.gitignore:1:!raw/**/*.jsonl <TAB> research_projects/h02n1_paired_benchmarking_laptops/02_experiments/raw/x/trials.jsonl; stderr: (nothing)
+      expected cell: không dòng nào (file `02_experiments/.gitignore` của đề tài đã có dòng `!raw/**/*.jsonl`; Phụ lục B)
+PASS | L520, text of aabaeaba1, set-up in place: expected result NOT met (must be: NOT met)
+PASS | git status of the real 02_experiments/ and 03_derived/ is the same before and after this script
+RESULT: ALL PASS
